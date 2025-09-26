@@ -1,164 +1,818 @@
 {
-   "1258862881920637537": {
-      "message": "Tout texte sélectionné dans votre navigateur Chrome est envoyé au serveur Google afin de déterminer si une traduction doit être affichée."
+   "additionalPermissionCaptionLabel": {
+      "message": "Additional permissions are required to use Simple Translate on web pages."
    },
-   "1442994382865027284": {
-      "message": "Ma langue maternelle :"
+   "additionalPermissionLabel": {
+      "message": "Enable translation on web pages"
    },
-   "214421942080869713": {
-      "message": "Afficher immédiatement la fenêtre pop-up."
+   "addonPageLabel": {
+      "message": "Page de l'extension"
    },
-   "2188433896094691489": {
-      "message": "Options enregistrées."
+   "addonUrl": {
+      "message": "https://addons.mozilla.org/en-US/firefox/addon/simple-translate/?src=optionpage"
    },
-   "240104395545014795": {
-      "message": "La traduction de pages est intégrée à Chrome."
+   "allLangLabel": {
+      "message": "Toutes les langues"
    },
-   "2509634311667449183": {
-      "message": "Google Traduction\n\nCliquez avec le bouton gauche pour traduire.\nCliquez avec le bouton droit pour plus d'options."
+   "altLabel": {
+      "message": "Alt"
    },
-   "2823656161254750288": {
-      "message": "Traduire"
+   "amazonTitleLabel": {
+      "message": "Cartes Cadeaux (amazon.co.jp)"
    },
-   "3715106636322454053": {
-      "message": "PLUS »"
+   "amazonUrl": {
+      "message": "https://www.amazon.co.jp/dp/B004N3APGO?language=en_US"
    },
-   "3798355593581482387": {
-      "message": "Page d'accueil Google Traduction"
+   "backersLabel": {
+      "message": "Donateurs"
    },
-   "3955566821402057": {
-      "message": "Options d'extension"
+   "bgColorLabel": {
+      "message": "Couleur d'arrière-plan"
    },
-   "4115247474741222238": {
-      "message": "Ne pas afficher d'icône ni de fenêtre pop-up."
+   "bottomLabel": {
+      "message": "Bas"
    },
-   "4799572612327798818": {
-      "message": "Vous avez toujours la possibilité de traduire le texte sélectionné en cliquant sur l'icône de l'extension Google Traduction."
+   "bottomLeftLabel": {
+      "message": "En bas à gauche"
    },
-   "5029249418176901843": {
-      "message": "Lorsque je sélectionne un mot ou une expression :"
+   "bottomRightLabel": {
+      "message": "En Bas à Droite"
    },
-   "5265851802920685748": {
-      "message": "OUVRIR DANS GOOGLE TRADUCTION"
+   "bottomSelectedTextLabel": {
+      "message": "Bas du texte sélectionné"
    },
-   "5636646071825253269": {
-      "message": "Affichez facilement les traductions lorsque vous naviguez sur le Web. Par l'équipe Google Traduction."
+   "buttonPositionLabel": {
+      "message": "Position d'affichage"
    },
-   "564411404725368794": {
-      "message": "Traductions pop-up :"
+   "buttonSizeLabel": {
+      "message": "Taille"
    },
-   "6131124164729815942": {
-      "message": "Erreur lors de la récupération de la traduction. Vérifiez votre connexion réseau."
+   "buttonStyleCaptionLabel": {
+      "message": "Définit le style du bouton de traduction affiché sur la page web."
    },
-   "6522250354200336197": {
-      "message": "Options d'extension Chrome"
+   "buttonStyleLabel": {
+      "message": "Bouton de traduction"
    },
-   "6997490218739615323": {
-      "message": "DÉSACTIVER LES POP-UP"
+   "candidateFontColorLabel": {
+      "message": "Couleur du texte à traduire"
    },
-   "719896791478226289": {
-      "message": "Options d'extension Google Traduction"
+   "clear": {
+      "message": "Effacer"
    },
-   "7432447050681380507": {
-      "message": "EN SAVOIR PLUS"
+   "clickedPointLabel": {
+      "message": "Point cliqué"
    },
-   "7572626056779822063": {
+   "cmdLabel": {
+      "message": "Commande"
+   },
+   "copiedLabel": {
+      "message": "Copié."
+   },
+   "copyLabel": {
+      "message": "Copier"
+   },
+   "ctrlLabel": {
+      "message": "Ctrl"
+   },
+   "currentTabLabel": {
+      "message": "Onglet actuel"
+   },
+   "darkLabel": {
+      "message": "Sombre"
+   },
+   "deeplApiCaptionLabel": {
+      "message": "Utilisez l'API DeepL. Vous devez vous connecter avec l'API DeepL Gratuite ou l'API DeepL Pro pour obtenir une clé d'authentification."
+   },
+   "deeplApiLabel": {
+      "message": "API DeepL"
+   },
+   "deeplAuthError": {
+      "message": "Erreur : L'authentification de l'API DeepL a échouée. Veuillez définir la clé d'authentification et le plan correctement dans les paramètres."
+   },
+   "deeplAuthKeyCaptionLabel": {
+      "message": "Entrez la clé d'authentification de l'API DeepL."
+   },
+   "deeplAuthKeyLabel": {
+      "message": "Clé d'authentification"
+   },
+   "deeplFreeLabel": {
+      "message": "API DeepL Gratuite"
+   },
+   "deeplPlanCaptionLabel": {
+      "message": "Sélectionnez le plan de l'API DeepL pour lequel vous vous êtes connecté."
+   },
+   "deeplPlanLabel": {
+      "message": "Plan de l'API DeepL"
+   },
+   "deeplProLabel": {
+      "message": "API DeepL Pro"
+   },
+   "disableOnThisPage": {
+      "message": "Désactiver la traduction sur cette page"
+   },
+   "disableTranslationLabel": {
+      "message": "Désactiver la traduction"
+   },
+   "disableUrlListCaptionLabel": {
+      "message": "Si l'URL de la page correspond à la liste, la traduction sur la page web est désactivée. La liste permet les caractères \"*\"."
+   },
+   "disableUrlListLabel": {
+      "message": "Liste des URL à ne pas traduction"
+   },
+   "displayDirectionLabel": {
+      "message": "Position d'affichage - Direction"
+   },
+   "donateLabel": {
+      "message": "Faire un don"
+   },
+   "donateWithPaypalLabel": {
+      "message": "Faire un don avec PayPal"
+   },
+   "donationCaptionLabel": {
+      "message": "Merci d'utiliser Simple Translate. \u003Cbr>Votre soutien sera un grand encouragement, car je continue à développer le module. \u003Cbr> Si vous aimez Simple Translate, je serais ravi si vous pouviez envisager de faire un don."
+   },
+   "donationLabel": {
+      "message": "Faites un don"
+   },
+   "dontshowbuttonCaptionlabel": {
+      "message": "Ne pas afficher le bouton de traduction ou le panneau de traduction."
+   },
+   "dontshowbuttonlabel": {
+      "message": "Ne pas afficher le bouton ou le panneau"
+   },
+   "enableLabel": {
+      "message": "Enable"
+   },
+   "enableOnThisPage": {
+      "message": "Active la traduction sur cette page"
+   },
+   "exportButtonLabel": {
+      "message": "Exporter"
+   },
+   "exportSettingsCaptionLabel": {
+      "message": "Enregistrez les paramètres en tant que fichier json sur l'ordinateur."
+   },
+   "exportSettingsLabel": {
+      "message": "Exporter les réglages"
+   },
+   "extDescription": {
+      "message": "Traduit rapidement le texte sélectionné ou tapé sur des pages web. Supporte Google Traduction et l'API DeepL."
+   },
+   "extName": {
+      "message": "Simple Translate"
+   },
+   "extensionPageLabel": {
+      "message": "Page de l'extension"
+   },
+   "fontSizeLabel": {
+      "message": "Taille du texte"
+   },
+   "generalLabel": {
+      "message": "Général"
+   },
+   "googleApiCaptionLabel": {
+      "message": "Utiliser l'API Google Traduction. Aucune inscription requise."
+   },
+   "googleApiLabel": {
+      "message": "API Google Traduction"
+   },
+   "heightLabel": {
+      "message": "Hauteur"
+   },
+   "howToUseDeeplLabel": {
+      "message": "Comment de se connecter à l'API DeepL"
+   },
+   "ifAutoTranslateCaptionLabel": {
+      "message": "Affiche directement le panneau de traduction sans afficher le bouton."
+   },
+   "ifAutoTranslateLabel": {
+      "message": "Affiche le panneau de traduction"
+   },
+   "ifChangeSecondLangCaptionLabel": {
+      "message": "Détecte la langue du texte entré, et si elle est la même que la langue cible par défaut, traduire le texte dans la seconde langue."
+   },
+   "ifChangeSecondLangLabel": {
+      "message": "Basculer automatiquement vers la deuxième langue"
+   },
+   "ifChangeSecondLangOnPageCaptionLabel": {
+      "message": "Détecte la langue du texte sélectionné, et si elle est la même que la langue cible par défaut, traduire le texte dans la seconde langue."
+   },
+   "ifCheckLangCaptionLabel": {
+      "message": "Détecte la langue du texte sélectionné, et si c'est la même que la langue cible, le bouton ne s'affiche pas."
+   },
+   "ifCheckLangLabel": {
+      "message": "Ne pas afficher le bouton si la traduction n'est pas requise"
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedCaptionLabel": {
+      "message": "N'afficher la traduction que si la touche de modification spécifiée est enfoncée."
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedLabel": {
+      "message": "Traduire si la touche de modification est pressée"
+   },
+   "ifShowButtonCaptionLabel": {
+      "message": "Affiche le bouton de traduction pour ouvrir le panneau lorsque l'on clique dessus."
+   },
+   "ifShowButtonLabel": {
+      "message": "Affiche le bouton de traduction"
+   },
+   "ifShowCandidateCaptionLabel": {
+      "message": "Afficher plusieurs propositions de traduction lorsqu'un seul mot est traduit."
+   },
+   "ifShowCandidateLabel": {
+      "message": "Afficher les suggestions de traductions"
+   },
+   "ifShowMenuCaptionLabel": {
+      "message": "Ajoute des éléments au menu contextuel affiché lorsque vous cliquez avec le bouton droit sur la page Web ou l'onglet."
+   },
+   "ifShowMenuLabel": {
+      "message": "Afficher le menu contextuel"
+   },
+   "ignoredDocumentLangCaptionLabel": {
+      "message": "Désactiver la traduction si l'attribut lang de l'élément HTML de la page correspond à la liste. Entrez des balises de langue séparées par des virgules."
+   },
+   "ignoredDocumentLangLabel": {
+      "message": "Désactiver la traduction par attribut lang"
+   },
+   "importButtonLabel": {
+      "message": "Importer"
+   },
+   "importSettingsCaptionLabel": {
+      "message": "Charger le fichier de paramètres enregistré sur l'ordinateur."
+   },
+   "importSettingsLabel": {
+      "message": "Importer des paramètres"
+   },
+   "includeMacModifierKeysMessage": {
+      "message": "Il faut au moins utiliser Commond, Ctrl ou Alt"
+   },
+   "includeModifierKeysMessage": {
+      "message": "Il faut au moins utiliser Ctrl ou Alt"
+   },
+   "informationLabel": {
+      "message": "Informations"
+   },
+   "initialTextArea": {
+      "message": "Entrez le texte"
+   },
+   "invalidLetterMessage": {
+      "message": "Cette lettre ne peut pas être utilisée"
+   },
+   "invalidShortcutMessage": {
+      "message": "Ce raccourci ne peut pas être utilisé"
+   },
+   "isDebugModeCaptionLabel": {
+      "message": "Lorsque le mode débogage est activé, les données sont sorties vers le débogueur."
+   },
+   "isDebugModeLabel": {
+      "message": "Activer le mode débogage"
+   },
+   "isDisabledInCodeElementCaptionLabel": {
+      "message": "Ne pas afficher le bouton de traduction ou le panneau lorsque vous sélectionnez du texte dans la balise code."
+   },
+   "isDisabledInCodeElementLabel": {
+      "message": "Désactiver la traduction dans les balises de code"
+   },
+   "isDisabledInTextFieldsCaptionLabel": {
+      "message": "Ne pas afficher le bouton ou panneau de traduction lors de la sélection du texte dans un champ texte."
+   },
+   "isDisabledInTextFieldsLabel": {
+      "message": "Désactiver la traduction dans les champs texte"
+   },
+   "isOverrideColorsLabel": {
+      "message": "Remplacer les couleurs par défaut par les couleurs ci-dessous"
+   },
+   "isShowOptionsPageWhenUpdatedCaptionLabel": {
+      "message": "Afficher la page des options lorsque Simple Translate est mis à jour. Vous pouvez connaître le contenu de la mise à jour rapidement."
+   },
+   "isShowOptionsPageWhenUpdatedLabel": {
+      "message": "Affiche la page d'option lors de la mise à jour"
+   },
+   "keyboardShortcutsLabel": {
+      "message": "Raccourcis clavier"
+   },
+   "lang_af": {
+      "message": "Africain"
+   },
+   "lang_am": {
+      "message": "Amharique"
+   },
+   "lang_ar": {
+      "message": "Arabe"
+   },
+   "lang_az": {
+      "message": "Azerbaïdjanais"
+   },
+   "lang_be": {
+      "message": "Belorussien"
+   },
+   "lang_bg": {
+      "message": "Bulgare"
+   },
+   "lang_bn": {
+      "message": "Bengali"
+   },
+   "lang_bs": {
+      "message": "Bosnien"
+   },
+   "lang_ca": {
+      "message": "Catalan"
+   },
+   "lang_ceb": {
+      "message": "Cebuano"
+   },
+   "lang_co": {
+      "message": "Corse"
+   },
+   "lang_cs": {
+      "message": "Tchèque"
+   },
+   "lang_cy": {
+      "message": "Gallois"
+   },
+   "lang_da": {
+      "message": "Danois"
+   },
+   "lang_de": {
+      "message": "Allemand"
+   },
+   "lang_el": {
+      "message": "Grec"
+   },
+   "lang_en": {
+      "message": "Anglais"
+   },
+   "lang_en_GB": {
+      "message": "Anglais (britannique)"
+   },
+   "lang_en_US": {
+      "message": "Anglais (américain)"
+   },
+   "lang_eo": {
+      "message": "Espéranto"
+   },
+   "lang_es": {
+      "message": "Espagnol"
+   },
+   "lang_et": {
+      "message": "Estonien"
+   },
+   "lang_eu": {
+      "message": "Basque"
+   },
+   "lang_fa": {
+      "message": "Perse"
+   },
+   "lang_fi": {
+      "message": "Finnois"
+   },
+   "lang_fr": {
+      "message": "Français"
+   },
+   "lang_fy": {
+      "message": "Frison"
+   },
+   "lang_ga": {
+      "message": "Irlandais"
+   },
+   "lang_gd": {
+      "message": "Gaélique écossais"
+   },
+   "lang_gl": {
+      "message": "Galicien"
+   },
+   "lang_gu": {
+      "message": "Goudjarati"
+   },
+   "lang_ha": {
+      "message": "Haoussa"
+   },
+   "lang_haw": {
+      "message": "Hawaiien"
+   },
+   "lang_he": {
+      "message": "Hébreu"
+   },
+   "lang_hi": {
+      "message": "Hindi"
+   },
+   "lang_hmn": {
+      "message": "Moine"
+   },
+   "lang_hr": {
+      "message": "Croate"
+   },
+   "lang_ht": {
+      "message": "Haïtien"
+   },
+   "lang_hu": {
+      "message": "Hongrois"
+   },
+   "lang_hy": {
+      "message": "Armenien"
+   },
+   "lang_id": {
+      "message": "Indonesien"
+   },
+   "lang_ig": {
+      "message": "Igbo"
+   },
+   "lang_is": {
+      "message": "Islandais"
+   },
+   "lang_it": {
+      "message": "Italien"
+   },
+   "lang_ja": {
+      "message": "Japonais"
+   },
+   "lang_jv": {
+      "message": "Javanais"
+   },
+   "lang_ka": {
+      "message": "Georgien"
+   },
+   "lang_kk": {
+      "message": "Kazakh"
+   },
+   "lang_km": {
+      "message": "Khmer"
+   },
+   "lang_kn": {
+      "message": "Kannada"
+   },
+   "lang_ko": {
+      "message": "Coréen"
+   },
+   "lang_ku": {
+      "message": "Kurde"
+   },
+   "lang_ky": {
+      "message": "Kirghize"
+   },
+   "lang_la": {
+      "message": "Latin"
+   },
+   "lang_lb": {
+      "message": "Luxembourgeois"
+   },
+   "lang_lo": {
+      "message": "Laotien"
+   },
+   "lang_lt": {
+      "message": "Lituanien"
+   },
+   "lang_lv": {
+      "message": "Letton"
+   },
+   "lang_mg": {
+      "message": "Malgache"
+   },
+   "lang_mi": {
+      "message": "Maori"
+   },
+   "lang_mk": {
+      "message": "Macédonien"
+   },
+   "lang_ml": {
+      "message": "Malayalam"
+   },
+   "lang_mn": {
+      "message": "Mongolien"
+   },
+   "lang_mr": {
+      "message": "Marathi"
+   },
+   "lang_ms": {
+      "message": "Malais"
+   },
+   "lang_mt": {
+      "message": "Maltais"
+   },
+   "lang_my": {
+      "message": "Birman"
+   },
+   "lang_nb": {
+      "message": "Norwegian (bokmål)"
+   },
+   "lang_ne": {
+      "message": "Nepalais"
+   },
+   "lang_nl": {
+      "message": "Néerlandais"
+   },
+   "lang_no": {
+      "message": "Norvégien"
+   },
+   "lang_ny": {
+      "message": "Chewa"
+   },
+   "lang_or": {
+      "message": "Odia (oriya)"
+   },
+   "lang_pa": {
+      "message": "Pendjabi"
+   },
+   "lang_pl": {
+      "message": "Polonais"
+   },
+   "lang_ps": {
+      "message": "Pachto"
+   },
+   "lang_pt": {
+      "message": "Portuguais"
+   },
+   "lang_pt_BR": {
+      "message": "Portugais (brésilien)"
+   },
+   "lang_pt_PT": {
+      "message": "Portuguais"
+   },
+   "lang_ro": {
+      "message": "Roumain"
+   },
+   "lang_ru": {
+      "message": "Russe"
+   },
+   "lang_rw": {
+      "message": "Kinyarwanda"
+   },
+   "lang_sd": {
+      "message": "Sindhi"
+   },
+   "lang_si": {
+      "message": "Cingalais"
+   },
+   "lang_sk": {
+      "message": "Slovaque"
+   },
+   "lang_sl": {
+      "message": "Slovenien"
+   },
+   "lang_sm": {
+      "message": "Samoan"
+   },
+   "lang_sn": {
+      "message": "Shona"
+   },
+   "lang_so": {
+      "message": "Somalien"
+   },
+   "lang_sq": {
+      "message": "Albanais"
+   },
+   "lang_sr": {
+      "message": "Serbe"
+   },
+   "lang_st": {
+      "message": "Sotho du Sud"
+   },
+   "lang_su": {
+      "message": "Sundanais"
+   },
+   "lang_sv": {
+      "message": "Suédois"
+   },
+   "lang_sw": {
+      "message": "Swahili"
+   },
+   "lang_ta": {
+      "message": "Tamoul"
+   },
+   "lang_te": {
+      "message": "Télougou"
+   },
+   "lang_tg": {
+      "message": "Tadjik"
+   },
+   "lang_th": {
+      "message": "Thaï"
+   },
+   "lang_tk": {
+      "message": "Turkmène"
+   },
+   "lang_tl": {
+      "message": "Tagalog"
+   },
+   "lang_tr": {
+      "message": "Turque"
+   },
+   "lang_tt": {
+      "message": "Tatar"
+   },
+   "lang_ug": {
+      "message": "Ouïghour"
+   },
+   "lang_uk": {
+      "message": "Ukrainien"
+   },
+   "lang_ur": {
+      "message": "Ourdou"
+   },
+   "lang_uz": {
+      "message": "Ouzbek"
+   },
+   "lang_vi": {
+      "message": "Vietnamien"
+   },
+   "lang_xh": {
+      "message": "Xhosa"
+   },
+   "lang_yi": {
+      "message": "Yiddish"
+   },
+   "lang_yo": {
+      "message": "Yoruba"
+   },
+   "lang_zh": {
+      "message": "Chinois"
+   },
+   "lang_zh_CN": {
+      "message": "Chinois (simplifié)"
+   },
+   "lang_zh_TW": {
+      "message": "Chinois (traditionnel)"
+   },
+   "lang_zu": {
+      "message": "Zoulou"
+   },
+   "leftLabel": {
+      "message": "Gauche"
+   },
+   "licenseLabel": {
+      "message": "Licence"
+   },
+   "lightLabel": {
+      "message": "Lumière"
+   },
+   "listenLabel": {
+      "message": "Écouter"
+   },
+   "menuLabel": {
+      "message": "Menu contextuel"
+   },
+   "modifierKeyLabel": {
+      "message": "Touche de combinaison"
+   },
+   "networkError": {
+      "message": "Erreur : Vérifiez l'état de la connexion réseau."
+   },
+   "newTabLabel": {
+      "message": "Nouvel onglet"
+   },
+   "openInDeeplLabel": {
+      "message": "Ouvrir dans DeepL Traduction"
+   },
+   "openInGoogleLabel": {
+      "message": "Ouvrir dans Google Traduction"
+   },
+   "openPopupDescription": {
+      "message": "Ouvrir la barre d’outil en pop-up"
+   },
+   "otherLabel": {
+      "message": "Autre"
+   },
+   "pageTranslationLabel": {
+      "message": "Traduction de pages"
+   },
+   "pageTranslationOpenToCaptionLabel": {
+      "message": "Spécifiez l'onglet pour afficher les résultats de la traduction de la page."
+   },
+   "pageTranslationOpenToLabel": {
+      "message": "Onglet pour afficher les résultats de la traduction"
+   },
+   "panelStyleCaptionLabel": {
+      "message": "Spécifie le style du panneau de traduction affiché sur la page web."
+   },
+   "panelStyleLabel": {
+      "message": "Panneau de traduction"
+   },
+   "positionOffsetLabel": {
+      "message": "Position d'affichage - Offset"
+   },
+   "privacyPolicyLabel": {
+      "message": "Politique de confidentialité"
+   },
+   "recentLangLabel": {
+      "message": "Langues récentes"
+   },
+   "referencePointLabel": {
+      "message": "Position d'affichage - Point de référence"
+   },
+   "reset": {
       "message": "Réinitialiser"
    },
-   "7720080731342973504": {
-      "message": "Afficher une icône sur laquelle je peux cliquer pour ouvrir la fenêtre pop-up."
+   "resetSettingsButtonLabel": {
+      "message": "Réinitialiser"
    },
-   "8121604685132229235": {
-      "message": "Confidentialité"
+   "resetSettingsCaptionLabel": {
+      "message": "Restaurer tous les paramètres par défaut."
    },
-   "8310989585281680561": {
-      "message": "Afficher l'icône même si la page est dans ma langue"
+   "resetSettingsLabel": {
+      "message": "Réinitialiser les paramètres"
    },
-   "8639639632686471366": {
-      "message": "Enregistrer"
+   "resultFontColorLabel": {
+      "message": "Couleur du texte traduit"
    },
-   "8969005060131950570": {
-      "message": "Google Traduction"
+   "rightLabel": {
+      "message": "Droite"
    },
-   "MSG_BROWSER_ACTION_TITLE": {
-      "message": "2509634311667449183"
+   "secondTargetLangCaptionLabel": {
+      "message": "Sélectionnez la seconde langue cible."
    },
-   "MSG_DESCRIPTION": {
-      "message": "5636646071825253269"
+   "secondTargetLangLabel": {
+      "message": "Deuxième langue"
    },
-   "MSG_FOOTER_OPTIONS": {
-      "message": "3955566821402057"
+   "setKeyboardShortCutsMessage": {
+      "message": "Définir les raccourcis clavier."
    },
-   "MSG_FOOTER_TRANSLATE": {
-      "message": "8969005060131950570"
+   "settingsLabel": {
+      "message": "Paramètres"
    },
-   "MSG_LEARN_MORE": {
-      "message": "7432447050681380507"
+   "shiftLabel": {
+      "message": "Maj"
    },
-   "MSG_MORE": {
-      "message": "3715106636322454053"
+   "shortcutsLabel": {
+      "message": "Raccourcis"
    },
-   "MSG_OFF": {
-      "message": "6997490218739615323"
+   "showLink": {
+      "message": "Traduire cette page"
    },
-   "MSG_OPEN_IN_TRANSLATE": {
-      "message": "5265851802920685748"
+   "sponsorsLabel": {
+      "message": "Message commercial"
    },
-   "MSG_OPTIONS_ALWAYS_SHOW_ICON": {
-      "message": "8310989585281680561"
+   "styleLabel": {
+      "message": "Style"
    },
-   "MSG_OPTIONS_FOOTER_HOMEPAGE": {
-      "message": "3798355593581482387"
+   "systemLabel": {
+      "message": "Systèmes"
    },
-   "MSG_OPTIONS_FOOTER_PRIVACY": {
-      "message": "8121604685132229235"
+   "targetLangCaptionLabel": {
+      "message": "Sélectionnez la langue cible par défaut."
    },
-   "MSG_OPTIONS_ICON_DESC": {
-      "message": "7720080731342973504"
+   "targetLangLabel": {
+      "message": "Langue cible"
    },
-   "MSG_OPTIONS_LANG": {
-      "message": "1442994382865027284"
+   "themeCaptionLabel": {
+      "message": "Spécifiez le schéma de couleurs."
    },
-   "MSG_OPTIONS_NONE_DESC": {
-      "message": "4115247474741222238"
+   "themeLabel": {
+      "message": "Thème"
    },
-   "MSG_OPTIONS_NONE_TIP": {
-      "message": "4799572612327798818"
+   "toolbarLabel": {
+      "message": "Fenêtre popup de la barre d'outils"
    },
-   "MSG_OPTIONS_PAGE_TITLE": {
-      "message": "719896791478226289"
+   "topLabel": {
+      "message": "Haut"
    },
-   "MSG_OPTIONS_POPUP": {
-      "message": "564411404725368794"
+   "topLeftLabel": {
+      "message": "En haut à gauche"
    },
-   "MSG_OPTIONS_POPUP_DESC": {
-      "message": "214421942080869713"
+   "topRightLabel": {
+      "message": "En haut à droite"
    },
-   "MSG_OPTIONS_POPUP_TIP": {
-      "message": "1258862881920637537"
+   "topSelectedTextLabel": {
+      "message": "Haut de texte sélectionné"
    },
-   "MSG_OPTIONS_POPUP_TITLE": {
-      "message": "5029249418176901843"
+   "translateLinkMenu": {
+      "message": "Traduire le lien sélectionné"
    },
-   "MSG_OPTIONS_RESET": {
-      "message": "7572626056779822063"
+   "translatePageMenu": {
+      "message": "Traduire cette page"
    },
-   "MSG_OPTIONS_SAVE": {
-      "message": "8639639632686471366"
+   "translateTextMenu": {
+      "message": "Traduire le texte sélectionné"
    },
-   "MSG_OPTIONS_SAVED_STATUS": {
-      "message": "2188433896094691489"
+   "translationApiLabel": {
+      "message": "Moteur de traduction"
    },
-   "MSG_OPTIONS_TITLE": {
-      "message": "6522250354200336197"
+   "typeLetterMessage": {
+      "message": "Tapez une lettre"
    },
-   "MSG_TRANSLATE": {
-      "message": "2823656161254750288"
+   "typeShortcutMessage": {
+      "message": "Tapez un raccourci"
    },
-   "MSG_TRANSLATE_PAGE_INFO": {
-      "message": "240104395545014795"
+   "unavailableError": {
+      "message": "Erreur : Limite d'utilisation du service atteinte. Veuillez patienter un moment et réessayer."
    },
-   "MSG_TRANSLATION_ERROR": {
-      "message": "6131124164729815942"
+   "unknownError": {
+      "message": "Erreur : inconnue"
+   },
+   "waitTime2CaptionLabel": {
+      "message": "Si vous le traduisez plusieurs fois dans un court laps de temps, il peut devenir inutilisable pendant un moment."
+   },
+   "waitTimeCaptionLabel": {
+      "message": "Précise le temps d'attente de l'entrée d'un caractère au début de la traduction. (milliseconde)"
+   },
+   "waitTimeLabel": {
+      "message": "Temps d'attente pour la traduction"
+   },
+   "webPageLabel": {
+      "message": "Page Web"
+   },
+   "whenSelectTextLabel": {
+      "message": "Comportement lorsque le texte est sélectionné"
+   },
+   "widthLabel": {
+      "message": "Largeur"
    }
 }

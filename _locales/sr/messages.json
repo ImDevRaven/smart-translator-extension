@@ -1,164 +1,818 @@
 {
-   "1258862881920637537": {
-      "message": "Било који текст изабран у Chrome прегледачу шаље се на Google сервер да се утврди да ли треба да се прикаже превод."
+   "additionalPermissionCaptionLabel": {
+      "message": "Additional permissions are required to use Simple Translate on web pages."
    },
-   "1442994382865027284": {
-      "message": "Мој примарни језик:"
+   "additionalPermissionLabel": {
+      "message": "Enable translation on web pages"
    },
-   "214421942080869713": {
-      "message": "Одмах прикажи искачући прозор."
+   "addonPageLabel": {
+      "message": "Add-on page"
    },
-   "2188433896094691489": {
-      "message": "Опције су сачуване."
+   "addonUrl": {
+      "message": "https://addons.mozilla.org/en-US/firefox/addon/simple-translate/?src=optionpage"
    },
-   "240104395545014795": {
-      "message": "Превод страница је уграђен у Chrome."
+   "allLangLabel": {
+      "message": "All languages"
    },
-   "2509634311667449183": {
-      "message": "Google преводилац\n\nЛеви клик за превођење!\nДесни клик за опције."
+   "altLabel": {
+      "message": "Alt"
    },
-   "2823656161254750288": {
-      "message": "Преведи"
+   "amazonTitleLabel": {
+      "message": "amazon.co.jp eGift Cards"
    },
-   "3715106636322454053": {
-      "message": "ЈОШ »"
+   "amazonUrl": {
+      "message": "https://www.amazon.co.jp/dp/B004N3APGO?language=en_US"
    },
-   "3798355593581482387": {
-      "message": "Почетна страница Google преводиоца"
+   "backersLabel": {
+      "message": "Backers"
    },
-   "3955566821402057": {
-      "message": "Опције додатака"
+   "bgColorLabel": {
+      "message": "Background color"
    },
-   "4115247474741222238": {
-      "message": "Немој приказати икону или искачући прозор."
+   "bottomLabel": {
+      "message": "Bottom"
    },
-   "4799572612327798818": {
-      "message": "Још увек можете превести изабрани текст тако што ћете кликнути на икону додатка Google преводилац."
+   "bottomLeftLabel": {
+      "message": "Bottom left"
    },
-   "5029249418176901843": {
-      "message": "Када изаберем реч или фразу:"
+   "bottomRightLabel": {
+      "message": "Bottom right"
    },
-   "5265851802920685748": {
-      "message": "ОТВОРИ У GOOGLE ПРЕВОДИЦУ"
+   "bottomSelectedTextLabel": {
+      "message": "Bottom of selected text"
    },
-   "5636646071825253269": {
-      "message": "Лако погледајте преводе док прегледате веб. Од тима Google преводиоца."
+   "buttonPositionLabel": {
+      "message": "Display position"
    },
-   "564411404725368794": {
-      "message": "Искачући преводи:"
+   "buttonSizeLabel": {
+      "message": "Size"
    },
-   "6131124164729815942": {
-      "message": "Грешка при преузимању превода. Проверите мрежну везу."
+   "buttonStyleCaptionLabel": {
+      "message": "Specify the style of the translation button displayed on the web page."
    },
-   "6522250354200336197": {
-      "message": "Опције Chrome додатака"
+   "buttonStyleLabel": {
+      "message": "Translation button"
    },
-   "6997490218739615323": {
-      "message": "ИСКЉУЧИ ИСКАЧУЋИ ПРОЗОР"
+   "candidateFontColorLabel": {
+      "message": "Font color of translation candidates"
    },
-   "719896791478226289": {
-      "message": "Опције додатка Google преводилац"
+   "clear": {
+      "message": "Clear"
    },
-   "7432447050681380507": {
-      "message": "САЗНАЈТЕ ВИШЕ"
+   "clickedPointLabel": {
+      "message": "Clicked point"
    },
-   "7572626056779822063": {
-      "message": "Поништи"
+   "cmdLabel": {
+      "message": "Command"
    },
-   "7720080731342973504": {
-      "message": "Прикажи икону на коју могу да кликнем да би се приказао искачући прозор."
+   "copiedLabel": {
+      "message": "Copied."
    },
-   "8121604685132229235": {
-      "message": "Приватност"
+   "copyLabel": {
+      "message": "Copy"
    },
-   "8310989585281680561": {
-      "message": "Прикажи икону, чак и ако је страница на мом језику."
+   "ctrlLabel": {
+      "message": "Ctrl"
    },
-   "8639639632686471366": {
-      "message": "Сачувај"
+   "currentTabLabel": {
+      "message": "Current tab"
    },
-   "8969005060131950570": {
-      "message": "Google преводилац"
+   "darkLabel": {
+      "message": "Dark"
    },
-   "MSG_BROWSER_ACTION_TITLE": {
-      "message": "2509634311667449183"
+   "deeplApiCaptionLabel": {
+      "message": "Use DeepL API. You must register with DeepL API Free or DeepL API Pro to obtain an authentication key."
    },
-   "MSG_DESCRIPTION": {
-      "message": "5636646071825253269"
+   "deeplApiLabel": {
+      "message": "DeepL API"
    },
-   "MSG_FOOTER_OPTIONS": {
-      "message": "3955566821402057"
+   "deeplAuthError": {
+      "message": "Error: Authentication of DeepL API failed. Please set the authentication key and plan correctly on the settings page."
    },
-   "MSG_FOOTER_TRANSLATE": {
-      "message": "8969005060131950570"
+   "deeplAuthKeyCaptionLabel": {
+      "message": "Enter the authentication key for the DeepL API."
    },
-   "MSG_LEARN_MORE": {
-      "message": "7432447050681380507"
+   "deeplAuthKeyLabel": {
+      "message": "Authentication key"
    },
-   "MSG_MORE": {
-      "message": "3715106636322454053"
+   "deeplFreeLabel": {
+      "message": "DeepL API Free"
    },
-   "MSG_OFF": {
-      "message": "6997490218739615323"
+   "deeplPlanCaptionLabel": {
+      "message": "Select the DeepL API plan for which you registered."
    },
-   "MSG_OPEN_IN_TRANSLATE": {
-      "message": "5265851802920685748"
+   "deeplPlanLabel": {
+      "message": "DeepL API plan"
    },
-   "MSG_OPTIONS_ALWAYS_SHOW_ICON": {
-      "message": "8310989585281680561"
+   "deeplProLabel": {
+      "message": "DeepL API Pro"
    },
-   "MSG_OPTIONS_FOOTER_HOMEPAGE": {
-      "message": "3798355593581482387"
+   "disableOnThisPage": {
+      "message": "Disable translation on this page"
    },
-   "MSG_OPTIONS_FOOTER_PRIVACY": {
-      "message": "8121604685132229235"
+   "disableTranslationLabel": {
+      "message": "Disable translation"
    },
-   "MSG_OPTIONS_ICON_DESC": {
-      "message": "7720080731342973504"
+   "disableUrlListCaptionLabel": {
+      "message": "If the page URL matches the list, translation on the web page is disabled. The list allows \"*\" wildcards."
    },
-   "MSG_OPTIONS_LANG": {
-      "message": "1442994382865027284"
+   "disableUrlListLabel": {
+      "message": "URL list to disable translation"
    },
-   "MSG_OPTIONS_NONE_DESC": {
-      "message": "4115247474741222238"
+   "displayDirectionLabel": {
+      "message": "Display position - Direction"
    },
-   "MSG_OPTIONS_NONE_TIP": {
-      "message": "4799572612327798818"
+   "donateLabel": {
+      "message": "Donate"
    },
-   "MSG_OPTIONS_PAGE_TITLE": {
-      "message": "719896791478226289"
+   "donateWithPaypalLabel": {
+      "message": "Donate with PayPal"
    },
-   "MSG_OPTIONS_POPUP": {
-      "message": "564411404725368794"
+   "donationCaptionLabel": {
+      "message": "Thank you for using Simple Translate.\u003Cbr>Your support will be a big encouragement, as I continue to develop the add-on.\u003Cbr>If you like Simple Translate, I would be pleased if you could consider donating."
    },
-   "MSG_OPTIONS_POPUP_DESC": {
-      "message": "214421942080869713"
+   "donationLabel": {
+      "message": "Please make a donation"
    },
-   "MSG_OPTIONS_POPUP_TIP": {
-      "message": "1258862881920637537"
+   "dontshowbuttonCaptionlabel": {
+      "message": "Don't display the translation button or the translation panel."
    },
-   "MSG_OPTIONS_POPUP_TITLE": {
-      "message": "5029249418176901843"
+   "dontshowbuttonlabel": {
+      "message": "Don't display button or panel"
    },
-   "MSG_OPTIONS_RESET": {
-      "message": "7572626056779822063"
+   "enableLabel": {
+      "message": "Enable"
    },
-   "MSG_OPTIONS_SAVE": {
-      "message": "8639639632686471366"
+   "enableOnThisPage": {
+      "message": "Enable translation on this page"
    },
-   "MSG_OPTIONS_SAVED_STATUS": {
-      "message": "2188433896094691489"
+   "exportButtonLabel": {
+      "message": "Export"
    },
-   "MSG_OPTIONS_TITLE": {
-      "message": "6522250354200336197"
+   "exportSettingsCaptionLabel": {
+      "message": "Save the settings as a json file on the computer."
    },
-   "MSG_TRANSLATE": {
-      "message": "2823656161254750288"
+   "exportSettingsLabel": {
+      "message": "Export settings"
    },
-   "MSG_TRANSLATE_PAGE_INFO": {
-      "message": "240104395545014795"
+   "extDescription": {
+      "message": "Quickly translate selected or typed text on web pages. Supports Google Translate and DeepL API."
    },
-   "MSG_TRANSLATION_ERROR": {
-      "message": "6131124164729815942"
+   "extName": {
+      "message": "Simple Translate"
+   },
+   "extensionPageLabel": {
+      "message": "Extension page"
+   },
+   "fontSizeLabel": {
+      "message": "Font size"
+   },
+   "generalLabel": {
+      "message": "General"
+   },
+   "googleApiCaptionLabel": {
+      "message": "Use Google Translate API. No registration is required."
+   },
+   "googleApiLabel": {
+      "message": "Google translate API"
+   },
+   "heightLabel": {
+      "message": "Height"
+   },
+   "howToUseDeeplLabel": {
+      "message": "How to register DeepL API"
+   },
+   "ifAutoTranslateCaptionLabel": {
+      "message": "Directly display the translation panel without displaying the button."
+   },
+   "ifAutoTranslateLabel": {
+      "message": "Display translation panel"
+   },
+   "ifChangeSecondLangCaptionLabel": {
+      "message": "Detects the language of the input text, and if it is the same as the default target language, translate it into the second language."
+   },
+   "ifChangeSecondLangLabel": {
+      "message": "Automatically switch to the second language"
+   },
+   "ifChangeSecondLangOnPageCaptionLabel": {
+      "message": "Detects the language of the selected text, and if it is the same as the default target language, translate it into the second language."
+   },
+   "ifCheckLangCaptionLabel": {
+      "message": "Detects the language of the selected text, and if it is the same as the target language, the button is not displayed."
+   },
+   "ifCheckLangLabel": {
+      "message": "Do not display the button if translation is not required"
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedCaptionLabel": {
+      "message": "Only display translation on specified modifier key pressed."
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedLabel": {
+      "message": "Translate on modifier key pressed"
+   },
+   "ifShowButtonCaptionLabel": {
+      "message": "Display the translation button to open the panel when clicked."
+   },
+   "ifShowButtonLabel": {
+      "message": "Display translation button"
+   },
+   "ifShowCandidateCaptionLabel": {
+      "message": "Show multiple translation candidates when a single word is translated."
+   },
+   "ifShowCandidateLabel": {
+      "message": "Show translation candidates"
+   },
+   "ifShowMenuCaptionLabel": {
+      "message": "Add items to the context menu displayed when right clicking on the web page or the tab."
+   },
+   "ifShowMenuLabel": {
+      "message": "Display the context menu"
+   },
+   "ignoredDocumentLangCaptionLabel": {
+      "message": "Disable translation if the lang attribute in the html element of the page matches the list. Enter comma-separated language tags."
+   },
+   "ignoredDocumentLangLabel": {
+      "message": "Disable translation by lang attribute"
+   },
+   "importButtonLabel": {
+      "message": "Import"
+   },
+   "importSettingsCaptionLabel": {
+      "message": "Load the settings file saved on the computer."
+   },
+   "importSettingsLabel": {
+      "message": "Import Settings"
+   },
+   "includeMacModifierKeysMessage": {
+      "message": "Include either Command, Ctrl or Alt"
+   },
+   "includeModifierKeysMessage": {
+      "message": "Include either Ctrl or Alt"
+   },
+   "informationLabel": {
+      "message": "Information"
+   },
+   "initialTextArea": {
+      "message": "Enter text"
+   },
+   "invalidLetterMessage": {
+      "message": "The letter can not be used"
+   },
+   "invalidShortcutMessage": {
+      "message": "The shortcut can not be used"
+   },
+   "isDebugModeCaptionLabel": {
+      "message": "When debug mode is enabled, the log is output to the debugger."
+   },
+   "isDebugModeLabel": {
+      "message": "Enable debug mode"
+   },
+   "isDisabledInCodeElementCaptionLabel": {
+      "message": "Don't display translation button or panel when selecting text in code tag."
+   },
+   "isDisabledInCodeElementLabel": {
+      "message": "Disable translation in code tags"
+   },
+   "isDisabledInTextFieldsCaptionLabel": {
+      "message": "Don't display translation button or panel when selecting text in a text field."
+   },
+   "isDisabledInTextFieldsLabel": {
+      "message": "Disable translation in text fields"
+   },
+   "isOverrideColorsLabel": {
+      "message": "Override default colors with colors below"
+   },
+   "isShowOptionsPageWhenUpdatedCaptionLabel": {
+      "message": "Display the options page when Simple Translate is updated. You can know the update contents quickly."
+   },
+   "isShowOptionsPageWhenUpdatedLabel": {
+      "message": "Display option page when updating"
+   },
+   "keyboardShortcutsLabel": {
+      "message": "Keyboard shortcuts"
+   },
+   "lang_af": {
+      "message": "Afrikaans"
+   },
+   "lang_am": {
+      "message": "Amharic"
+   },
+   "lang_ar": {
+      "message": "Arabic"
+   },
+   "lang_az": {
+      "message": "Azerbaijani"
+   },
+   "lang_be": {
+      "message": "Belarusian"
+   },
+   "lang_bg": {
+      "message": "Bulgarian"
+   },
+   "lang_bn": {
+      "message": "Bengali"
+   },
+   "lang_bs": {
+      "message": "Bosnian"
+   },
+   "lang_ca": {
+      "message": "Catalan"
+   },
+   "lang_ceb": {
+      "message": "Cebuano"
+   },
+   "lang_co": {
+      "message": "Corsican"
+   },
+   "lang_cs": {
+      "message": "Czech"
+   },
+   "lang_cy": {
+      "message": "Welsh"
+   },
+   "lang_da": {
+      "message": "Danish"
+   },
+   "lang_de": {
+      "message": "German"
+   },
+   "lang_el": {
+      "message": "Greek"
+   },
+   "lang_en": {
+      "message": "English"
+   },
+   "lang_en_GB": {
+      "message": "English (British)"
+   },
+   "lang_en_US": {
+      "message": "English (American)"
+   },
+   "lang_eo": {
+      "message": "Esperanto"
+   },
+   "lang_es": {
+      "message": "Spanish"
+   },
+   "lang_et": {
+      "message": "Estonian"
+   },
+   "lang_eu": {
+      "message": "Basque"
+   },
+   "lang_fa": {
+      "message": "Persian"
+   },
+   "lang_fi": {
+      "message": "Finnish"
+   },
+   "lang_fr": {
+      "message": "French"
+   },
+   "lang_fy": {
+      "message": "Frisian"
+   },
+   "lang_ga": {
+      "message": "Irish"
+   },
+   "lang_gd": {
+      "message": "Scottish Gaelic"
+   },
+   "lang_gl": {
+      "message": "Galician"
+   },
+   "lang_gu": {
+      "message": "Gujarati"
+   },
+   "lang_ha": {
+      "message": "Hausa"
+   },
+   "lang_haw": {
+      "message": "Hawaiian"
+   },
+   "lang_he": {
+      "message": "Hebrew"
+   },
+   "lang_hi": {
+      "message": "Hindi"
+   },
+   "lang_hmn": {
+      "message": "Monk"
+   },
+   "lang_hr": {
+      "message": "Croatian"
+   },
+   "lang_ht": {
+      "message": "Haitian"
+   },
+   "lang_hu": {
+      "message": "Hungarian"
+   },
+   "lang_hy": {
+      "message": "Armenian"
+   },
+   "lang_id": {
+      "message": "Indonesian"
+   },
+   "lang_ig": {
+      "message": "Igbo"
+   },
+   "lang_is": {
+      "message": "Icelandic"
+   },
+   "lang_it": {
+      "message": "Italian"
+   },
+   "lang_ja": {
+      "message": "Japanese"
+   },
+   "lang_jv": {
+      "message": "Javanese"
+   },
+   "lang_ka": {
+      "message": "Georgian"
+   },
+   "lang_kk": {
+      "message": "Kazakh"
+   },
+   "lang_km": {
+      "message": "Khmer"
+   },
+   "lang_kn": {
+      "message": "Kannada"
+   },
+   "lang_ko": {
+      "message": "Korean"
+   },
+   "lang_ku": {
+      "message": "Kurdish"
+   },
+   "lang_ky": {
+      "message": "Kirghiz"
+   },
+   "lang_la": {
+      "message": "Latin"
+   },
+   "lang_lb": {
+      "message": "Luxembourgish"
+   },
+   "lang_lo": {
+      "message": "Laotian"
+   },
+   "lang_lt": {
+      "message": "Lithuanian"
+   },
+   "lang_lv": {
+      "message": "Latvian"
+   },
+   "lang_mg": {
+      "message": "Malagasy"
+   },
+   "lang_mi": {
+      "message": "Maori"
+   },
+   "lang_mk": {
+      "message": "Macedonian"
+   },
+   "lang_ml": {
+      "message": "Malayalam"
+   },
+   "lang_mn": {
+      "message": "Mongolian"
+   },
+   "lang_mr": {
+      "message": "Marathi"
+   },
+   "lang_ms": {
+      "message": "Malay"
+   },
+   "lang_mt": {
+      "message": "Maltese"
+   },
+   "lang_my": {
+      "message": "Myanmar"
+   },
+   "lang_nb": {
+      "message": "Norwegian (bokmål)"
+   },
+   "lang_ne": {
+      "message": "Nepali"
+   },
+   "lang_nl": {
+      "message": "Dutch"
+   },
+   "lang_no": {
+      "message": "Norwegian"
+   },
+   "lang_ny": {
+      "message": "Chewa"
+   },
+   "lang_or": {
+      "message": "Odia (Oriya)"
+   },
+   "lang_pa": {
+      "message": "Punjabi"
+   },
+   "lang_pl": {
+      "message": "Polish"
+   },
+   "lang_ps": {
+      "message": "Pushto"
+   },
+   "lang_pt": {
+      "message": "Portuguese"
+   },
+   "lang_pt_BR": {
+      "message": "Portuguese (Brazilian)"
+   },
+   "lang_pt_PT": {
+      "message": "Portuguese"
+   },
+   "lang_ro": {
+      "message": "Romanian"
+   },
+   "lang_ru": {
+      "message": "Russian"
+   },
+   "lang_rw": {
+      "message": "Kinyarwanda"
+   },
+   "lang_sd": {
+      "message": "Sindhi"
+   },
+   "lang_si": {
+      "message": "Sinhala"
+   },
+   "lang_sk": {
+      "message": "Slovak"
+   },
+   "lang_sl": {
+      "message": "Slovenian"
+   },
+   "lang_sm": {
+      "message": "Samoan"
+   },
+   "lang_sn": {
+      "message": "Shona"
+   },
+   "lang_so": {
+      "message": "Somali"
+   },
+   "lang_sq": {
+      "message": "Albanian"
+   },
+   "lang_sr": {
+      "message": "Serbian"
+   },
+   "lang_st": {
+      "message": "Sesotho"
+   },
+   "lang_su": {
+      "message": "Sundanese"
+   },
+   "lang_sv": {
+      "message": "Swedish"
+   },
+   "lang_sw": {
+      "message": "Swahili"
+   },
+   "lang_ta": {
+      "message": "Tamil"
+   },
+   "lang_te": {
+      "message": "Telugu"
+   },
+   "lang_tg": {
+      "message": "Tajiki"
+   },
+   "lang_th": {
+      "message": "Thai"
+   },
+   "lang_tk": {
+      "message": "Turkmen"
+   },
+   "lang_tl": {
+      "message": "Tagalog"
+   },
+   "lang_tr": {
+      "message": "Turkish"
+   },
+   "lang_tt": {
+      "message": "Tatar"
+   },
+   "lang_ug": {
+      "message": "Uyghur"
+   },
+   "lang_uk": {
+      "message": "Ukrainian"
+   },
+   "lang_ur": {
+      "message": "Urdu"
+   },
+   "lang_uz": {
+      "message": "Uzbek"
+   },
+   "lang_vi": {
+      "message": "Vietnamese"
+   },
+   "lang_xh": {
+      "message": "Xosa"
+   },
+   "lang_yi": {
+      "message": "Yiddish"
+   },
+   "lang_yo": {
+      "message": "Yoruba"
+   },
+   "lang_zh": {
+      "message": "Chinese"
+   },
+   "lang_zh_CN": {
+      "message": "Chinese (Simplified)"
+   },
+   "lang_zh_TW": {
+      "message": "Chinese (Traditional)"
+   },
+   "lang_zu": {
+      "message": "Zulu"
+   },
+   "leftLabel": {
+      "message": "Left"
+   },
+   "licenseLabel": {
+      "message": "License"
+   },
+   "lightLabel": {
+      "message": "Light"
+   },
+   "listenLabel": {
+      "message": "Listen"
+   },
+   "menuLabel": {
+      "message": "Context menu"
+   },
+   "modifierKeyLabel": {
+      "message": "Modifier Key"
+   },
+   "networkError": {
+      "message": "Error: Check network connection status."
+   },
+   "newTabLabel": {
+      "message": "New tab"
+   },
+   "openInDeeplLabel": {
+      "message": "Open in DeepL Translator"
+   },
+   "openInGoogleLabel": {
+      "message": "Open in Google Translate"
+   },
+   "openPopupDescription": {
+      "message": "Open toolbar popup"
+   },
+   "otherLabel": {
+      "message": "Other"
+   },
+   "pageTranslationLabel": {
+      "message": "Page translation"
+   },
+   "pageTranslationOpenToCaptionLabel": {
+      "message": "Specify the tab to display the results of the page translation."
+   },
+   "pageTranslationOpenToLabel": {
+      "message": "Tab to display translation results"
+   },
+   "panelStyleCaptionLabel": {
+      "message": "Specify the style of the translation panel displayed on the web page."
+   },
+   "panelStyleLabel": {
+      "message": "Translation panel"
+   },
+   "positionOffsetLabel": {
+      "message": "Display position - Offset"
+   },
+   "privacyPolicyLabel": {
+      "message": "Privacy policy"
+   },
+   "recentLangLabel": {
+      "message": "Recent languages"
+   },
+   "referencePointLabel": {
+      "message": "Display position - Reference point"
+   },
+   "reset": {
+      "message": "Reset"
+   },
+   "resetSettingsButtonLabel": {
+      "message": "Reset"
+   },
+   "resetSettingsCaptionLabel": {
+      "message": "Restore all settings to default."
+   },
+   "resetSettingsLabel": {
+      "message": "Reset settings"
+   },
+   "resultFontColorLabel": {
+      "message": "Font color of translation result"
+   },
+   "rightLabel": {
+      "message": "Right"
+   },
+   "secondTargetLangCaptionLabel": {
+      "message": "Select the second target language."
+   },
+   "secondTargetLangLabel": {
+      "message": "Second language"
+   },
+   "setKeyboardShortCutsMessage": {
+      "message": "Set keyboard shortcuts."
+   },
+   "settingsLabel": {
+      "message": "Settings"
+   },
+   "shiftLabel": {
+      "message": "Shift"
+   },
+   "shortcutsLabel": {
+      "message": "Shortcuts"
+   },
+   "showLink": {
+      "message": "Translate this page"
+   },
+   "sponsorsLabel": {
+      "message": "Sponsors"
+   },
+   "styleLabel": {
+      "message": "Style"
+   },
+   "systemLabel": {
+      "message": "System"
+   },
+   "targetLangCaptionLabel": {
+      "message": "Select the default target language."
+   },
+   "targetLangLabel": {
+      "message": "Target language"
+   },
+   "themeCaptionLabel": {
+      "message": "Specify the color scheme."
+   },
+   "themeLabel": {
+      "message": "Theme"
+   },
+   "toolbarLabel": {
+      "message": "Toolbar popup"
+   },
+   "topLabel": {
+      "message": "Top"
+   },
+   "topLeftLabel": {
+      "message": "Top left"
+   },
+   "topRightLabel": {
+      "message": "Top right"
+   },
+   "topSelectedTextLabel": {
+      "message": "Top of selected text"
+   },
+   "translateLinkMenu": {
+      "message": "Translate selected link"
+   },
+   "translatePageMenu": {
+      "message": "Translate this page"
+   },
+   "translateTextMenu": {
+      "message": "Translate selected text"
+   },
+   "translationApiLabel": {
+      "message": "Translation engine"
+   },
+   "typeLetterMessage": {
+      "message": "Type a letter"
+   },
+   "typeShortcutMessage": {
+      "message": "Type a shortcut"
+   },
+   "unavailableError": {
+      "message": "Error: Service usage limit reached. Please wait a while and try again."
+   },
+   "unknownError": {
+      "message": "Error: Unknown error"
+   },
+   "waitTime2CaptionLabel": {
+      "message": "If you translate it many times in a short time, it may become unusable for a while."
+   },
+   "waitTimeCaptionLabel": {
+      "message": "Specify the waiting time from the input of a character to the start of translation. (millisecond)"
+   },
+   "waitTimeLabel": {
+      "message": "Waiting time to translate"
+   },
+   "webPageLabel": {
+      "message": "Web page"
+   },
+   "whenSelectTextLabel": {
+      "message": "Behavior when selecting text"
+   },
+   "widthLabel": {
+      "message": "Width"
    }
 }

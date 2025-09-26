@@ -1,164 +1,818 @@
 {
-   "1258862881920637537": {
-      "message": "Τυχόν κείμενο που έχει επιλεχθεί στο πρόγραμμα περιήγησης Chrome αποστέλλεται στο διακομιστή Google για να καθοριστεί αν πρέπει να εμφανιστεί μια μετάφραση."
+   "additionalPermissionCaptionLabel": {
+      "message": "Additional permissions are required to use Simple Translate on web pages."
    },
-   "1442994382865027284": {
-      "message": "Η κύρια γλώσσα μου:"
+   "additionalPermissionLabel": {
+      "message": "Enable translation on web pages"
    },
-   "214421942080869713": {
-      "message": "Να εμφανίζεται αμέσως το αναδυόμενο παράθυρο."
+   "addonPageLabel": {
+      "message": "Σελίδα πρόσθετου"
    },
-   "2188433896094691489": {
-      "message": "Οι επιλογές αποθηκεύτηκαν."
+   "addonUrl": {
+      "message": "https://addons.mozilla.org/en-US/firefox/addon/simple-translate/?src=optionpage"
    },
-   "240104395545014795": {
-      "message": "Η μετάφραση σελίδων είναι ενσωματωμένη στο Chrome."
+   "allLangLabel": {
+      "message": "Όλες οι γλώσσες"
    },
-   "2509634311667449183": {
-      "message": "Μετάφραση Google\n\nΚάντε αριστερό κλικ για να μεταφράσετε!\nΔεξί κλικ για επιλογές."
+   "altLabel": {
+      "message": "Alt"
    },
-   "2823656161254750288": {
-      "message": "Μετάφραση"
+   "amazonTitleLabel": {
+      "message": "amazon.co.jp eGift Cards"
    },
-   "3715106636322454053": {
-      "message": "ΠΕΡΙΣΣΟΤΕΡΑ »"
+   "amazonUrl": {
+      "message": "https://www.amazon.co.jp/dp/B004N3APGO?language=en_US"
    },
-   "3798355593581482387": {
-      "message": "Αρχική σελίδα Μετάφρασης Google"
+   "backersLabel": {
+      "message": "Υποστηρικτές"
    },
-   "3955566821402057": {
-      "message": "Επιλογές επέκτασης"
+   "bgColorLabel": {
+      "message": "Χρώμα φόντου"
    },
-   "4115247474741222238": {
-      "message": "Να μην εμφανίζεται εικονίδιο ή αναδυόμενο παράθυρο."
+   "bottomLabel": {
+      "message": "Κάτω"
    },
-   "4799572612327798818": {
-      "message": "Μπορείτε ακόμη να μεταφράσετε το επιλεγμένο κείμενο κάνοντας κλικ στο εικονίδιο επέκτασης της Μετάφρασης Google."
+   "bottomLeftLabel": {
+      "message": "Κάτω αριστερά"
    },
-   "5029249418176901843": {
-      "message": "Όταν επιλέγω μια λέξη ή μια φράση:"
+   "bottomRightLabel": {
+      "message": "Κάτω δεξιά"
    },
-   "5265851802920685748": {
-      "message": "ΑΝΟΙΓΜΑ ΣΤΗ ΜΕΤΑΦΡΑΣΗ GOOGLE"
+   "bottomSelectedTextLabel": {
+      "message": "Κάτω από το επιλεγμένο κείμενο"
    },
-   "5636646071825253269": {
-      "message": "Δείτε μεταφράσεις εύκολα ενώ περιηγείστε στον ιστό. Από την ομάδα της Μετάφρασης Google."
+   "buttonPositionLabel": {
+      "message": "Θέση εμφάνισης"
    },
-   "564411404725368794": {
-      "message": "Μεταφρ:"
+   "buttonSizeLabel": {
+      "message": "Μέγεθος"
    },
-   "6131124164729815942": {
-      "message": "Σφάλμα κατά τη λήψη της μετάφρασης. Ελέγξτε τη σύνδεση δικτύου."
+   "buttonStyleCaptionLabel": {
+      "message": "Καθορίστε το στυλ του κουμπιού μετάφρασης που εμφανίζεται στην ιστοσελίδα."
    },
-   "6522250354200336197": {
-      "message": "Επιλογές επέκτασης Chrome"
+   "buttonStyleLabel": {
+      "message": "Κουμπί μετάφρασης"
    },
-   "6997490218739615323": {
-      "message": "ΑΠΕΝΕΡΓΟΠΟΙΗΣΗ ΑΝΑΔΥΟΜΕΝΩΝ ΠΑΡΑΘΥΡΩΝ"
+   "candidateFontColorLabel": {
+      "message": "Χρώμα γραμματοσειράς των υποψηφίων μεταφράσεων"
    },
-   "719896791478226289": {
-      "message": "Επιλογές επέκτασης Μετάφρασης Google"
+   "clear": {
+      "message": "Καθάρισμα"
    },
-   "7432447050681380507": {
-      "message": "ΜΑΘΕΤΕ ΠΕΡΙΣΣΟΤΕΡΑ"
+   "clickedPointLabel": {
+      "message": "Στο σημείο που έγινε κλικ"
    },
-   "7572626056779822063": {
+   "cmdLabel": {
+      "message": "Εντολή"
+   },
+   "copiedLabel": {
+      "message": "Αντιγράφτηκε."
+   },
+   "copyLabel": {
+      "message": "Αντιγραφή"
+   },
+   "ctrlLabel": {
+      "message": "Ctrl"
+   },
+   "currentTabLabel": {
+      "message": "Τρέχουσα καρτέλα"
+   },
+   "darkLabel": {
+      "message": "Σκούρο"
+   },
+   "deeplApiCaptionLabel": {
+      "message": "Χρησιμοποιήστε το DeepL API. Πρέπει να εγγραφείτε στο DeepL API Free ή στο DeepL API Pro για να αποκτήσετε ένα κλειδί ταυτοποίησης."
+   },
+   "deeplApiLabel": {
+      "message": "DeepL API"
+   },
+   "deeplAuthError": {
+      "message": "Σφάλμα: Ο έλεγχος ταυτότητας του DeepL API απέτυχε. Παρακαλώ ορίστε το κλειδί ελέγχου ταυτότητας και πλάνο στη σελίδα ρυθμίσεων."
+   },
+   "deeplAuthKeyCaptionLabel": {
+      "message": "Εισάγετε το κλειδί ελέγχου ταυτότητας για το API DeepL."
+   },
+   "deeplAuthKeyLabel": {
+      "message": "Κλειδί πιστοποίησης"
+   },
+   "deeplFreeLabel": {
+      "message": "Δωρεάν DeepL API"
+   },
+   "deeplPlanCaptionLabel": {
+      "message": "Επιλέξτε το πλάνο DeepL API στο οποίο έχετε εγγραφεί."
+   },
+   "deeplPlanLabel": {
+      "message": "Πλάνο DeepL API"
+   },
+   "deeplProLabel": {
+      "message": "DeepL API Pro"
+   },
+   "disableOnThisPage": {
+      "message": "Απενεργοποίηση μετάφρασης σε αυτή τη σελίδα"
+   },
+   "disableTranslationLabel": {
+      "message": "Απενεργοποίηση μετάφρασης"
+   },
+   "disableUrlListCaptionLabel": {
+      "message": "Εάν το URL της σελίδας υπάρχει στη λίστα, η μετάφραση στην ιστοσελίδα είναι απενεργοποιημένη. Η λίστα επιτρέπει χαρακτήρες \"*\" μπαλαντέρ."
+   },
+   "disableUrlListLabel": {
+      "message": "Λίστα URL για απενεργοποίηση μετάφρασης"
+   },
+   "displayDirectionLabel": {
+      "message": "Θέση εμφάνισης - Κατεύθυνση"
+   },
+   "donateLabel": {
+      "message": "Δωρεά"
+   },
+   "donateWithPaypalLabel": {
+      "message": "Δωρεά μέσω PayPal"
+   },
+   "donationCaptionLabel": {
+      "message": "Ευχαριστούμε που χρησιμοποιείτε το Simple Translate.\u003Cbr>Η υποστήριξή σας με ενθαρρύνει να συνεχίσω να αναπτύσσω αυτό το πρόσθετο.\u003Cbr>Αν σας αρέσει το Simple Translate, θα ήμουν ευτυχής αν σκεφτείτε να κάνετε μια δωρεά."
+   },
+   "donationLabel": {
+      "message": "Κάντε μια δωρεά"
+   },
+   "dontshowbuttonCaptionlabel": {
+      "message": "Μη εμφάνιση του κουμπιού ή του πλαισίου μετάφρασης."
+   },
+   "dontshowbuttonlabel": {
+      "message": "Μη εμφάνιση κουμπιού ή πλαισίου"
+   },
+   "enableLabel": {
+      "message": "Enable"
+   },
+   "enableOnThisPage": {
+      "message": "Ενεργοποίηση μετάφρασης σε αυτή τη σελίδα"
+   },
+   "exportButtonLabel": {
+      "message": "Εξαγωγή"
+   },
+   "exportSettingsCaptionLabel": {
+      "message": "Αποθηκεύστε τις ρυθμίσεις ως αρχείο json στον υπολογιστή."
+   },
+   "exportSettingsLabel": {
+      "message": "Εξαγωγή ρυθμίσεων"
+   },
+   "extDescription": {
+      "message": "Γρήγορη μετάφραση επιλεγμένου ή πληκτρολογημένου κειμένου σε ιστοσελίδες. Υποστηρίζει Μετάφραση Google και DeepL API."
+   },
+   "extName": {
+      "message": "Simple Translate"
+   },
+   "extensionPageLabel": {
+      "message": "Σελίδα επέκτασης"
+   },
+   "fontSizeLabel": {
+      "message": "Μέγεθος γραμματοσειράς"
+   },
+   "generalLabel": {
+      "message": "Γενικές"
+   },
+   "googleApiCaptionLabel": {
+      "message": "Χρήση του API Μετάφρασης Google. Δεν απαιτείται εγγραφή."
+   },
+   "googleApiLabel": {
+      "message": "API Μετάφρασης Google"
+   },
+   "heightLabel": {
+      "message": "Ύψος"
+   },
+   "howToUseDeeplLabel": {
+      "message": "Πώς να εγγραφείτε στο DeepL API"
+   },
+   "ifAutoTranslateCaptionLabel": {
+      "message": "Άμεση εμφάνιση του πλαισίου μετάφρασης χωρίς εμφάνιση του κουμπιού."
+   },
+   "ifAutoTranslateLabel": {
+      "message": "Εμφάνιση του πλαισίου μετάφρασης"
+   },
+   "ifChangeSecondLangCaptionLabel": {
+      "message": "Εντοπίζει τη γλώσσα του επιλεγμένου κειμένου και αν είναι ίδια με τη γλώσσα προορισμού, μεταφράζει στη δεύτερη γλώσσα."
+   },
+   "ifChangeSecondLangLabel": {
+      "message": "Αυτόματη αλλαγή στη δεύτερη γλώσσα"
+   },
+   "ifChangeSecondLangOnPageCaptionLabel": {
+      "message": "Εντοπίζει τη γλώσσα του επιλεγμένου κειμένου και αν είναι ίδια με τη γλώσσα προορισμού, μεταφράζει στη δεύτερη γλώσσα."
+   },
+   "ifCheckLangCaptionLabel": {
+      "message": "Εντοπίζει τη γλώσσα του επιλεγμένου κειμένου και αν είναι ίδια με τη γλώσσα προορισμού, το κουμπί δεν εμφανίζεται."
+   },
+   "ifCheckLangLabel": {
+      "message": "Μη εμφάνιση κουμπιού μετάφρασης όταν δεν χρειάζεται μετάφραση"
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedCaptionLabel": {
+      "message": "Εμφάνιση μετάφρασης μόνο με το πάτημα του πλήκτρου τροποποίησης."
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedLabel": {
+      "message": "Μετάφραση με το πάτημα του πλήκτρου τροποποίησης"
+   },
+   "ifShowButtonCaptionLabel": {
+      "message": "Εμφάνιση του κουμπιού για άνοιγμα του πλαισίου όταν πατηθεί."
+   },
+   "ifShowButtonLabel": {
+      "message": "Εμφάνιση του κουμπιού μετάφρασης"
+   },
+   "ifShowCandidateCaptionLabel": {
+      "message": "Εμφάνιση πολλαπλών προτεινόμενων μεταφράσεων όταν μεταφράζεται μία μόνο λέξη."
+   },
+   "ifShowCandidateLabel": {
+      "message": "Εμφάνιση προτεινόμενων μεταφράσεων"
+   },
+   "ifShowMenuCaptionLabel": {
+      "message": "Προσθέστε στοιχεία στο μενού πλαισίου που εμφανίζεται όταν κάνετε δεξί κλικ στην ιστοσελίδα ή την καρτέλα."
+   },
+   "ifShowMenuLabel": {
+      "message": "Εμφάνιση του μενού πλαισίου"
+   },
+   "ignoredDocumentLangCaptionLabel": {
+      "message": "Απενεργοποίηση μετάφρασης εάν το χαρακτηριστικό γλώσσας στο στοιχείο html της σελίδας ταιριάζει με τη λίστα. Εισάγετε ετικέτες γλώσσας χωρισμένες με κόμμα."
+   },
+   "ignoredDocumentLangLabel": {
+      "message": "Απενεργοποίηση μετάφρασης με βάση τα χαρακτηριστικά γλώσσας"
+   },
+   "importButtonLabel": {
+      "message": "Εισαγωγή"
+   },
+   "importSettingsCaptionLabel": {
+      "message": "Φόρτωση του αποθηκευμένου στον υπολογιστή αρχείου ρυθμίσεων."
+   },
+   "importSettingsLabel": {
+      "message": "Εισαγωγή Ρυθμίσεων"
+   },
+   "includeMacModifierKeysMessage": {
+      "message": "Συμπερίληψη του πλήκτρου Command, Ctrl ή Alt"
+   },
+   "includeModifierKeysMessage": {
+      "message": "Συμπερίληψη το πλήκτρου Ctrl ή Alt"
+   },
+   "informationLabel": {
+      "message": "Πληροφόρηση"
+   },
+   "initialTextArea": {
+      "message": "Εισαγωγή κειμένου"
+   },
+   "invalidLetterMessage": {
+      "message": "Αυτό το γράμμα δεν μπορεί να χρησιμοποιηθεί"
+   },
+   "invalidShortcutMessage": {
+      "message": "Η συντόμευση δεν μπορεί να χρησιμοποιηθεί"
+   },
+   "isDebugModeCaptionLabel": {
+      "message": "Όταν έχει ενεργοποιηθεί ο εντοπισμός σφαλμάτων, το περιεχόμενο καταγραφής κατευθύνεται στο πρόγραμμα αποσφαλμάτωσης."
+   },
+   "isDebugModeLabel": {
+      "message": "Ενεργοποίηση εντοπισμού σφαλμάτων"
+   },
+   "isDisabledInCodeElementCaptionLabel": {
+      "message": "Να μην εμφανίζεται το κουμπί ή ο πίνακας μετάφρασης κατά την επιλογή κειμένου στην ετικέτα κώδικα."
+   },
+   "isDisabledInCodeElementLabel": {
+      "message": "Απενεργοποίηση μετάφρασης στις ετικέτες κώδικα"
+   },
+   "isDisabledInTextFieldsCaptionLabel": {
+      "message": "Μη εμφάνιση κουμπιού ή πλαισίου μετάφρασης όταν επιλέγεται κείμενο σε πεδίο κειμένου."
+   },
+   "isDisabledInTextFieldsLabel": {
+      "message": "Απενεργοποίηση μετάφρασης σε πεδία κειμένου"
+   },
+   "isOverrideColorsLabel": {
+      "message": "Παράκαμψη των προεπιλεγμένων χρωμάτων με τα παρακάτω χρώματα"
+   },
+   "isShowOptionsPageWhenUpdatedCaptionLabel": {
+      "message": "Να εμφανίζεται η σελίδα των επιλογών μετά από ενημέρωση του Simple Translate. Αποκτάτε γρήγορα γνώση των περιεχομένων της ενημέρωσης."
+   },
+   "isShowOptionsPageWhenUpdatedLabel": {
+      "message": "Εμφάνιση της σελίδας επιλογών μετά από ενημέρωση"
+   },
+   "keyboardShortcutsLabel": {
+      "message": "Συντομεύσεις πληκτρολογίου"
+   },
+   "lang_af": {
+      "message": "Αφρικάανς"
+   },
+   "lang_am": {
+      "message": "Αμχαρικά"
+   },
+   "lang_ar": {
+      "message": "Αραβικά"
+   },
+   "lang_az": {
+      "message": "Αζερικά"
+   },
+   "lang_be": {
+      "message": "Λευκορωσικά"
+   },
+   "lang_bg": {
+      "message": "Βουλγαρικά"
+   },
+   "lang_bn": {
+      "message": "Μπενγκάλι"
+   },
+   "lang_bs": {
+      "message": "Βοσνιακά"
+   },
+   "lang_ca": {
+      "message": "Καταλανικά"
+   },
+   "lang_ceb": {
+      "message": "Σεμπουάνο"
+   },
+   "lang_co": {
+      "message": "Κορσικανικά"
+   },
+   "lang_cs": {
+      "message": "Τσεχικά"
+   },
+   "lang_cy": {
+      "message": "Ουαλικά"
+   },
+   "lang_da": {
+      "message": "Δανικά"
+   },
+   "lang_de": {
+      "message": "Γερμανικά"
+   },
+   "lang_el": {
+      "message": "Ελληνικά"
+   },
+   "lang_en": {
+      "message": "Αγγλικά"
+   },
+   "lang_en_GB": {
+      "message": "Αγγλικά (Βρετανικά)"
+   },
+   "lang_en_US": {
+      "message": "Αγγλικά (Αμερικανικά)"
+   },
+   "lang_eo": {
+      "message": "Εσπεράντο"
+   },
+   "lang_es": {
+      "message": "Spanish"
+   },
+   "lang_et": {
+      "message": "Εσθονικά"
+   },
+   "lang_eu": {
+      "message": "Βασκικά"
+   },
+   "lang_fa": {
+      "message": "Persian"
+   },
+   "lang_fi": {
+      "message": "Φινλανδικά"
+   },
+   "lang_fr": {
+      "message": "Γαλλικά"
+   },
+   "lang_fy": {
+      "message": "Φριζικά"
+   },
+   "lang_ga": {
+      "message": "Ιρλανδικά"
+   },
+   "lang_gd": {
+      "message": "Scottish Gaelic"
+   },
+   "lang_gl": {
+      "message": "Γαλικικά"
+   },
+   "lang_gu": {
+      "message": "Γκουγιαράτι"
+   },
+   "lang_ha": {
+      "message": "Χάουσα"
+   },
+   "lang_haw": {
+      "message": "Χαβανεζικά"
+   },
+   "lang_he": {
+      "message": "Εβραϊκά"
+   },
+   "lang_hi": {
+      "message": "Χίντι"
+   },
+   "lang_hmn": {
+      "message": "Monk"
+   },
+   "lang_hr": {
+      "message": "Κροατικά"
+   },
+   "lang_ht": {
+      "message": "Αϊτιανά"
+   },
+   "lang_hu": {
+      "message": "Ουγγρικά"
+   },
+   "lang_hy": {
+      "message": "Αρμενικά"
+   },
+   "lang_id": {
+      "message": "Ινδονησιακά"
+   },
+   "lang_ig": {
+      "message": "Ίγκμπο"
+   },
+   "lang_is": {
+      "message": "Ισλανδικά"
+   },
+   "lang_it": {
+      "message": "Ιταλικά"
+   },
+   "lang_ja": {
+      "message": "Ιαπωνικά"
+   },
+   "lang_jv": {
+      "message": "Javanese"
+   },
+   "lang_ka": {
+      "message": "Γεωργιανά"
+   },
+   "lang_kk": {
+      "message": "Kazakh"
+   },
+   "lang_km": {
+      "message": "Khmer"
+   },
+   "lang_kn": {
+      "message": "Kannada"
+   },
+   "lang_ko": {
+      "message": "Korean"
+   },
+   "lang_ku": {
+      "message": "Kurdish"
+   },
+   "lang_ky": {
+      "message": "Kirghiz"
+   },
+   "lang_la": {
+      "message": "Latin"
+   },
+   "lang_lb": {
+      "message": "Luxembourgish"
+   },
+   "lang_lo": {
+      "message": "Laotian"
+   },
+   "lang_lt": {
+      "message": "Lithuanian"
+   },
+   "lang_lv": {
+      "message": "Latvian"
+   },
+   "lang_mg": {
+      "message": "Malagasy"
+   },
+   "lang_mi": {
+      "message": "Maori"
+   },
+   "lang_mk": {
+      "message": "Macedonian"
+   },
+   "lang_ml": {
+      "message": "Malayalam"
+   },
+   "lang_mn": {
+      "message": "Mongolian"
+   },
+   "lang_mr": {
+      "message": "Marathi"
+   },
+   "lang_ms": {
+      "message": "Malay"
+   },
+   "lang_mt": {
+      "message": "Maltese"
+   },
+   "lang_my": {
+      "message": "Myanmar"
+   },
+   "lang_nb": {
+      "message": "Νορβηγικά (bokmål)"
+   },
+   "lang_ne": {
+      "message": "Nepali"
+   },
+   "lang_nl": {
+      "message": "Ολλανδικά"
+   },
+   "lang_no": {
+      "message": "Norwegian"
+   },
+   "lang_ny": {
+      "message": "Τσιούα"
+   },
+   "lang_or": {
+      "message": "Odia (Oriya)"
+   },
+   "lang_pa": {
+      "message": "Punjabi"
+   },
+   "lang_pl": {
+      "message": "Polish"
+   },
+   "lang_ps": {
+      "message": "Pushto"
+   },
+   "lang_pt": {
+      "message": "Portuguese"
+   },
+   "lang_pt_BR": {
+      "message": "Πορτογαλικά, (Βραζιλιάνικα)"
+   },
+   "lang_pt_PT": {
+      "message": "Portuguese"
+   },
+   "lang_ro": {
+      "message": "Romanian"
+   },
+   "lang_ru": {
+      "message": "Russian"
+   },
+   "lang_rw": {
+      "message": "Kinyarwanda"
+   },
+   "lang_sd": {
+      "message": "Sindhi"
+   },
+   "lang_si": {
+      "message": "Sinhala"
+   },
+   "lang_sk": {
+      "message": "Slovak"
+   },
+   "lang_sl": {
+      "message": "Slovenian"
+   },
+   "lang_sm": {
+      "message": "Samoan"
+   },
+   "lang_sn": {
+      "message": "Shona"
+   },
+   "lang_so": {
+      "message": "Somali"
+   },
+   "lang_sq": {
+      "message": "Αλβανικά"
+   },
+   "lang_sr": {
+      "message": "Serbian"
+   },
+   "lang_st": {
+      "message": "Sesotho"
+   },
+   "lang_su": {
+      "message": "Sundanese"
+   },
+   "lang_sv": {
+      "message": "Swedish"
+   },
+   "lang_sw": {
+      "message": "Swahili"
+   },
+   "lang_ta": {
+      "message": "Tamil"
+   },
+   "lang_te": {
+      "message": "Τελούγκου"
+   },
+   "lang_tg": {
+      "message": "Tajiki"
+   },
+   "lang_th": {
+      "message": "Ταϊλανδικά"
+   },
+   "lang_tk": {
+      "message": "Τουρκμενικά"
+   },
+   "lang_tl": {
+      "message": "Tagalog"
+   },
+   "lang_tr": {
+      "message": "Τουρκικά"
+   },
+   "lang_tt": {
+      "message": "Ταταρικά"
+   },
+   "lang_ug": {
+      "message": "Ουιγκούρ"
+   },
+   "lang_uk": {
+      "message": "Ουκρανικά"
+   },
+   "lang_ur": {
+      "message": "Ούρντου"
+   },
+   "lang_uz": {
+      "message": "Ουζμπεκικά"
+   },
+   "lang_vi": {
+      "message": "Βιετναμεζικά"
+   },
+   "lang_xh": {
+      "message": "Κχόσα"
+   },
+   "lang_yi": {
+      "message": "Γίντις"
+   },
+   "lang_yo": {
+      "message": "Γιορούμπα"
+   },
+   "lang_zh": {
+      "message": "Κινεζικά"
+   },
+   "lang_zh_CN": {
+      "message": "Κινεζικά (απλοποιημένα)"
+   },
+   "lang_zh_TW": {
+      "message": "Κινεζικά (Παραδοσιακά)"
+   },
+   "lang_zu": {
+      "message": "Ζουλού"
+   },
+   "leftLabel": {
+      "message": "Αριστερά"
+   },
+   "licenseLabel": {
+      "message": "Άδεια χρήσης"
+   },
+   "lightLabel": {
+      "message": "Ανοιχτόχρωμο"
+   },
+   "listenLabel": {
+      "message": "Εκφώνηση"
+   },
+   "menuLabel": {
+      "message": "Μενού πλαισίου"
+   },
+   "modifierKeyLabel": {
+      "message": "Πλήκτρο Τροποποίησης"
+   },
+   "networkError": {
+      "message": "Σφάλμα: Ελέγξτε την κατάσταση σύνδεσης του δικτύου."
+   },
+   "newTabLabel": {
+      "message": "Νέα καρτέλα"
+   },
+   "openInDeeplLabel": {
+      "message": "Άνοιγμα στη μετάφραση DeepL"
+   },
+   "openInGoogleLabel": {
+      "message": "Χρήση της μετάφρασης Google"
+   },
+   "openPopupDescription": {
+      "message": "Άνοιγμα του αναδυόμενου παραθύρου της γραμμής εργαλείων"
+   },
+   "otherLabel": {
+      "message": "Άλλο"
+   },
+   "pageTranslationLabel": {
+      "message": "Μετάφραση σελίδας"
+   },
+   "pageTranslationOpenToCaptionLabel": {
+      "message": "Καθορίστε την καρτέλα εμφάνισης των αποτελεσμάτων μετάφρασης της σελίδας."
+   },
+   "pageTranslationOpenToLabel": {
+      "message": "Καρτέλα εμφάνισης αποτελεσμάτων μετάφρασης"
+   },
+   "panelStyleCaptionLabel": {
+      "message": "Καθορίστε το στυλ του πλαισίου μετάφρασης που εμφανίζεται στην ιστοσελίδα."
+   },
+   "panelStyleLabel": {
+      "message": "Πλαίσιο μεταφράσεων"
+   },
+   "positionOffsetLabel": {
+      "message": "Θέση εμφάνισης - Μετατόπιση"
+   },
+   "privacyPolicyLabel": {
+      "message": "Πολιτική απορρήτου"
+   },
+   "recentLangLabel": {
+      "message": "Πρόσφατες γλώσσες"
+   },
+   "referencePointLabel": {
+      "message": "Θέση εμφάνισης - Σημείο αναφοράς"
+   },
+   "reset": {
       "message": "Επαναφορά"
    },
-   "7720080731342973504": {
-      "message": "Εμφάνιση εικονιδίου στο οποίο μπορώ να κάνω κλικ για να εμφανιστεί το αναδυόμενο παράθυρο."
+   "resetSettingsButtonLabel": {
+      "message": "Επαναφορά"
    },
-   "8121604685132229235": {
-      "message": "Απόρρητο"
+   "resetSettingsCaptionLabel": {
+      "message": "Επαναφορά αρχικών ρυθμίσεων."
    },
-   "8310989585281680561": {
-      "message": "Να εμφανίζεται το εικονίδιο ακόμη και αν η σελίδα είναι στη γλώσσα μου."
+   "resetSettingsLabel": {
+      "message": "Επαναφορά"
    },
-   "8639639632686471366": {
-      "message": "Αποθήκευση"
+   "resultFontColorLabel": {
+      "message": "Χρώμα γραμματοσειράς του μεταφρασμένου κειμένου"
    },
-   "8969005060131950570": {
-      "message": "Μετάφραση Google"
+   "rightLabel": {
+      "message": "Δεξιά"
    },
-   "MSG_BROWSER_ACTION_TITLE": {
-      "message": "2509634311667449183"
+   "secondTargetLangCaptionLabel": {
+      "message": "Επιλέξτε την δεύτερη προεπιλεγμένη γλώσσα-στόχο."
    },
-   "MSG_DESCRIPTION": {
-      "message": "5636646071825253269"
+   "secondTargetLangLabel": {
+      "message": "Δευτερεύουσα Γλώσσα προς μετάφραση"
    },
-   "MSG_FOOTER_OPTIONS": {
-      "message": "3955566821402057"
+   "setKeyboardShortCutsMessage": {
+      "message": "Ορισμός συντομεύσεων πληκτρολογίου."
    },
-   "MSG_FOOTER_TRANSLATE": {
-      "message": "8969005060131950570"
+   "settingsLabel": {
+      "message": "Ρυθμίσεις"
    },
-   "MSG_LEARN_MORE": {
-      "message": "7432447050681380507"
+   "shiftLabel": {
+      "message": "Shift"
    },
-   "MSG_MORE": {
-      "message": "3715106636322454053"
+   "shortcutsLabel": {
+      "message": "Συντομεύσεις"
    },
-   "MSG_OFF": {
-      "message": "6997490218739615323"
+   "showLink": {
+      "message": "Μετάφραση αυτής της σελίδας"
    },
-   "MSG_OPEN_IN_TRANSLATE": {
-      "message": "5265851802920685748"
+   "sponsorsLabel": {
+      "message": "Χορηγοί"
    },
-   "MSG_OPTIONS_ALWAYS_SHOW_ICON": {
-      "message": "8310989585281680561"
+   "styleLabel": {
+      "message": "Τεχνοτροπία"
    },
-   "MSG_OPTIONS_FOOTER_HOMEPAGE": {
-      "message": "3798355593581482387"
+   "systemLabel": {
+      "message": "Σύστημα"
    },
-   "MSG_OPTIONS_FOOTER_PRIVACY": {
-      "message": "8121604685132229235"
+   "targetLangCaptionLabel": {
+      "message": "Επιλέξτε την προεπιλεγμένη γλώσσα-στόχο."
    },
-   "MSG_OPTIONS_ICON_DESC": {
-      "message": "7720080731342973504"
+   "targetLangLabel": {
+      "message": "Γλώσσα-στόχος"
    },
-   "MSG_OPTIONS_LANG": {
-      "message": "1442994382865027284"
+   "themeCaptionLabel": {
+      "message": "Καθορίστε το θέμα χρωμάτων."
    },
-   "MSG_OPTIONS_NONE_DESC": {
-      "message": "4115247474741222238"
+   "themeLabel": {
+      "message": "Θέμα"
    },
-   "MSG_OPTIONS_NONE_TIP": {
-      "message": "4799572612327798818"
+   "toolbarLabel": {
+      "message": "Εμφάνιση αναδυόμενης γραμμής εργαλείων"
    },
-   "MSG_OPTIONS_PAGE_TITLE": {
-      "message": "719896791478226289"
+   "topLabel": {
+      "message": "Πάνω"
    },
-   "MSG_OPTIONS_POPUP": {
-      "message": "564411404725368794"
+   "topLeftLabel": {
+      "message": "Πάνω αριστερά"
    },
-   "MSG_OPTIONS_POPUP_DESC": {
-      "message": "214421942080869713"
+   "topRightLabel": {
+      "message": "Πάνω δεξιά"
    },
-   "MSG_OPTIONS_POPUP_TIP": {
-      "message": "1258862881920637537"
+   "topSelectedTextLabel": {
+      "message": "Πάνω από το επιλεγμένο κείμενο"
    },
-   "MSG_OPTIONS_POPUP_TITLE": {
-      "message": "5029249418176901843"
+   "translateLinkMenu": {
+      "message": "Μετάφραση του επιλεγμένου συνδέσμου"
    },
-   "MSG_OPTIONS_RESET": {
-      "message": "7572626056779822063"
+   "translatePageMenu": {
+      "message": "Μετάφραση της σελίδας"
    },
-   "MSG_OPTIONS_SAVE": {
-      "message": "8639639632686471366"
+   "translateTextMenu": {
+      "message": "Μετάφραση επιλεγμένου κειμένου"
    },
-   "MSG_OPTIONS_SAVED_STATUS": {
-      "message": "2188433896094691489"
+   "translationApiLabel": {
+      "message": "Μηχανή μετάφρασης"
    },
-   "MSG_OPTIONS_TITLE": {
-      "message": "6522250354200336197"
+   "typeLetterMessage": {
+      "message": "Πληκτρολογήστε ένα γράμμα"
    },
-   "MSG_TRANSLATE": {
-      "message": "2823656161254750288"
+   "typeShortcutMessage": {
+      "message": "Πληκτρολογήστε μία συντόμευση"
    },
-   "MSG_TRANSLATE_PAGE_INFO": {
-      "message": "240104395545014795"
+   "unavailableError": {
+      "message": "Σφάλμα: Υπέρβαση ορίου χρήσης της υπηρεσίας. Περιμένετε λίγο και δοκιμάστε ξανά."
    },
-   "MSG_TRANSLATION_ERROR": {
-      "message": "6131124164729815942"
+   "unknownError": {
+      "message": "Σφάλμα: Άγνωστο λάθος"
+   },
+   "waitTime2CaptionLabel": {
+      "message": "Αν μεταφράζετε πολλές φορές σε σύντομο χρονικό διάστημα, μπορεί να τεθεί εκτός λειτουργίας για λίγο."
+   },
+   "waitTimeCaptionLabel": {
+      "message": "Καθορίστε το χρόνο αναμονής από την εισαγωγή ενός χαρακτήρα ως την εκκίνηση της μετάφρασης. (χιλιοστά δευτερολέπτου)"
+   },
+   "waitTimeLabel": {
+      "message": "Χρόνος αναμονής για μετάφραση"
+   },
+   "webPageLabel": {
+      "message": "Ιστοσελίδα"
+   },
+   "whenSelectTextLabel": {
+      "message": "Ενέργεια όταν επιλέγεται κείμενο"
+   },
+   "widthLabel": {
+      "message": "Πλάτος"
    }
 }

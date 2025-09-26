@@ -1,164 +1,818 @@
 {
-   "1258862881920637537": {
-      "message": "Jokainen Chrome-selaimessa valittu teksti lähetetään Google-palvelimeen, joka määrittää, tarvitaanko käännöstä."
+   "additionalPermissionCaptionLabel": {
+      "message": "Additional permissions are required to use Simple Translate on web pages."
    },
-   "1442994382865027284": {
-      "message": "Ensisijainen kieleni:"
+   "additionalPermissionLabel": {
+      "message": "Enable translation on web pages"
    },
-   "214421942080869713": {
-      "message": "Avaa ponnahdusikkuna heti."
+   "addonPageLabel": {
+      "message": "Lisäosan sivu"
    },
-   "2188433896094691489": {
-      "message": "Valinnat tallennettu."
+   "addonUrl": {
+      "message": "https://addons.mozilla.org/fi/firefox/addon/simple-translate/?src=optionpage"
    },
-   "240104395545014795": {
-      "message": "Sivujen kääntäminen on sisäänrakennettu Chromeen."
+   "allLangLabel": {
+      "message": "Kaikki kielet"
    },
-   "2509634311667449183": {
-      "message": "Google-kääntäjä\n\nKäännä hiiren ykköspainikkeella.\nNäytä asetukset hiiren kakkospainikkeella."
+   "altLabel": {
+      "message": "Alt"
    },
-   "2823656161254750288": {
-      "message": "Käännä"
+   "amazonTitleLabel": {
+      "message": "amazon.co.jp eGift-lahjakortit"
    },
-   "3715106636322454053": {
-      "message": "LISÄÄ »"
+   "amazonUrl": {
+      "message": "https://www.amazon.co.jp/dp/B004N3APGO?language=fi_FI"
    },
-   "3798355593581482387": {
-      "message": "Google-kääntäjän etusivu"
+   "backersLabel": {
+      "message": "Tukijat"
    },
-   "3955566821402057": {
-      "message": "Laajennusvalinnat"
+   "bgColorLabel": {
+      "message": "Taustan väri"
    },
-   "4115247474741222238": {
-      "message": "Älä näytä kuvaketta tai ponnahdusikkunaa."
+   "bottomLabel": {
+      "message": "Alhaalla"
    },
-   "4799572612327798818": {
-      "message": "Voit silti kääntää valitun tekstin klikkaamalla Google Translate -laajennuksen kuvaketta."
+   "bottomLeftLabel": {
+      "message": "Alavasemmalla"
    },
-   "5029249418176901843": {
-      "message": "Kun valitsen sanan tai lauseen:"
+   "bottomRightLabel": {
+      "message": "Alaoikealla"
    },
-   "5265851802920685748": {
-      "message": "AVAA GOOGLE-KÄÄNTÄJÄSSÄ"
+   "bottomSelectedTextLabel": {
+      "message": "Valitun tekstin alareunassa"
    },
-   "5636646071825253269": {
-      "message": "Katsele käännöksiä helposti verkkoa selatessasi. Palvelun tarjoaa Google-kääntäjän tiimi."
+   "buttonPositionLabel": {
+      "message": "Sijainti näytöllä"
    },
-   "564411404725368794": {
-      "message": "Ponnahduskäännökset:"
+   "buttonSizeLabel": {
+      "message": "Koko"
    },
-   "6131124164729815942": {
-      "message": "Virhe käännöstä noudettaessa. Tarkista verkkoyhteys."
+   "buttonStyleCaptionLabel": {
+      "message": "Määritä verkkosivulla näytettävän käännöspainikkeen tyyli."
    },
-   "6522250354200336197": {
-      "message": "Chrome-laajennusvalinnat"
+   "buttonStyleLabel": {
+      "message": "Käännöspainike"
    },
-   "6997490218739615323": {
-      "message": "POISTA PONNAHDUS KÄYTÖSTÄ"
+   "candidateFontColorLabel": {
+      "message": "Käännösehdokkaiden tekstin väri"
    },
-   "719896791478226289": {
-      "message": "Google-kääntäjän laajennusasetukset"
+   "clear": {
+      "message": "Tyhjennä"
    },
-   "7432447050681380507": {
-      "message": "LUE LISÄÄ"
+   "clickedPointLabel": {
+      "message": "Painetulla pisteellä"
    },
-   "7572626056779822063": {
+   "cmdLabel": {
+      "message": "Command"
+   },
+   "copiedLabel": {
+      "message": "Kopioitu."
+   },
+   "copyLabel": {
+      "message": "Kopioi"
+   },
+   "ctrlLabel": {
+      "message": "Ctrl"
+   },
+   "currentTabLabel": {
+      "message": "Nykyinen välilehti"
+   },
+   "darkLabel": {
+      "message": "Tumma"
+   },
+   "deeplApiCaptionLabel": {
+      "message": "Käytä DeepL API:a. Todennusavaimen hankinta edellyttää DeepL API Free tai DeepL API Pro -rekisteröintiä."
+   },
+   "deeplApiLabel": {
+      "message": "DeepL API"
+   },
+   "deeplAuthError": {
+      "message": "Virhe: DeepL API -todennus epäonnistui. Määritä todennusavain ja tilaus asetussivulta oikein."
+   },
+   "deeplAuthKeyCaptionLabel": {
+      "message": "Syötä DeepL API:n todennusavain."
+   },
+   "deeplAuthKeyLabel": {
+      "message": "Todennusavain"
+   },
+   "deeplFreeLabel": {
+      "message": "DeepL API Free"
+   },
+   "deeplPlanCaptionLabel": {
+      "message": "Valitse rekisteröimäsi DeepL API -tilaus."
+   },
+   "deeplPlanLabel": {
+      "message": "DeepL API -tilaus"
+   },
+   "deeplProLabel": {
+      "message": "DeepL API Pro"
+   },
+   "disableOnThisPage": {
+      "message": "Älä käytä käännöstä tällä sivulla"
+   },
+   "disableTranslationLabel": {
+      "message": "Poista käännös käytöstä"
+   },
+   "disableUrlListCaptionLabel": {
+      "message": "Jos sivun URL-osoite löytyy listalta, poistetaan käännös verkkosivulla käytöstä. Listalla voidaan käyttää \"*\"-jokerimerkkiä."
+   },
+   "disableUrlListLabel": {
+      "message": "URL-lista käännöksen käytöstä poistoon"
+   },
+   "displayDirectionLabel": {
+      "message": "Sijainti näytöllä - Suunta"
+   },
+   "donateLabel": {
+      "message": "Lahjoita"
+   },
+   "donateWithPaypalLabel": {
+      "message": "Lahjoita PayPalilla"
+   },
+   "donationCaptionLabel": {
+      "message": "Kiitos Simple Translaten käytöstä.\u003Cbr>Tukesi merkitsee paljon, koska kehitän lisäosaa edelleen.\u003Cbr>Jos pidät Simple Translatesta, olisin kiitollinen, jos harkitsisit lahjoittamista."
+   },
+   "donationLabel": {
+      "message": "Tee lahjoitus, kiitos"
+   },
+   "dontshowbuttonCaptionlabel": {
+      "message": "Älä näytä käännöspainiketta tai käännöspaneelia."
+   },
+   "dontshowbuttonlabel": {
+      "message": "Älä näytä painiketta tai paneelia"
+   },
+   "enableLabel": {
+      "message": "Enable"
+   },
+   "enableOnThisPage": {
+      "message": "Käytä käännöstä tällä sivulla"
+   },
+   "exportButtonLabel": {
+      "message": "Vie"
+   },
+   "exportSettingsCaptionLabel": {
+      "message": "Tallenna asetukset tietokoneelle JSON-tiedostona."
+   },
+   "exportSettingsLabel": {
+      "message": "Vie asetukset"
+   },
+   "extDescription": {
+      "message": "Käännä valittu tai kirjoitettu teksti verkkosivuilla nopeasti. Tukee Google Kääntäjän ja DeepL:n API:a."
+   },
+   "extName": {
+      "message": "Simple Translate"
+   },
+   "extensionPageLabel": {
+      "message": "Laajennuksen sivu"
+   },
+   "fontSizeLabel": {
+      "message": "Tekstin koko"
+   },
+   "generalLabel": {
+      "message": "Yleiset"
+   },
+   "googleApiCaptionLabel": {
+      "message": "Käytä Google Kääntäjä API:a. Ei vaadi rekisteröitymistä."
+   },
+   "googleApiLabel": {
+      "message": "Google Kääntäjä API"
+   },
+   "heightLabel": {
+      "message": "Korkeus"
+   },
+   "howToUseDeeplLabel": {
+      "message": "Miten DeepL API rekisteröidään"
+   },
+   "ifAutoTranslateCaptionLabel": {
+      "message": "Näytä käännöspaneeli suoraan näyttämättä painiketta."
+   },
+   "ifAutoTranslateLabel": {
+      "message": "Näytä käännöspaneeli"
+   },
+   "ifChangeSecondLangCaptionLabel": {
+      "message": "Tunnistaa syötetyn tekstin kielen ja jos se vastaa oletusarvoista kohdekieltä, käännetään se toissijaiselle kielelle."
+   },
+   "ifChangeSecondLangLabel": {
+      "message": "Vaihda toissijaiseen kieleen automaattisesti"
+   },
+   "ifChangeSecondLangOnPageCaptionLabel": {
+      "message": "Tunnistaa valitun tekstin kielen ja jos se vastaa oletusarvoista kohdekieltä, käännetään se toissijaiselle kielelle."
+   },
+   "ifCheckLangCaptionLabel": {
+      "message": "Tunnistaa valitun tekstin kielen, eikä painiketta näytetä, jos kieli vastaa kohdekieltä."
+   },
+   "ifCheckLangLabel": {
+      "message": "Älä näytä painiketta, jos käännöstä ei tarvita"
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedCaptionLabel": {
+      "message": "Näytä käännös vain painettaessa määritettyä vaihtonäppäintä."
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedLabel": {
+      "message": "Käännä painettaessa vaihtonäppäintä"
+   },
+   "ifShowButtonCaptionLabel": {
+      "message": "Näytä käännöspainike paneelin avaamiseksi sitä painamalla."
+   },
+   "ifShowButtonLabel": {
+      "message": "Näytä käännöspainike"
+   },
+   "ifShowCandidateCaptionLabel": {
+      "message": "Näytä useita käännösehdokkaita käännettäessä yksittäinen sana."
+   },
+   "ifShowCandidateLabel": {
+      "message": "Näytä käännösehdokkaat"
+   },
+   "ifShowMenuCaptionLabel": {
+      "message": "Lisää kohteet verkkosivua tai välilehteä hiiren kakkospainikkeella painettaessa avautuvaan kontekstivalikkoon."
+   },
+   "ifShowMenuLabel": {
+      "message": "Näytä sisältövalikko"
+   },
+   "ignoredDocumentLangCaptionLabel": {
+      "message": "Poista käännös käytöstä, jos sivun HTML-elementin kieli-attribuutti löytyy listalta. Syötä kielitagit pilkulla eroteltuna."
+   },
+   "ignoredDocumentLangLabel": {
+      "message": "Älä käännä kieliattribuutin perusteella"
+   },
+   "importButtonLabel": {
+      "message": "Tuo"
+   },
+   "importSettingsCaptionLabel": {
+      "message": "Lataa tietokoneelle tallennettu asetustiedosto."
+   },
+   "importSettingsLabel": {
+      "message": "Tuo asetukset"
+   },
+   "includeMacModifierKeysMessage": {
+      "message": "Sisällytä joko Command, Ctrl tai Alt"
+   },
+   "includeModifierKeysMessage": {
+      "message": "Sisällytä joko Ctrl tai Alt"
+   },
+   "informationLabel": {
+      "message": "Tiedot"
+   },
+   "initialTextArea": {
+      "message": "Syötä teksti"
+   },
+   "invalidLetterMessage": {
+      "message": "Kirjain ei ole käytettävissä"
+   },
+   "invalidShortcutMessage": {
+      "message": "Näppäinyhdistelmä ei ole käytettävissä"
+   },
+   "isDebugModeCaptionLabel": {
+      "message": "Kun vianetsintätila on käytössä, toimitetaan loki vianetsijälle."
+   },
+   "isDebugModeLabel": {
+      "message": "Käytä vianetsintätilaa"
+   },
+   "isDisabledInCodeElementCaptionLabel": {
+      "message": "Älä näytä käännöspainiketta tai -paneelia valittaessa tekstiä kooditageista."
+   },
+   "isDisabledInCodeElementLabel": {
+      "message": "Älä käytä käännöstä kooditageissa"
+   },
+   "isDisabledInTextFieldsCaptionLabel": {
+      "message": "Älä näytä käännöspainiketta tai -paneelia valittaessa tekstiä tekstikentistä."
+   },
+   "isDisabledInTextFieldsLabel": {
+      "message": "Älä käytä käännöstä tekstikentissä"
+   },
+   "isOverrideColorsLabel": {
+      "message": "Korvaa oletusvärit alla olevilla väreillä"
+   },
+   "isShowOptionsPageWhenUpdatedCaptionLabel": {
+      "message": "Avaa asetusivu Simple Translaten päivittyessä. Näet päivityksen sisällön nopeasti."
+   },
+   "isShowOptionsPageWhenUpdatedLabel": {
+      "message": "Avaa asetussivu päivityksen yhteydessä"
+   },
+   "keyboardShortcutsLabel": {
+      "message": "Näppäinyhdistelmät"
+   },
+   "lang_af": {
+      "message": "Afrikaans"
+   },
+   "lang_am": {
+      "message": "Amhara"
+   },
+   "lang_ar": {
+      "message": "Arabia"
+   },
+   "lang_az": {
+      "message": "Azeri"
+   },
+   "lang_be": {
+      "message": "Valkovenäjä"
+   },
+   "lang_bg": {
+      "message": "Bulgaria"
+   },
+   "lang_bn": {
+      "message": "Bengali"
+   },
+   "lang_bs": {
+      "message": "Bosnia"
+   },
+   "lang_ca": {
+      "message": "Katalaani"
+   },
+   "lang_ceb": {
+      "message": "Cebuano"
+   },
+   "lang_co": {
+      "message": "Korsika"
+   },
+   "lang_cs": {
+      "message": "Tšekki"
+   },
+   "lang_cy": {
+      "message": "Kymri"
+   },
+   "lang_da": {
+      "message": "Tanska"
+   },
+   "lang_de": {
+      "message": "Saksa"
+   },
+   "lang_el": {
+      "message": "Kreikka"
+   },
+   "lang_en": {
+      "message": "Englanti"
+   },
+   "lang_en_GB": {
+      "message": "Brittienglanti"
+   },
+   "lang_en_US": {
+      "message": "Amerikanenglanti"
+   },
+   "lang_eo": {
+      "message": "Esperanto"
+   },
+   "lang_es": {
+      "message": "Espanja"
+   },
+   "lang_et": {
+      "message": "Viro"
+   },
+   "lang_eu": {
+      "message": "Baski"
+   },
+   "lang_fa": {
+      "message": "Persia"
+   },
+   "lang_fi": {
+      "message": "Suomi"
+   },
+   "lang_fr": {
+      "message": "Ranska"
+   },
+   "lang_fy": {
+      "message": "Friisi"
+   },
+   "lang_ga": {
+      "message": "Iiri"
+   },
+   "lang_gd": {
+      "message": "Gaeli"
+   },
+   "lang_gl": {
+      "message": "Galicia"
+   },
+   "lang_gu": {
+      "message": "Gudžarati"
+   },
+   "lang_ha": {
+      "message": "Hausa"
+   },
+   "lang_haw": {
+      "message": "Havaiji"
+   },
+   "lang_he": {
+      "message": "Heprea"
+   },
+   "lang_hi": {
+      "message": "Hindi"
+   },
+   "lang_hmn": {
+      "message": "Hmong"
+   },
+   "lang_hr": {
+      "message": "Kroaatti"
+   },
+   "lang_ht": {
+      "message": "Haiti"
+   },
+   "lang_hu": {
+      "message": "Unkari"
+   },
+   "lang_hy": {
+      "message": "Armenia"
+   },
+   "lang_id": {
+      "message": "Indonesia"
+   },
+   "lang_ig": {
+      "message": "Igbo"
+   },
+   "lang_is": {
+      "message": "Islanti"
+   },
+   "lang_it": {
+      "message": "Italia"
+   },
+   "lang_ja": {
+      "message": "Japani"
+   },
+   "lang_jv": {
+      "message": "Jaava"
+   },
+   "lang_ka": {
+      "message": "Georgia"
+   },
+   "lang_kk": {
+      "message": "Kazakki"
+   },
+   "lang_km": {
+      "message": "Khmer"
+   },
+   "lang_kn": {
+      "message": "Kanada"
+   },
+   "lang_ko": {
+      "message": "Korea"
+   },
+   "lang_ku": {
+      "message": "Kurdi"
+   },
+   "lang_ky": {
+      "message": "Kirgiisi"
+   },
+   "lang_la": {
+      "message": "Latina"
+   },
+   "lang_lb": {
+      "message": "Luxemburg"
+   },
+   "lang_lo": {
+      "message": "Lao"
+   },
+   "lang_lt": {
+      "message": "Liettua"
+   },
+   "lang_lv": {
+      "message": "Latvia"
+   },
+   "lang_mg": {
+      "message": "Malagassi"
+   },
+   "lang_mi": {
+      "message": "Maori"
+   },
+   "lang_mk": {
+      "message": "Makedonia"
+   },
+   "lang_ml": {
+      "message": "Malajalam"
+   },
+   "lang_mn": {
+      "message": "Mongolia"
+   },
+   "lang_mr": {
+      "message": "Marathi"
+   },
+   "lang_ms": {
+      "message": "Malaiji"
+   },
+   "lang_mt": {
+      "message": "Malta"
+   },
+   "lang_my": {
+      "message": "Burma"
+   },
+   "lang_nb": {
+      "message": "Norwegian (bokmål)"
+   },
+   "lang_ne": {
+      "message": "Nepali"
+   },
+   "lang_nl": {
+      "message": "Hollanti"
+   },
+   "lang_no": {
+      "message": "Norja"
+   },
+   "lang_ny": {
+      "message": "Njandža"
+   },
+   "lang_or": {
+      "message": "Orija (oriya)"
+   },
+   "lang_pa": {
+      "message": "Punjabi"
+   },
+   "lang_pl": {
+      "message": "Puola"
+   },
+   "lang_ps": {
+      "message": "Paštu"
+   },
+   "lang_pt": {
+      "message": "Portugali"
+   },
+   "lang_pt_BR": {
+      "message": "Portugali (Brasilia)"
+   },
+   "lang_pt_PT": {
+      "message": "Portugali"
+   },
+   "lang_ro": {
+      "message": "Romania"
+   },
+   "lang_ru": {
+      "message": "Venäjä"
+   },
+   "lang_rw": {
+      "message": "Ruanda"
+   },
+   "lang_sd": {
+      "message": "Sindhi"
+   },
+   "lang_si": {
+      "message": "Sinhala"
+   },
+   "lang_sk": {
+      "message": "Slovakki"
+   },
+   "lang_sl": {
+      "message": "Slovenia"
+   },
+   "lang_sm": {
+      "message": "Samoa"
+   },
+   "lang_sn": {
+      "message": "Šona"
+   },
+   "lang_so": {
+      "message": "Somali"
+   },
+   "lang_sq": {
+      "message": "Albania"
+   },
+   "lang_sr": {
+      "message": "Serbia"
+   },
+   "lang_st": {
+      "message": "Sesotho"
+   },
+   "lang_su": {
+      "message": "Sunda"
+   },
+   "lang_sv": {
+      "message": "Ruotsi"
+   },
+   "lang_sw": {
+      "message": "Swahili"
+   },
+   "lang_ta": {
+      "message": "Tamil"
+   },
+   "lang_te": {
+      "message": "Telugu"
+   },
+   "lang_tg": {
+      "message": "Tadžikki"
+   },
+   "lang_th": {
+      "message": "Thai"
+   },
+   "lang_tk": {
+      "message": "Turkmeeni"
+   },
+   "lang_tl": {
+      "message": "Tagalog"
+   },
+   "lang_tr": {
+      "message": "Turkki"
+   },
+   "lang_tt": {
+      "message": "Tataari"
+   },
+   "lang_ug": {
+      "message": "Uiguuri"
+   },
+   "lang_uk": {
+      "message": "Ukraina"
+   },
+   "lang_ur": {
+      "message": "Urdu"
+   },
+   "lang_uz": {
+      "message": "Uzbekki"
+   },
+   "lang_vi": {
+      "message": "Vietnam"
+   },
+   "lang_xh": {
+      "message": "Xhosa"
+   },
+   "lang_yi": {
+      "message": "Jiddiš"
+   },
+   "lang_yo": {
+      "message": "Joruba"
+   },
+   "lang_zh": {
+      "message": "Kiina"
+   },
+   "lang_zh_CN": {
+      "message": "Kiina (yksinkertaistettu)"
+   },
+   "lang_zh_TW": {
+      "message": "Kiina (perinteinen)"
+   },
+   "lang_zu": {
+      "message": "Zulu"
+   },
+   "leftLabel": {
+      "message": "Vasemmalla"
+   },
+   "licenseLabel": {
+      "message": "Lisenssi"
+   },
+   "lightLabel": {
+      "message": "Vaalea"
+   },
+   "listenLabel": {
+      "message": "Kuuntele"
+   },
+   "menuLabel": {
+      "message": "Sisältövalikko"
+   },
+   "modifierKeyLabel": {
+      "message": "Vaihtonäppäin"
+   },
+   "networkError": {
+      "message": "Virhe: Tarkista verkkoyhteyden tila."
+   },
+   "newTabLabel": {
+      "message": "Uusi välilehti"
+   },
+   "openInDeeplLabel": {
+      "message": "Avaa DeepL Translator -palvelussa"
+   },
+   "openInGoogleLabel": {
+      "message": "Avaa Google Kääntäjä -palvelussa"
+   },
+   "openPopupDescription": {
+      "message": "Avaa työkalupalkin ponnahdus"
+   },
+   "otherLabel": {
+      "message": "Muu"
+   },
+   "pageTranslationLabel": {
+      "message": "Sivun käännös"
+   },
+   "pageTranslationOpenToCaptionLabel": {
+      "message": "Määritä sivun käännöstulosten näyttöön käytettävä välilehti."
+   },
+   "pageTranslationOpenToLabel": {
+      "message": "Välilehti käännöstuloksille"
+   },
+   "panelStyleCaptionLabel": {
+      "message": "Määritä verkkosivulla näytettävän käännöspaneelin tyyli."
+   },
+   "panelStyleLabel": {
+      "message": "Käännöspaneeli"
+   },
+   "positionOffsetLabel": {
+      "message": "Sijainti näytöllä - Poikkeama"
+   },
+   "privacyPolicyLabel": {
+      "message": "Tietosuojakäytäntö"
+   },
+   "recentLangLabel": {
+      "message": "Viimeisimmät kielet"
+   },
+   "referencePointLabel": {
+      "message": "Sijainti näytöllä - Viitepiste"
+   },
+   "reset": {
       "message": "Palauta"
    },
-   "7720080731342973504": {
-      "message": "Näytön kuvake, jota klikkaamalla voin avata ponnahdusikkunan."
+   "resetSettingsButtonLabel": {
+      "message": "Palauta"
    },
-   "8121604685132229235": {
-      "message": "Tietosuoja"
+   "resetSettingsCaptionLabel": {
+      "message": "Palauta kaikkien asetusten oletukset."
    },
-   "8310989585281680561": {
-      "message": "Näytä kuvake, vaikka sivu olisi omalla kielelläni."
+   "resetSettingsLabel": {
+      "message": "Palauta asetukset"
    },
-   "8639639632686471366": {
-      "message": "Tallenna"
+   "resultFontColorLabel": {
+      "message": "Käännöstuloksen tekstin väri"
    },
-   "8969005060131950570": {
-      "message": "Google Kääntäjä"
+   "rightLabel": {
+      "message": "Oikealla"
    },
-   "MSG_BROWSER_ACTION_TITLE": {
-      "message": "2509634311667449183"
+   "secondTargetLangCaptionLabel": {
+      "message": "Valitse toissijainen kohdekieli."
    },
-   "MSG_DESCRIPTION": {
-      "message": "5636646071825253269"
+   "secondTargetLangLabel": {
+      "message": "Toissijainen kieli"
    },
-   "MSG_FOOTER_OPTIONS": {
-      "message": "3955566821402057"
+   "setKeyboardShortCutsMessage": {
+      "message": "Määritä näppäinyhdistelmät."
    },
-   "MSG_FOOTER_TRANSLATE": {
-      "message": "8969005060131950570"
+   "settingsLabel": {
+      "message": "Asetukset"
    },
-   "MSG_LEARN_MORE": {
-      "message": "7432447050681380507"
+   "shiftLabel": {
+      "message": "Shift"
    },
-   "MSG_MORE": {
-      "message": "3715106636322454053"
+   "shortcutsLabel": {
+      "message": "Näppäinyhdistelmät"
    },
-   "MSG_OFF": {
-      "message": "6997490218739615323"
+   "showLink": {
+      "message": "Käännä tämä sivu"
    },
-   "MSG_OPEN_IN_TRANSLATE": {
-      "message": "5265851802920685748"
+   "sponsorsLabel": {
+      "message": "Sponsorit"
    },
-   "MSG_OPTIONS_ALWAYS_SHOW_ICON": {
-      "message": "8310989585281680561"
+   "styleLabel": {
+      "message": "Tyyli"
    },
-   "MSG_OPTIONS_FOOTER_HOMEPAGE": {
-      "message": "3798355593581482387"
+   "systemLabel": {
+      "message": "Järjestelmä"
    },
-   "MSG_OPTIONS_FOOTER_PRIVACY": {
-      "message": "8121604685132229235"
+   "targetLangCaptionLabel": {
+      "message": "Valitse oletusarvoinen kohdekieli."
    },
-   "MSG_OPTIONS_ICON_DESC": {
-      "message": "7720080731342973504"
+   "targetLangLabel": {
+      "message": "Kohdekieli"
    },
-   "MSG_OPTIONS_LANG": {
-      "message": "1442994382865027284"
+   "themeCaptionLabel": {
+      "message": "Määritä väriteema."
    },
-   "MSG_OPTIONS_NONE_DESC": {
-      "message": "4115247474741222238"
+   "themeLabel": {
+      "message": "Teema"
    },
-   "MSG_OPTIONS_NONE_TIP": {
-      "message": "4799572612327798818"
+   "toolbarLabel": {
+      "message": "Työkalupalkin ponnahdus"
    },
-   "MSG_OPTIONS_PAGE_TITLE": {
-      "message": "719896791478226289"
+   "topLabel": {
+      "message": "Ylhäällä"
    },
-   "MSG_OPTIONS_POPUP": {
-      "message": "564411404725368794"
+   "topLeftLabel": {
+      "message": "Ylävasemmalla"
    },
-   "MSG_OPTIONS_POPUP_DESC": {
-      "message": "214421942080869713"
+   "topRightLabel": {
+      "message": "Yläoikealla"
    },
-   "MSG_OPTIONS_POPUP_TIP": {
-      "message": "1258862881920637537"
+   "topSelectedTextLabel": {
+      "message": "Valitun tekstin yläreunassa"
    },
-   "MSG_OPTIONS_POPUP_TITLE": {
-      "message": "5029249418176901843"
+   "translateLinkMenu": {
+      "message": "Käännä valittu linkki"
    },
-   "MSG_OPTIONS_RESET": {
-      "message": "7572626056779822063"
+   "translatePageMenu": {
+      "message": "Käännä tämä sivu"
    },
-   "MSG_OPTIONS_SAVE": {
-      "message": "8639639632686471366"
+   "translateTextMenu": {
+      "message": "Käännä valittu teksti"
    },
-   "MSG_OPTIONS_SAVED_STATUS": {
-      "message": "2188433896094691489"
+   "translationApiLabel": {
+      "message": "Käännösmoottori"
    },
-   "MSG_OPTIONS_TITLE": {
-      "message": "6522250354200336197"
+   "typeLetterMessage": {
+      "message": "Syötä kirjain"
    },
-   "MSG_TRANSLATE": {
-      "message": "2823656161254750288"
+   "typeShortcutMessage": {
+      "message": "Syötä näppäinyhdistelmä"
    },
-   "MSG_TRANSLATE_PAGE_INFO": {
-      "message": "240104395545014795"
+   "unavailableError": {
+      "message": "Virhe: Palvelun käyttörajoitus on saavutettu. Odota hetki ja yritä uudelleen."
    },
-   "MSG_TRANSLATION_ERROR": {
-      "message": "6131124164729815942"
+   "unknownError": {
+      "message": "Virhe: Tuntematon virhe"
+   },
+   "waitTime2CaptionLabel": {
+      "message": "Jos käännät sen useita kertoja lyhyen ajan sisällä, voi sitä olla jonkin aikaa mahdoton käyttää."
+   },
+   "waitTimeCaptionLabel": {
+      "message": "Määritä merkin syötöstä käännöksen alkuun odotettava aika (millisekuntia)."
+   },
+   "waitTimeLabel": {
+      "message": "Käännöksen odotusaika"
+   },
+   "webPageLabel": {
+      "message": "Verkkosivu"
+   },
+   "whenSelectTextLabel": {
+      "message": "Toiminta tekstiä valittaessa"
+   },
+   "widthLabel": {
+      "message": "Leveys"
    }
 }

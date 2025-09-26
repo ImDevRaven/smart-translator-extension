@@ -1,164 +1,818 @@
 {
-   "1258862881920637537": {
-      "message": "A Chrome böngészőben kijelölt minden szöveget elküld a Google szerverének, amely eldönti, hogy meg kell-e jeleníteni a fordítást."
+   "additionalPermissionCaptionLabel": {
+      "message": "Additional permissions are required to use Simple Translate on web pages."
    },
-   "1442994382865027284": {
-      "message": "Elsődleges nyelvem:"
+   "additionalPermissionLabel": {
+      "message": "Enable translation on web pages"
    },
-   "214421942080869713": {
-      "message": "A fordítás jelenjen meg azonnal felugró ablakban."
+   "addonPageLabel": {
+      "message": "Bővítmény weboldala"
    },
-   "2188433896094691489": {
-      "message": "Mentette a beállításokat."
+   "addonUrl": {
+      "message": "https://addons.mozilla.org/en-US/firefox/addon/simple-translate/?src=optionpage"
    },
-   "240104395545014795": {
-      "message": "Az oldalak fordítása be van építve a Chrome-ba."
+   "allLangLabel": {
+      "message": "Minden nyelv"
    },
-   "2509634311667449183": {
-      "message": "Google Fordító\n\nA fordításhoz kattintson a bal egérgombbal.\nA lehetőségek megjelenítéséhez kattints a jobb egérgombbal."
+   "altLabel": {
+      "message": "Alt"
    },
-   "2823656161254750288": {
-      "message": "Fordítás"
+   "amazonTitleLabel": {
+      "message": "amazon.co.jp elektronikus ajándék kártya"
    },
-   "3715106636322454053": {
-      "message": "TOVÁBBIAK »"
+   "amazonUrl": {
+      "message": "https://www.amazon.co.jp/dp/B004N3APGO?language=hu_HU"
    },
-   "3798355593581482387": {
-      "message": "A Google Fordító kezdőlapja"
+   "backersLabel": {
+      "message": "Támogatók"
    },
-   "3955566821402057": {
-      "message": "Bővítmény beállításai"
+   "bgColorLabel": {
+      "message": "Háttér színe"
    },
-   "4115247474741222238": {
-      "message": "Ne jelenjen meg ikon vagy felugró ablak."
+   "bottomLabel": {
+      "message": "Lent"
    },
-   "4799572612327798818": {
-      "message": "A Google Fordító-bővítmény ikonjára kattintva manuálisan is lefordíthatja a kijelölt szöveget."
+   "bottomLeftLabel": {
+      "message": "Bal alsó"
    },
-   "5029249418176901843": {
-      "message": "Amikor kijelölök egy szót vagy kifejezést:"
+   "bottomRightLabel": {
+      "message": "Jobb alsó"
    },
-   "5265851802920685748": {
-      "message": "MEGNYITÁS A GOOGLE FORDÍTÓBAN"
+   "bottomSelectedTextLabel": {
+      "message": "Kijelölt szöveg alatt"
    },
-   "5636646071825253269": {
-      "message": "Könnyedén megtekintheti a fordításokat, amint az interneten böngész. A Google Fordító csapata jóvoltából."
+   "buttonPositionLabel": {
+      "message": "Megjelenítés helye"
    },
-   "564411404725368794": {
-      "message": "Felugró fordítások:"
+   "buttonSizeLabel": {
+      "message": "Méret"
    },
-   "6131124164729815942": {
-      "message": "Hiba lépett fel a fordítás betöltése során. Ellenőrizze a hálózati kapcsolatát!"
+   "buttonStyleCaptionLabel": {
+      "message": "Állítsa be a weboldalakon megjelenő fordító gomb stílusát."
    },
-   "6522250354200336197": {
-      "message": "Chrome-bővítmény beállításai"
+   "buttonStyleLabel": {
+      "message": "Fordító gomb"
    },
-   "6997490218739615323": {
-      "message": "ELŐUGRÓ ELEM KIKAPCSOLÁSA"
+   "candidateFontColorLabel": {
+      "message": "Fordítási javaslatok színe"
    },
-   "719896791478226289": {
-      "message": "A Google Translate bővítmény beállításai"
+   "clear": {
+      "message": "Tisztítás"
    },
-   "7432447050681380507": {
-      "message": "TOVÁBBI INFORMÁCIÓ"
+   "clickedPointLabel": {
+      "message": "Kattintás helye"
    },
-   "7572626056779822063": {
+   "cmdLabel": {
+      "message": "Parancs"
+   },
+   "copiedLabel": {
+      "message": "Másolva."
+   },
+   "copyLabel": {
+      "message": "Másolás"
+   },
+   "ctrlLabel": {
+      "message": "Ctrl"
+   },
+   "currentTabLabel": {
+      "message": "Current tab"
+   },
+   "darkLabel": {
+      "message": "Sötét"
+   },
+   "deeplApiCaptionLabel": {
+      "message": "A DeepL API használata. Regisztrációra van szükség a DeepL API Free vagy a DeepL API Pro szolgáltatásra a hitelesítő kulcs beszerzéséhez."
+   },
+   "deeplApiLabel": {
+      "message": "DeepL API"
+   },
+   "deeplAuthError": {
+      "message": "Hiba: A DeepL API hitelesítés sikertelen. Adja meg a megfelelő hitelesítési kulcsot és szolgáltatást a beállítási oldalon."
+   },
+   "deeplAuthKeyCaptionLabel": {
+      "message": "Írja be a hitelesítő kulcsot a DeepL API használatához."
+   },
+   "deeplAuthKeyLabel": {
+      "message": "Hitelesítő kulcs"
+   },
+   "deeplFreeLabel": {
+      "message": "DeepL API Free"
+   },
+   "deeplPlanCaptionLabel": {
+      "message": "Válassza ki azt a DeepL API szolgáltatást melyre regisztrált."
+   },
+   "deeplPlanLabel": {
+      "message": "DeepL API"
+   },
+   "deeplProLabel": {
+      "message": "DeepL API Pro"
+   },
+   "disableOnThisPage": {
+      "message": "Fordítás letiltása ezen az oldalon"
+   },
+   "disableTranslationLabel": {
+      "message": "Fordítás kikapcsilása"
+   },
+   "disableUrlListCaptionLabel": {
+      "message": "Ha az oldal URL-je illeszkedik a mintára akkor a weblapon a fordítása le lesz tiltva. A listában használható a \"*\" helyettesítőkarakter."
+   },
+   "disableUrlListLabel": {
+      "message": "URL-ek listája, ahol a fordítás le lesz tiltásra"
+   },
+   "displayDirectionLabel": {
+      "message": "Megjelenítés helye - Irány"
+   },
+   "donateLabel": {
+      "message": "Támogatás"
+   },
+   "donateWithPaypalLabel": {
+      "message": "Adomány PayPal használatával"
+   },
+   "donationCaptionLabel": {
+      "message": "Köszönöm, hogy a Simple Translate bővítményt használja.\u003Cbr>Támogatásával arra ösztönözhet, hogy tovább fejlesszem a bővítményt.\u003Cbr>Ha tetszik önnek a Simple Translate, örülnék, ha megfontolhatná az adományozást."
+   },
+   "donationLabel": {
+      "message": "Adomány"
+   },
+   "dontshowbuttonCaptionlabel": {
+      "message": "Ne jelenítse meg a fordító gombot vagy a fordítópanelt."
+   },
+   "dontshowbuttonlabel": {
+      "message": "Ne jelenítse meg a gombot vagy a panelt"
+   },
+   "enableLabel": {
+      "message": "Enable"
+   },
+   "enableOnThisPage": {
+      "message": "Fordítás engedélyezése ezen az oldalon"
+   },
+   "exportButtonLabel": {
+      "message": "Exportálás"
+   },
+   "exportSettingsCaptionLabel": {
+      "message": "Beállítások mentése a számítógépre json formátumban."
+   },
+   "exportSettingsLabel": {
+      "message": "Beállítások exportálása"
+   },
+   "extDescription": {
+      "message": "Gyors fordító a weblapokon kijelölt vagy begépelt szövegekhez. Támogatja a Google Translate és a DeepL API szolgáltatásokat."
+   },
+   "extName": {
+      "message": "Simple Translate"
+   },
+   "extensionPageLabel": {
+      "message": "Kiegészítő oldala"
+   },
+   "fontSizeLabel": {
+      "message": "Betűméret"
+   },
+   "generalLabel": {
+      "message": "Általános"
+   },
+   "googleApiCaptionLabel": {
+      "message": "A Google Translate API használata. Nincs szükség regisztrációra."
+   },
+   "googleApiLabel": {
+      "message": "Google translate API"
+   },
+   "heightLabel": {
+      "message": "Magasság"
+   },
+   "howToUseDeeplLabel": {
+      "message": "Hogyan lehet regisztrálni a DeepL API szolgáltatásaira?"
+   },
+   "ifAutoTranslateCaptionLabel": {
+      "message": "Közvetlenül jelenítse meg a fordítópanelt a gomb megjelenítése nélkül."
+   },
+   "ifAutoTranslateLabel": {
+      "message": "A fordítópanel megjelenítése"
+   },
+   "ifChangeSecondLangCaptionLabel": {
+      "message": "Felismeri a beírt szöveg nyelvét és ha az megegyezik az alapértelmezett célnyelvvel akkor a fordítás a második nyelvre történik."
+   },
+   "ifChangeSecondLangLabel": {
+      "message": "Automatikus váltás a második nyelvre"
+   },
+   "ifChangeSecondLangOnPageCaptionLabel": {
+      "message": "Felismeri a kijelölt szöveg nyelvét és ha az megegyezik az alapértelmezett célnyelvvel akkor a fordítás a második nyelvre történik."
+   },
+   "ifCheckLangCaptionLabel": {
+      "message": "Felismeri a kijelölt szöveg nyelvét és ha az megegyezik a célnyelvvel akkor a gomb nem jelenik meg."
+   },
+   "ifCheckLangLabel": {
+      "message": "Ne jelenjen meg a gomb ha nincs szükség fordításra"
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedCaptionLabel": {
+      "message": "Fordítás megjelenítése csak a megadott módosító billentyű lenyomásakor."
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedLabel": {
+      "message": "Fordítás a módosító billentyű lenyomásakor"
+   },
+   "ifShowButtonCaptionLabel": {
+      "message": "A fordítás gomb megnyomásával nyissa meg a panelt, ha rákattint."
+   },
+   "ifShowButtonLabel": {
+      "message": "Fordító gomb megjelenítése"
+   },
+   "ifShowCandidateCaptionLabel": {
+      "message": "Több lehetséges fordítás megjelenítése amikor csak egy szó kerül lefordításra."
+   },
+   "ifShowCandidateLabel": {
+      "message": "Lehetséges fordítások megjelenítése"
+   },
+   "ifShowMenuCaptionLabel": {
+      "message": "Elemek hozzáadása a helyi menübe, amikor jobb egérgombbal kattint a weboldalra vagy a lapra."
+   },
+   "ifShowMenuLabel": {
+      "message": "Megjelenítés a helyi menüben"
+   },
+   "ignoredDocumentLangCaptionLabel": {
+      "message": "Fordítás kikapcsolása ha a weblap html elemében megadott 'lang' tulajdonság szerepel a listában. Vesszővel elválasztott listaként kell megadni a nyelvek cimkéit."
+   },
+   "ignoredDocumentLangLabel": {
+      "message": "Fordítás kikapcsolása adott 'lang' tulajdonság esetén"
+   },
+   "importButtonLabel": {
+      "message": "Importálás"
+   },
+   "importSettingsCaptionLabel": {
+      "message": "Beállítások betöltése a számítógépre mentett fájlból."
+   },
+   "importSettingsLabel": {
+      "message": "Beállítások importálása"
+   },
+   "includeMacModifierKeysMessage": {
+      "message": "Parancs, Ctrl vagy Alt"
+   },
+   "includeModifierKeysMessage": {
+      "message": "Ctrl vagy Alt"
+   },
+   "informationLabel": {
+      "message": "Információ"
+   },
+   "initialTextArea": {
+      "message": "Írja be a szöveget"
+   },
+   "invalidLetterMessage": {
+      "message": "Ez a betű nem használható"
+   },
+   "invalidShortcutMessage": {
+      "message": "Ez a billentyűparancs nem használható"
+   },
+   "isDebugModeCaptionLabel": {
+      "message": "Ha a hibakeresési mód engedélyezve, a napló a hibakeresőbe íródik."
+   },
+   "isDebugModeLabel": {
+      "message": "Hibakeresési mód engedélyezése"
+   },
+   "isDisabledInCodeElementCaptionLabel": {
+      "message": "Ne jelenjen meg a fordító gomb vagy a panel amikor a kijelölt szöveg egy \u003Ccode> cimkében található."
+   },
+   "isDisabledInCodeElementLabel": {
+      "message": "Fordítás kikapcsolása a \u003Ccode> cimkékben"
+   },
+   "isDisabledInTextFieldsCaptionLabel": {
+      "message": "Ne jelenítse meg a fordítói gombot vagy panelt, amikor szöveget választ a szövegmezőben."
+   },
+   "isDisabledInTextFieldsLabel": {
+      "message": "Fordítás letiltása a szövegmezőkben"
+   },
+   "isOverrideColorsLabel": {
+      "message": "Override default colors with colors below"
+   },
+   "isShowOptionsPageWhenUpdatedCaptionLabel": {
+      "message": "Beállítások oldal megjelenítése amikor Simple Translate frissült. Így gyorsan áttekinthető a frissítés tartalma."
+   },
+   "isShowOptionsPageWhenUpdatedLabel": {
+      "message": "Beállítás oldal megjelenítése frissítéskor"
+   },
+   "keyboardShortcutsLabel": {
+      "message": "Billentyű kombinációk"
+   },
+   "lang_af": {
+      "message": "afrikaans"
+   },
+   "lang_am": {
+      "message": "amhara"
+   },
+   "lang_ar": {
+      "message": "arab"
+   },
+   "lang_az": {
+      "message": "azeri"
+   },
+   "lang_be": {
+      "message": "belorusz"
+   },
+   "lang_bg": {
+      "message": "bolgár"
+   },
+   "lang_bn": {
+      "message": "bengáli"
+   },
+   "lang_bs": {
+      "message": "bosnyák"
+   },
+   "lang_ca": {
+      "message": "katalán"
+   },
+   "lang_ceb": {
+      "message": "cebuano"
+   },
+   "lang_co": {
+      "message": "korzikai"
+   },
+   "lang_cs": {
+      "message": "cseh"
+   },
+   "lang_cy": {
+      "message": "walesi"
+   },
+   "lang_da": {
+      "message": "dán"
+   },
+   "lang_de": {
+      "message": "német"
+   },
+   "lang_el": {
+      "message": "görög"
+   },
+   "lang_en": {
+      "message": "angol"
+   },
+   "lang_en_GB": {
+      "message": "angol (brit)"
+   },
+   "lang_en_US": {
+      "message": "angol (amerikai)"
+   },
+   "lang_eo": {
+      "message": "eszperantó"
+   },
+   "lang_es": {
+      "message": "spanyol"
+   },
+   "lang_et": {
+      "message": "észt"
+   },
+   "lang_eu": {
+      "message": "baszk"
+   },
+   "lang_fa": {
+      "message": "perzsa"
+   },
+   "lang_fi": {
+      "message": "finn"
+   },
+   "lang_fr": {
+      "message": "francia"
+   },
+   "lang_fy": {
+      "message": "fríz"
+   },
+   "lang_ga": {
+      "message": "ír"
+   },
+   "lang_gd": {
+      "message": "skót-gael"
+   },
+   "lang_gl": {
+      "message": "galíciai"
+   },
+   "lang_gu": {
+      "message": "gudzsaráti"
+   },
+   "lang_ha": {
+      "message": "hausza"
+   },
+   "lang_haw": {
+      "message": "hawaii"
+   },
+   "lang_he": {
+      "message": "héber"
+   },
+   "lang_hi": {
+      "message": "hindi"
+   },
+   "lang_hmn": {
+      "message": "hmong"
+   },
+   "lang_hr": {
+      "message": "horvát"
+   },
+   "lang_ht": {
+      "message": "haiti kreol"
+   },
+   "lang_hu": {
+      "message": "magyar"
+   },
+   "lang_hy": {
+      "message": "örmény"
+   },
+   "lang_id": {
+      "message": "indonéz"
+   },
+   "lang_ig": {
+      "message": "igbo"
+   },
+   "lang_is": {
+      "message": "izlandi"
+   },
+   "lang_it": {
+      "message": "olasz"
+   },
+   "lang_ja": {
+      "message": "japán"
+   },
+   "lang_jv": {
+      "message": "jávai"
+   },
+   "lang_ka": {
+      "message": "grúz"
+   },
+   "lang_kk": {
+      "message": "kazah"
+   },
+   "lang_km": {
+      "message": "khmer"
+   },
+   "lang_kn": {
+      "message": "kannada"
+   },
+   "lang_ko": {
+      "message": "koreai"
+   },
+   "lang_ku": {
+      "message": "kurd"
+   },
+   "lang_ky": {
+      "message": "kirgiz"
+   },
+   "lang_la": {
+      "message": "latin"
+   },
+   "lang_lb": {
+      "message": "luxemburgi"
+   },
+   "lang_lo": {
+      "message": "lao"
+   },
+   "lang_lt": {
+      "message": "litván"
+   },
+   "lang_lv": {
+      "message": "lett"
+   },
+   "lang_mg": {
+      "message": "malagaszi"
+   },
+   "lang_mi": {
+      "message": "maori"
+   },
+   "lang_mk": {
+      "message": "macedón"
+   },
+   "lang_ml": {
+      "message": "malajálam"
+   },
+   "lang_mn": {
+      "message": "mongol"
+   },
+   "lang_mr": {
+      "message": "maráthi"
+   },
+   "lang_ms": {
+      "message": "maláj"
+   },
+   "lang_mt": {
+      "message": "máltai"
+   },
+   "lang_my": {
+      "message": "burmai"
+   },
+   "lang_nb": {
+      "message": "Norwegian (bokmål)"
+   },
+   "lang_ne": {
+      "message": "nepáli"
+   },
+   "lang_nl": {
+      "message": "holland"
+   },
+   "lang_no": {
+      "message": "norvég"
+   },
+   "lang_ny": {
+      "message": "cseva"
+   },
+   "lang_or": {
+      "message": "odia (orija)"
+   },
+   "lang_pa": {
+      "message": "pandzsábi"
+   },
+   "lang_pl": {
+      "message": "lengyel"
+   },
+   "lang_ps": {
+      "message": "pastu"
+   },
+   "lang_pt": {
+      "message": "portugál"
+   },
+   "lang_pt_BR": {
+      "message": "portugál (brazil)"
+   },
+   "lang_pt_PT": {
+      "message": "portugál"
+   },
+   "lang_ro": {
+      "message": "román"
+   },
+   "lang_ru": {
+      "message": "orosz"
+   },
+   "lang_rw": {
+      "message": "ruandai"
+   },
+   "lang_sd": {
+      "message": "szindhi"
+   },
+   "lang_si": {
+      "message": "szinhala"
+   },
+   "lang_sk": {
+      "message": "szlovák"
+   },
+   "lang_sl": {
+      "message": "szlovén"
+   },
+   "lang_sm": {
+      "message": "szamoai"
+   },
+   "lang_sn": {
+      "message": "sona"
+   },
+   "lang_so": {
+      "message": "szomáli"
+   },
+   "lang_sq": {
+      "message": "albán"
+   },
+   "lang_sr": {
+      "message": "szerb"
+   },
+   "lang_st": {
+      "message": "szoto"
+   },
+   "lang_su": {
+      "message": "szundanéz"
+   },
+   "lang_sv": {
+      "message": "svéd"
+   },
+   "lang_sw": {
+      "message": "szuahéli"
+   },
+   "lang_ta": {
+      "message": "tamil"
+   },
+   "lang_te": {
+      "message": "telugu"
+   },
+   "lang_tg": {
+      "message": "tadzsik"
+   },
+   "lang_th": {
+      "message": "thai"
+   },
+   "lang_tk": {
+      "message": "türkmén"
+   },
+   "lang_tl": {
+      "message": "tagalog"
+   },
+   "lang_tr": {
+      "message": "török"
+   },
+   "lang_tt": {
+      "message": "tatár"
+   },
+   "lang_ug": {
+      "message": "ujgur"
+   },
+   "lang_uk": {
+      "message": "ukrán"
+   },
+   "lang_ur": {
+      "message": "urdu"
+   },
+   "lang_uz": {
+      "message": "üzbég"
+   },
+   "lang_vi": {
+      "message": "vietnámi"
+   },
+   "lang_xh": {
+      "message": "xhosza"
+   },
+   "lang_yi": {
+      "message": "jiddis"
+   },
+   "lang_yo": {
+      "message": "joruba"
+   },
+   "lang_zh": {
+      "message": "kínai"
+   },
+   "lang_zh_CN": {
+      "message": "kínai (egyszerűsített)"
+   },
+   "lang_zh_TW": {
+      "message": "kínai (hagyományos)"
+   },
+   "lang_zu": {
+      "message": "zulu"
+   },
+   "leftLabel": {
+      "message": "Balra"
+   },
+   "licenseLabel": {
+      "message": "Engedély"
+   },
+   "lightLabel": {
+      "message": "Világos"
+   },
+   "listenLabel": {
+      "message": "Meghallgatás"
+   },
+   "menuLabel": {
+      "message": "Helyi menü"
+   },
+   "modifierKeyLabel": {
+      "message": "Módosító billentyű"
+   },
+   "networkError": {
+      "message": "Hiba: Ellenőrizze a hálózati kapcsolat állapotát."
+   },
+   "newTabLabel": {
+      "message": "New tab"
+   },
+   "openInDeeplLabel": {
+      "message": "Megnyitás a DeepL Fordítóban"
+   },
+   "openInGoogleLabel": {
+      "message": "Megnyitás a Google Fordítóban"
+   },
+   "openPopupDescription": {
+      "message": "Eszköztár felugró ablak megnyitása"
+   },
+   "otherLabel": {
+      "message": "Egyéb"
+   },
+   "pageTranslationLabel": {
+      "message": "Page translation"
+   },
+   "pageTranslationOpenToCaptionLabel": {
+      "message": "Specify the tab to display the results of the page translation."
+   },
+   "pageTranslationOpenToLabel": {
+      "message": "Tab to display translation results"
+   },
+   "panelStyleCaptionLabel": {
+      "message": "Állítsa be a weboldalakon megjelenő fordító panel stílusát."
+   },
+   "panelStyleLabel": {
+      "message": "Fordító panel"
+   },
+   "positionOffsetLabel": {
+      "message": "Megjelenítés helye - Eltolás"
+   },
+   "privacyPolicyLabel": {
+      "message": "Adatvédelmi irányelvek"
+   },
+   "recentLangLabel": {
+      "message": "Legutóbbi nyelvek"
+   },
+   "referencePointLabel": {
+      "message": "Megjelenítés helye - Hivatkozási pont"
+   },
+   "reset": {
       "message": "Visszaállítás"
    },
-   "7720080731342973504": {
-      "message": "Jelenjen meg egy ikon, amelyre kattintva megjelenik a fordítás felugró ablakban."
+   "resetSettingsButtonLabel": {
+      "message": "Visszaállítás"
    },
-   "8121604685132229235": {
-      "message": "Adatvédelem"
+   "resetSettingsCaptionLabel": {
+      "message": "Minden beállítás visszaállítása alapértelmezettre."
    },
-   "8310989585281680561": {
-      "message": "Jelenjen meg ikon akkor is, ha az oldal az én nyelvemen íródott."
+   "resetSettingsLabel": {
+      "message": "Alapbeállítások"
    },
-   "8639639632686471366": {
-      "message": "Mentés"
+   "resultFontColorLabel": {
+      "message": "Fordítás színe"
    },
-   "8969005060131950570": {
-      "message": "Google Fordító"
+   "rightLabel": {
+      "message": "Jobbra"
    },
-   "MSG_BROWSER_ACTION_TITLE": {
-      "message": "2509634311667449183"
+   "secondTargetLangCaptionLabel": {
+      "message": "Válassza ki a második célnyelvet."
    },
-   "MSG_DESCRIPTION": {
-      "message": "5636646071825253269"
+   "secondTargetLangLabel": {
+      "message": "Második nyelv"
    },
-   "MSG_FOOTER_OPTIONS": {
-      "message": "3955566821402057"
+   "setKeyboardShortCutsMessage": {
+      "message": "Gyorsbillentyűk beállítása."
    },
-   "MSG_FOOTER_TRANSLATE": {
-      "message": "8969005060131950570"
+   "settingsLabel": {
+      "message": "Beállítások"
    },
-   "MSG_LEARN_MORE": {
-      "message": "7432447050681380507"
+   "shiftLabel": {
+      "message": "Shift"
    },
-   "MSG_MORE": {
-      "message": "3715106636322454053"
+   "shortcutsLabel": {
+      "message": "Gyorsbillentyűk"
    },
-   "MSG_OFF": {
-      "message": "6997490218739615323"
+   "showLink": {
+      "message": "Az oldal fordítása"
    },
-   "MSG_OPEN_IN_TRANSLATE": {
-      "message": "5265851802920685748"
+   "sponsorsLabel": {
+      "message": "Támogatók"
    },
-   "MSG_OPTIONS_ALWAYS_SHOW_ICON": {
-      "message": "8310989585281680561"
+   "styleLabel": {
+      "message": "Stílus"
    },
-   "MSG_OPTIONS_FOOTER_HOMEPAGE": {
-      "message": "3798355593581482387"
+   "systemLabel": {
+      "message": "System"
    },
-   "MSG_OPTIONS_FOOTER_PRIVACY": {
-      "message": "8121604685132229235"
+   "targetLangCaptionLabel": {
+      "message": "Válassza ki az alapértelmezett nyelvet."
    },
-   "MSG_OPTIONS_ICON_DESC": {
-      "message": "7720080731342973504"
+   "targetLangLabel": {
+      "message": "Célnyelv"
    },
-   "MSG_OPTIONS_LANG": {
-      "message": "1442994382865027284"
+   "themeCaptionLabel": {
+      "message": "Szín séma megadása."
    },
-   "MSG_OPTIONS_NONE_DESC": {
-      "message": "4115247474741222238"
+   "themeLabel": {
+      "message": "Téma"
    },
-   "MSG_OPTIONS_NONE_TIP": {
-      "message": "4799572612327798818"
+   "toolbarLabel": {
+      "message": "Felugró ablak az eszköztár gombjához"
    },
-   "MSG_OPTIONS_PAGE_TITLE": {
-      "message": "719896791478226289"
+   "topLabel": {
+      "message": "Fent"
    },
-   "MSG_OPTIONS_POPUP": {
-      "message": "564411404725368794"
+   "topLeftLabel": {
+      "message": "Bal felső"
    },
-   "MSG_OPTIONS_POPUP_DESC": {
-      "message": "214421942080869713"
+   "topRightLabel": {
+      "message": "Jobb felső"
    },
-   "MSG_OPTIONS_POPUP_TIP": {
-      "message": "1258862881920637537"
+   "topSelectedTextLabel": {
+      "message": "Kijelölt szöveg fölött"
    },
-   "MSG_OPTIONS_POPUP_TITLE": {
-      "message": "5029249418176901843"
+   "translateLinkMenu": {
+      "message": "A kijelölt hivatkozás fordítása"
    },
-   "MSG_OPTIONS_RESET": {
-      "message": "7572626056779822063"
+   "translatePageMenu": {
+      "message": "Az oldal fordítása"
    },
-   "MSG_OPTIONS_SAVE": {
-      "message": "8639639632686471366"
+   "translateTextMenu": {
+      "message": "A kijelölt szöveg fordítása"
    },
-   "MSG_OPTIONS_SAVED_STATUS": {
-      "message": "2188433896094691489"
+   "translationApiLabel": {
+      "message": "Fordító felület"
    },
-   "MSG_OPTIONS_TITLE": {
-      "message": "6522250354200336197"
+   "typeLetterMessage": {
+      "message": "Betű megadása"
    },
-   "MSG_TRANSLATE": {
-      "message": "2823656161254750288"
+   "typeShortcutMessage": {
+      "message": "Gyorsbillentyű megadása"
    },
-   "MSG_TRANSLATE_PAGE_INFO": {
-      "message": "240104395545014795"
+   "unavailableError": {
+      "message": "Hiba: Szolgáltatás elérte a használati korlátot. Kérjük, várjon egy kicsit, majd próbálja újra."
    },
-   "MSG_TRANSLATION_ERROR": {
-      "message": "6131124164729815942"
+   "unknownError": {
+      "message": "Hiba: Ismeretlen hiba"
+   },
+   "waitTime2CaptionLabel": {
+      "message": "Ha sokszor fordít rövid időn belül akkor egy időre használhatatlanná válhat."
+   },
+   "waitTimeCaptionLabel": {
+      "message": "Várakozási idő a karakterek beírása és a fordítás megkezdése előtt. (ezredmásodperc)"
+   },
+   "waitTimeLabel": {
+      "message": "Várakozási idő fordítás előtt"
+   },
+   "webPageLabel": {
+      "message": "Honlap"
+   },
+   "whenSelectTextLabel": {
+      "message": "Viselkedés a szöveg kiválasztásakor"
+   },
+   "widthLabel": {
+      "message": "Szélesség"
    }
 }

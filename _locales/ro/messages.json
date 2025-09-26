@@ -1,164 +1,818 @@
 {
-   "1258862881920637537": {
-      "message": "Orice text selectat în browserul Chrome este trimis la serverul Google pentru a se stabili dacă este necesar să se afișeze traducerea."
+   "additionalPermissionCaptionLabel": {
+      "message": "Additional permissions are required to use Simple Translate on web pages."
    },
-   "1442994382865027284": {
-      "message": "Limba mea principală:"
+   "additionalPermissionLabel": {
+      "message": "Enable translation on web pages"
    },
-   "214421942080869713": {
-      "message": "Afișează imediat fereastra pop-up."
+   "addonPageLabel": {
+      "message": "Pagină de add-on-uri"
    },
-   "2188433896094691489": {
-      "message": "Opțiunile au fost salvate."
+   "addonUrl": {
+      "message": "https://addons.mozilla.org/ro-RO/firefox/addon/simple-translate/?src=optionpage"
    },
-   "240104395545014795": {
-      "message": "Traducerea paginilor este integrată în Chrome."
+   "allLangLabel": {
+      "message": "Toate limbile"
    },
-   "2509634311667449183": {
-      "message": "Google Traducere\n\nDați clic stânga pentru traducere.\nDați clic dreapta pentru opțiuni."
+   "altLabel": {
+      "message": "Alt"
    },
-   "2823656161254750288": {
-      "message": "Traduceți"
+   "amazonTitleLabel": {
+      "message": "Carduri eGift amazon.co.jp"
    },
-   "3715106636322454053": {
-      "message": "MAI MULTE »"
+   "amazonUrl": {
+      "message": "https://www.amazon.co.jp/dp/B004N3APGO?language=ro_US"
    },
-   "3798355593581482387": {
-      "message": "Pagina de start Google Traducere"
+   "backersLabel": {
+      "message": "Susținători"
    },
-   "3955566821402057": {
-      "message": "Opțiuni pentru extensie"
+   "bgColorLabel": {
+      "message": "Culoare de fundal"
    },
-   "4115247474741222238": {
-      "message": "Nu afișa pictograma sau fereastra pop-up."
+   "bottomLabel": {
+      "message": "Jos"
    },
-   "4799572612327798818": {
-      "message": "Puteți traduce în continuare textul selectat dând clic pe pictograma extensiei Google Traducere."
+   "bottomLeftLabel": {
+      "message": "Stânga jos"
    },
-   "5029249418176901843": {
-      "message": "Când selectez un cuvânt sau o expresie:"
+   "bottomRightLabel": {
+      "message": "Dreapta jos"
    },
-   "5265851802920685748": {
-      "message": "DESCHIDEȚI ÎN GOOGLE TRADUCERE"
+   "bottomSelectedTextLabel": {
+      "message": "Sfârșitul textului selectat"
    },
-   "5636646071825253269": {
-      "message": "Vizualizați ușor traducerile în timp ce navigați pe Web. Echipa Google Traducere."
+   "buttonPositionLabel": {
+      "message": "Poziţia de afişare"
    },
-   "564411404725368794": {
-      "message": "Traduceri în ferestre pop-up:"
+   "buttonSizeLabel": {
+      "message": "Dimensiune"
    },
-   "6131124164729815942": {
-      "message": "Eroare la preluarea traducerii. Verificați conexiunea la rețea."
+   "buttonStyleCaptionLabel": {
+      "message": "Specificați stilul butonului de traducere afișat pe pagina web."
    },
-   "6522250354200336197": {
-      "message": "Opțiuni pentru extensia Chrome"
+   "buttonStyleLabel": {
+      "message": "Butonul de traducere"
    },
-   "6997490218739615323": {
-      "message": "DEZACTIVAȚI FERESTRELE POP-UP"
+   "candidateFontColorLabel": {
+      "message": "Culoarea fontului variantelor de traducere"
    },
-   "719896791478226289": {
-      "message": "Opțiuni pentru extensiile Google Traducere"
+   "clear": {
+      "message": "Golește"
    },
-   "7432447050681380507": {
-      "message": "AFLAȚI MAI MULTE"
+   "clickedPointLabel": {
+      "message": "Punct click-uit"
    },
-   "7572626056779822063": {
-      "message": "Resetați"
+   "cmdLabel": {
+      "message": "Comandă"
    },
-   "7720080731342973504": {
-      "message": "Afișează pictograma pe care să pot da clic pentru a deschide fereastra pop-up."
+   "copiedLabel": {
+      "message": "Copiat."
    },
-   "8121604685132229235": {
-      "message": "Confidențialitate"
+   "copyLabel": {
+      "message": "Copiază"
    },
-   "8310989585281680561": {
-      "message": "Afișează pictograma chiar dacă pagina este în limba mea."
+   "ctrlLabel": {
+      "message": "Ctrl"
    },
-   "8639639632686471366": {
-      "message": "Salvați"
+   "currentTabLabel": {
+      "message": "Fila curentă"
    },
-   "8969005060131950570": {
-      "message": "Google Traducere"
+   "darkLabel": {
+      "message": "Întunecat"
    },
-   "MSG_BROWSER_ACTION_TITLE": {
-      "message": "2509634311667449183"
+   "deeplApiCaptionLabel": {
+      "message": "Folosiți DeepL API. Trebuie să vă înregistrați cu DeepL API gratuit sau DeepL API Pro pentru a obține o cheie de autentificare."
    },
-   "MSG_DESCRIPTION": {
-      "message": "5636646071825253269"
+   "deeplApiLabel": {
+      "message": "API DeepL"
    },
-   "MSG_FOOTER_OPTIONS": {
-      "message": "3955566821402057"
+   "deeplAuthError": {
+      "message": "Eroare: Autentificarea DeepL API a eșuat. Vă rugăm să setați corect cheia de autentificare și planul pe pagina de setări."
    },
-   "MSG_FOOTER_TRANSLATE": {
-      "message": "8969005060131950570"
+   "deeplAuthKeyCaptionLabel": {
+      "message": "Introduceți cheia de autentificare pentru DeepL API."
    },
-   "MSG_LEARN_MORE": {
-      "message": "7432447050681380507"
+   "deeplAuthKeyLabel": {
+      "message": "Cheie de autentificare"
    },
-   "MSG_MORE": {
-      "message": "3715106636322454053"
+   "deeplFreeLabel": {
+      "message": "API DeepL gratuit"
    },
-   "MSG_OFF": {
-      "message": "6997490218739615323"
+   "deeplPlanCaptionLabel": {
+      "message": "Selectați planul API DeepL pentru care v-ați înregistrat."
    },
-   "MSG_OPEN_IN_TRANSLATE": {
-      "message": "5265851802920685748"
+   "deeplPlanLabel": {
+      "message": "Plan API DeepL"
    },
-   "MSG_OPTIONS_ALWAYS_SHOW_ICON": {
-      "message": "8310989585281680561"
+   "deeplProLabel": {
+      "message": "DeepL API Pro"
    },
-   "MSG_OPTIONS_FOOTER_HOMEPAGE": {
-      "message": "3798355593581482387"
+   "disableOnThisPage": {
+      "message": "Dezactivează traducerea pe această pagină"
    },
-   "MSG_OPTIONS_FOOTER_PRIVACY": {
-      "message": "8121604685132229235"
+   "disableTranslationLabel": {
+      "message": "Dezactivează traducerea"
    },
-   "MSG_OPTIONS_ICON_DESC": {
-      "message": "7720080731342973504"
+   "disableUrlListCaptionLabel": {
+      "message": "Dacă URL-ul paginii se potrivește in listă, traducerea pe pagina web este dezactivată. Lista permite caractere de tip „*”."
    },
-   "MSG_OPTIONS_LANG": {
-      "message": "1442994382865027284"
+   "disableUrlListLabel": {
+      "message": "Lista URL-urilor pentru care traducerea va fi dezactivată"
    },
-   "MSG_OPTIONS_NONE_DESC": {
-      "message": "4115247474741222238"
+   "displayDirectionLabel": {
+      "message": "Poziție de afişare - Direcție"
    },
-   "MSG_OPTIONS_NONE_TIP": {
-      "message": "4799572612327798818"
+   "donateLabel": {
+      "message": "Donează"
    },
-   "MSG_OPTIONS_PAGE_TITLE": {
-      "message": "719896791478226289"
+   "donateWithPaypalLabel": {
+      "message": "Donează prin Paypal"
    },
-   "MSG_OPTIONS_POPUP": {
-      "message": "564411404725368794"
+   "donationCaptionLabel": {
+      "message": "Vă mulțumesc pentru că utilizați Simple Translate. \u003Cbr>Sprijinul dumneavoastră m-ar încuraja mult pe măsură ce voi continua dezvoltarea acestei extensii. \u003Cbr>Dacă vă place Simple Translate, orice donație este binevenită."
    },
-   "MSG_OPTIONS_POPUP_DESC": {
-      "message": "214421942080869713"
+   "donationLabel": {
+      "message": "Vă rugăm să faceți o donație"
    },
-   "MSG_OPTIONS_POPUP_TIP": {
-      "message": "1258862881920637537"
+   "dontshowbuttonCaptionlabel": {
+      "message": "Nu afișa butonul de traducere sau panoul de traducere."
    },
-   "MSG_OPTIONS_POPUP_TITLE": {
-      "message": "5029249418176901843"
+   "dontshowbuttonlabel": {
+      "message": "Nu afişa butonul sau panoul"
    },
-   "MSG_OPTIONS_RESET": {
-      "message": "7572626056779822063"
+   "enableLabel": {
+      "message": "Enable"
    },
-   "MSG_OPTIONS_SAVE": {
-      "message": "8639639632686471366"
+   "enableOnThisPage": {
+      "message": "Activează traducerea pe această pagină"
    },
-   "MSG_OPTIONS_SAVED_STATUS": {
-      "message": "2188433896094691489"
+   "exportButtonLabel": {
+      "message": "Exportare"
    },
-   "MSG_OPTIONS_TITLE": {
-      "message": "6522250354200336197"
+   "exportSettingsCaptionLabel": {
+      "message": "Salvați setările ca fișier json pe computer."
    },
-   "MSG_TRANSLATE": {
-      "message": "2823656161254750288"
+   "exportSettingsLabel": {
+      "message": "Exportă setările"
    },
-   "MSG_TRANSLATE_PAGE_INFO": {
-      "message": "240104395545014795"
+   "extDescription": {
+      "message": "Traduceți rapid textul selectat sau tastat pe paginile web. Acceptă Google Translate și API-ul DeepL."
    },
-   "MSG_TRANSLATION_ERROR": {
-      "message": "6131124164729815942"
+   "extName": {
+      "message": "Simple Translate"
+   },
+   "extensionPageLabel": {
+      "message": "Pagină de extensii"
+   },
+   "fontSizeLabel": {
+      "message": "Dimensiune font"
+   },
+   "generalLabel": {
+      "message": "General"
+   },
+   "googleApiCaptionLabel": {
+      "message": "Utilizarea Google Translate API. Nu este necesară înregistrarea."
+   },
+   "googleApiLabel": {
+      "message": "API Traducere Google"
+   },
+   "heightLabel": {
+      "message": "Înălțime"
+   },
+   "howToUseDeeplLabel": {
+      "message": "Cum să înregistrezi DeepL API"
+   },
+   "ifAutoTranslateCaptionLabel": {
+      "message": "Afișează direct panoul de traducere fără a afișa butonul."
+   },
+   "ifAutoTranslateLabel": {
+      "message": "Afișează panoul de traducere"
+   },
+   "ifChangeSecondLangCaptionLabel": {
+      "message": "Detectează limba textului introdus, iar dacă e identică cu limba țintă implicită, tradu in limba secundară."
+   },
+   "ifChangeSecondLangLabel": {
+      "message": "Comută automat la a doua limbă"
+   },
+   "ifChangeSecondLangOnPageCaptionLabel": {
+      "message": "Detectează limba textului selectat, iar dacă e identică cu limba țintă implicită, tradu in limba secundară."
+   },
+   "ifCheckLangCaptionLabel": {
+      "message": "Detectează limba textului selectat, iar dacă e identică cu limba țintă, butonul nu este afișat."
+   },
+   "ifCheckLangLabel": {
+      "message": "Nu afișa butonul dacă traducerea nu este necesară"
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedCaptionLabel": {
+      "message": "Afișează traducerea doar pe tasta de modificator specificată."
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedLabel": {
+      "message": "Tradu la tasta modificator apăsată"
+   },
+   "ifShowButtonCaptionLabel": {
+      "message": "Afișează butonul de traducere pentru a deschide panoul când se dă click pe el."
+   },
+   "ifShowButtonLabel": {
+      "message": "Afișează butonul de traducere"
+   },
+   "ifShowCandidateCaptionLabel": {
+      "message": "Arată variante multiple de traducere când un singur cuvânt e tradus."
+   },
+   "ifShowCandidateLabel": {
+      "message": "Arată variante de traducere"
+   },
+   "ifShowMenuCaptionLabel": {
+      "message": "Adaugă obiecte in meniul contextual afișat atunci când se face click dreapta pe o pagină web sau pe un tab."
+   },
+   "ifShowMenuLabel": {
+      "message": "Afișează meniul contextual"
+   },
+   "ignoredDocumentLangCaptionLabel": {
+      "message": "Dezactivează traducerea în cazul în care atributul limbii din elementul html al paginii se potrivește cu lista. Introduceți tag-uri separate prin virgulă."
+   },
+   "ignoredDocumentLangLabel": {
+      "message": "Dezactivează traducerea după atributul limbii"
+   },
+   "importButtonLabel": {
+      "message": "Importare"
+   },
+   "importSettingsCaptionLabel": {
+      "message": "Încărcați fișierul de setări salvat pe calculator."
+   },
+   "importSettingsLabel": {
+      "message": "Importă setări"
+   },
+   "includeMacModifierKeysMessage": {
+      "message": "Include Command, Ctrl sau Alt"
+   },
+   "includeModifierKeysMessage": {
+      "message": "Include Ctrl sau Alt"
+   },
+   "informationLabel": {
+      "message": "Informații"
+   },
+   "initialTextArea": {
+      "message": "Introduceți textul"
+   },
+   "invalidLetterMessage": {
+      "message": "Litera nu poate fi folosită"
+   },
+   "invalidShortcutMessage": {
+      "message": "Comanda rapidă nu poate fi folosită"
+   },
+   "isDebugModeCaptionLabel": {
+      "message": "Când modul de depanare este activat, jurnalizarea va fi scrisă in depanator."
+   },
+   "isDebugModeLabel": {
+      "message": "Activează modul de depanare"
+   },
+   "isDisabledInCodeElementCaptionLabel": {
+      "message": "Nu se afișează butonul sau panoul de traducere la selectarea textului din eticheta codului."
+   },
+   "isDisabledInCodeElementLabel": {
+      "message": "Dezactivați traducerea în etichetele de cod"
+   },
+   "isDisabledInTextFieldsCaptionLabel": {
+      "message": "Nu afișa butonul sau panoul de traducere la selectarea textului într-un câmp text."
+   },
+   "isDisabledInTextFieldsLabel": {
+      "message": "Dezactivează traducerea în câmpurile de text"
+   },
+   "isOverrideColorsLabel": {
+      "message": "Suprascrie culorile implicite cu culori de mai jos"
+   },
+   "isShowOptionsPageWhenUpdatedCaptionLabel": {
+      "message": "Afișează pagina de opțiuni când Simple Translate este actualizat. Poți afla rapid conținutul actualizării."
+   },
+   "isShowOptionsPageWhenUpdatedLabel": {
+      "message": "Afișează pagina de opțiuni la actualizare"
+   },
+   "keyboardShortcutsLabel": {
+      "message": "Scurtături tastatură"
+   },
+   "lang_af": {
+      "message": "afrikaans"
+   },
+   "lang_am": {
+      "message": "amhară"
+   },
+   "lang_ar": {
+      "message": "arabă"
+   },
+   "lang_az": {
+      "message": "azeră"
+   },
+   "lang_be": {
+      "message": "belarusă"
+   },
+   "lang_bg": {
+      "message": "bulgară"
+   },
+   "lang_bn": {
+      "message": "bengaleză"
+   },
+   "lang_bs": {
+      "message": "bosniacă"
+   },
+   "lang_ca": {
+      "message": "catalană"
+   },
+   "lang_ceb": {
+      "message": "cebuană"
+   },
+   "lang_co": {
+      "message": "corsicană"
+   },
+   "lang_cs": {
+      "message": "Cehă"
+   },
+   "lang_cy": {
+      "message": "galeză"
+   },
+   "lang_da": {
+      "message": "Daneză"
+   },
+   "lang_de": {
+      "message": "germană"
+   },
+   "lang_el": {
+      "message": "greacă"
+   },
+   "lang_en": {
+      "message": "Engleză"
+   },
+   "lang_en_GB": {
+      "message": "Engleză (Britanică)"
+   },
+   "lang_en_US": {
+      "message": "Engleză (Americană)"
+   },
+   "lang_eo": {
+      "message": "Esperanto"
+   },
+   "lang_es": {
+      "message": "spaniolă"
+   },
+   "lang_et": {
+      "message": "estonă"
+   },
+   "lang_eu": {
+      "message": "bască"
+   },
+   "lang_fa": {
+      "message": "persană"
+   },
+   "lang_fi": {
+      "message": "finlandeză"
+   },
+   "lang_fr": {
+      "message": "franceză"
+   },
+   "lang_fy": {
+      "message": "friziană"
+   },
+   "lang_ga": {
+      "message": "khmeră"
+   },
+   "lang_gd": {
+      "message": "galica scoțiană"
+   },
+   "lang_gl": {
+      "message": "galiciană"
+   },
+   "lang_gu": {
+      "message": "gujarati"
+   },
+   "lang_ha": {
+      "message": "hausă"
+   },
+   "lang_haw": {
+      "message": "hawaiiană"
+   },
+   "lang_he": {
+      "message": "ebraică"
+   },
+   "lang_hi": {
+      "message": "hindi"
+   },
+   "lang_hmn": {
+      "message": "Monk"
+   },
+   "lang_hr": {
+      "message": "esperanto"
+   },
+   "lang_ht": {
+      "message": "haitiană"
+   },
+   "lang_hu": {
+      "message": "maghiară"
+   },
+   "lang_hy": {
+      "message": "armeană"
+   },
+   "lang_id": {
+      "message": "indoneziană"
+   },
+   "lang_ig": {
+      "message": "igbo"
+   },
+   "lang_is": {
+      "message": "islandeză"
+   },
+   "lang_it": {
+      "message": "Italiană"
+   },
+   "lang_ja": {
+      "message": "Japoneză"
+   },
+   "lang_jv": {
+      "message": "Javaneză"
+   },
+   "lang_ka": {
+      "message": "georgiană"
+   },
+   "lang_kk": {
+      "message": "Kazahă"
+   },
+   "lang_km": {
+      "message": "Khmeră"
+   },
+   "lang_kn": {
+      "message": "Kannada"
+   },
+   "lang_ko": {
+      "message": "coreeană"
+   },
+   "lang_ku": {
+      "message": "kurdă"
+   },
+   "lang_ky": {
+      "message": "kirghiză"
+   },
+   "lang_la": {
+      "message": "latină"
+   },
+   "lang_lb": {
+      "message": "luxemburgheză"
+   },
+   "lang_lo": {
+      "message": "laoțiană"
+   },
+   "lang_lt": {
+      "message": "lituaniană"
+   },
+   "lang_lv": {
+      "message": "letonă"
+   },
+   "lang_mg": {
+      "message": "malgaşă"
+   },
+   "lang_mi": {
+      "message": "maori"
+   },
+   "lang_mk": {
+      "message": "macedoneană"
+   },
+   "lang_ml": {
+      "message": "malayalam"
+   },
+   "lang_mn": {
+      "message": "mongolă"
+   },
+   "lang_mr": {
+      "message": "marathi"
+   },
+   "lang_ms": {
+      "message": "malaieză"
+   },
+   "lang_mt": {
+      "message": "malteză"
+   },
+   "lang_my": {
+      "message": "birmană"
+   },
+   "lang_nb": {
+      "message": "Norwegian (bokmål)"
+   },
+   "lang_ne": {
+      "message": "nepaleză"
+   },
+   "lang_nl": {
+      "message": "Olandeză"
+   },
+   "lang_no": {
+      "message": "norvegiană"
+   },
+   "lang_ny": {
+      "message": "Chewa"
+   },
+   "lang_or": {
+      "message": "Odia (Oriya)"
+   },
+   "lang_pa": {
+      "message": "punjabă"
+   },
+   "lang_pl": {
+      "message": "poloneză"
+   },
+   "lang_ps": {
+      "message": "Pushto"
+   },
+   "lang_pt": {
+      "message": "portugheză"
+   },
+   "lang_pt_BR": {
+      "message": "Portugheză (Braziliană)"
+   },
+   "lang_pt_PT": {
+      "message": "portugheză"
+   },
+   "lang_ro": {
+      "message": "română"
+   },
+   "lang_ru": {
+      "message": "rusă"
+   },
+   "lang_rw": {
+      "message": "Kinyarwanda"
+   },
+   "lang_sd": {
+      "message": "Sindhi"
+   },
+   "lang_si": {
+      "message": "singaleză"
+   },
+   "lang_sk": {
+      "message": "slovacă"
+   },
+   "lang_sl": {
+      "message": "slovenă"
+   },
+   "lang_sm": {
+      "message": "samoană"
+   },
+   "lang_sn": {
+      "message": "shona"
+   },
+   "lang_so": {
+      "message": "somaleză"
+   },
+   "lang_sq": {
+      "message": "albaneză"
+   },
+   "lang_sr": {
+      "message": "sârbă"
+   },
+   "lang_st": {
+      "message": "Sesotho"
+   },
+   "lang_su": {
+      "message": "sundaneză"
+   },
+   "lang_sv": {
+      "message": "suedeză"
+   },
+   "lang_sw": {
+      "message": "swahili"
+   },
+   "lang_ta": {
+      "message": "tamilă"
+   },
+   "lang_te": {
+      "message": "telugu"
+   },
+   "lang_tg": {
+      "message": " tadjică"
+   },
+   "lang_th": {
+      "message": "tailandeză"
+   },
+   "lang_tk": {
+      "message": "Turkmenă"
+   },
+   "lang_tl": {
+      "message": "tagalog"
+   },
+   "lang_tr": {
+      "message": "turcă"
+   },
+   "lang_tt": {
+      "message": "Tătară"
+   },
+   "lang_ug": {
+      "message": "Uiguri"
+   },
+   "lang_uk": {
+      "message": "ucraineană"
+   },
+   "lang_ur": {
+      "message": "urdu"
+   },
+   "lang_uz": {
+      "message": "uzbecă"
+   },
+   "lang_vi": {
+      "message": "vietnameză"
+   },
+   "lang_xh": {
+      "message": "xosa"
+   },
+   "lang_yi": {
+      "message": "idiș"
+   },
+   "lang_yo": {
+      "message": "yoruba"
+   },
+   "lang_zh": {
+      "message": "Chineză"
+   },
+   "lang_zh_CN": {
+      "message": "Chineză (simplificată)"
+   },
+   "lang_zh_TW": {
+      "message": "Chineză (Tradițională)"
+   },
+   "lang_zu": {
+      "message": "zulu"
+   },
+   "leftLabel": {
+      "message": "Stânga"
+   },
+   "licenseLabel": {
+      "message": "Licență"
+   },
+   "lightLabel": {
+      "message": "Luminos"
+   },
+   "listenLabel": {
+      "message": "Ascultă"
+   },
+   "menuLabel": {
+      "message": "Meniu contextual"
+   },
+   "modifierKeyLabel": {
+      "message": "Tasta de modificator"
+   },
+   "networkError": {
+      "message": "Eroare: Verificați conexiunea la rețea."
+   },
+   "newTabLabel": {
+      "message": "Filă nouă"
+   },
+   "openInDeeplLabel": {
+      "message": "Deschide în DeepL Translator"
+   },
+   "openInGoogleLabel": {
+      "message": "Deschide în Google Translate"
+   },
+   "openPopupDescription": {
+      "message": "Deschide fereastra din bara de instrumente"
+   },
+   "otherLabel": {
+      "message": "Altele"
+   },
+   "pageTranslationLabel": {
+      "message": "Traducere pagină"
+   },
+   "pageTranslationOpenToCaptionLabel": {
+      "message": "Specificați fila pentru a afișa rezultatele traducerii paginii."
+   },
+   "pageTranslationOpenToLabel": {
+      "message": "Fila pentru a afișa rezultatele traducerii"
+   },
+   "panelStyleCaptionLabel": {
+      "message": "Specifică stilul panoului de traducere afișat pe pagina web."
+   },
+   "panelStyleLabel": {
+      "message": "Panou de traducere"
+   },
+   "positionOffsetLabel": {
+      "message": "Decalaj poziție de afişare"
+   },
+   "privacyPolicyLabel": {
+      "message": "Politica de confidenţialitate"
+   },
+   "recentLangLabel": {
+      "message": "Limbi recente"
+   },
+   "referencePointLabel": {
+      "message": "Poziție de afişare - Punct de referință"
+   },
+   "reset": {
+      "message": "Resetează"
+   },
+   "resetSettingsButtonLabel": {
+      "message": "Resetează"
+   },
+   "resetSettingsCaptionLabel": {
+      "message": "Resetează la setările implicite."
+   },
+   "resetSettingsLabel": {
+      "message": "Resetare setări"
+   },
+   "resultFontColorLabel": {
+      "message": "Culoarea fontului rezultatului traducerii"
+   },
+   "rightLabel": {
+      "message": "Dreapta"
+   },
+   "secondTargetLangCaptionLabel": {
+      "message": "Selectează a doua limbă țintă."
+   },
+   "secondTargetLangLabel": {
+      "message": "A doua limbă"
+   },
+   "setKeyboardShortCutsMessage": {
+      "message": "Setează scurtături tastatură."
+   },
+   "settingsLabel": {
+      "message": "Setări"
+   },
+   "shiftLabel": {
+      "message": "Shift"
+   },
+   "shortcutsLabel": {
+      "message": "Comenzi rapide"
+   },
+   "showLink": {
+      "message": "Traduceți această pagină"
+   },
+   "sponsorsLabel": {
+      "message": "Sponsori"
+   },
+   "styleLabel": {
+      "message": "Stil"
+   },
+   "systemLabel": {
+      "message": "Sistem"
+   },
+   "targetLangCaptionLabel": {
+      "message": "Selectați limba țintă implicită."
+   },
+   "targetLangLabel": {
+      "message": "Limba țintă"
+   },
+   "themeCaptionLabel": {
+      "message": "Specificați schema de culori."
+   },
+   "themeLabel": {
+      "message": "Tema"
+   },
+   "toolbarLabel": {
+      "message": "Fereastra din bara de instrumente"
+   },
+   "topLabel": {
+      "message": "Sus"
+   },
+   "topLeftLabel": {
+      "message": "Stânga sus"
+   },
+   "topRightLabel": {
+      "message": "Dreapta sus"
+   },
+   "topSelectedTextLabel": {
+      "message": "Începutul textului selectat"
+   },
+   "translateLinkMenu": {
+      "message": "Tradu link-ul selectat"
+   },
+   "translatePageMenu": {
+      "message": "Traduceți această pagină"
+   },
+   "translateTextMenu": {
+      "message": "Tradu textul selectat"
+   },
+   "translationApiLabel": {
+      "message": "Motor de traducere"
+   },
+   "typeLetterMessage": {
+      "message": "Tastează o literă"
+   },
+   "typeShortcutMessage": {
+      "message": "Adăugați o scurtătură"
+   },
+   "unavailableError": {
+      "message": "Eroare: Limita utilizării serviciului a fost atinsă. Te rog așteaptă puțin, apoi încearcă din nou."
+   },
+   "unknownError": {
+      "message": "Eroare: Eroare necunoscută"
+   },
+   "waitTime2CaptionLabel": {
+      "message": "Dacă îl traduceți de mai multe ori într-un timp scurt, poate deveni inutilizabil pentru o vreme."
+   },
+   "waitTimeCaptionLabel": {
+      "message": "Specifică timpul de așteptare de la introducerea unui caracter, până la începutul traducerii. (milisecunde)"
+   },
+   "waitTimeLabel": {
+      "message": "Timpul de așteptare pentru traducere"
+   },
+   "webPageLabel": {
+      "message": "Pagină web"
+   },
+   "whenSelectTextLabel": {
+      "message": "Comportament la selectarea textului"
+   },
+   "widthLabel": {
+      "message": "Lațime"
    }
 }

@@ -1,164 +1,818 @@
 {
-   "1258862881920637537": {
-      "message": "Когда вы выделяете текст на какой-либо странице в браузере Chrome, мы определяем, нужно ли отображать его перевод. Для этого текст отправляется на сервер Google."
+   "additionalPermissionCaptionLabel": {
+      "message": "Для использования Simple Translate на веб-страницах требуются дополнительные разрешения."
    },
-   "1442994382865027284": {
-      "message": "Мой основной язык:"
+   "additionalPermissionLabel": {
+      "message": "Включить перевод на веб-страницах"
    },
-   "214421942080869713": {
-      "message": "отображать всплывающее окно"
+   "addonPageLabel": {
+      "message": "Страница расширения"
    },
-   "2188433896094691489": {
-      "message": "Настройки сохранены."
+   "addonUrl": {
+      "message": "https://addons.mozilla.org/ru/firefox/addon/simple-translate/?src=optionpage"
    },
-   "240104395545014795": {
-      "message": "Функция перевода страниц встроена в браузер Chrome."
+   "allLangLabel": {
+      "message": "Все языки"
    },
-   "2509634311667449183": {
-      "message": "Google Переводчик\n\nПеревод – левая кнопка мыши.\nПараметры – правая кнопка мыши."
+   "altLabel": {
+      "message": "Alt"
    },
-   "2823656161254750288": {
-      "message": "Перевести"
+   "amazonTitleLabel": {
+      "message": "Карты eGift от amazon.co.jp"
    },
-   "3715106636322454053": {
-      "message": "ЕЩЁ »"
+   "amazonUrl": {
+      "message": "https://www.amazon.co.jp/dp/B004N3APGO?language=ru_RU"
    },
-   "3798355593581482387": {
-      "message": "Google Переводчик"
+   "backersLabel": {
+      "message": "При поддержке"
    },
-   "3955566821402057": {
-      "message": "Настройки расширения"
+   "bgColorLabel": {
+      "message": "Цвет фона"
    },
-   "4115247474741222238": {
-      "message": "не отображать ни значок, ни всплывающее окно"
+   "bottomLabel": {
+      "message": "Внизу"
    },
-   "4799572612327798818": {
-      "message": "Выделенный текст можно перевести, нажав на значок расширения \"Google Переводчик\"."
+   "bottomLeftLabel": {
+      "message": "Внизу слева"
    },
-   "5029249418176901843": {
-      "message": "При выборе слова или фразы:"
+   "bottomRightLabel": {
+      "message": "Внизу справа"
    },
-   "5265851802920685748": {
-      "message": "ПЕРЕВЕСТИ В НОВОМ ОКНЕ"
+   "bottomSelectedTextLabel": {
+      "message": "Снизу от выделенного текста"
    },
-   "5636646071825253269": {
-      "message": "С помощью этого расширения, разработанного командой Google Переводчика, можно быстро переводить веб-страницы."
+   "buttonPositionLabel": {
+      "message": "Положение"
    },
-   "564411404725368794": {
-      "message": "Мгновенный перевод:"
+   "buttonSizeLabel": {
+      "message": "Размер"
    },
-   "6131124164729815942": {
-      "message": "Не удалось загрузить перевод. Проверьте интернет-подключение."
+   "buttonStyleCaptionLabel": {
+      "message": "Настройте стиль кнопки перевода, показываемой на веб-странице."
    },
-   "6522250354200336197": {
-      "message": "Настройки расширения"
+   "buttonStyleLabel": {
+      "message": "Кнопка перевода"
    },
-   "6997490218739615323": {
-      "message": "ОТКЛЮЧИТЬ ВСПЛЫВАЮЩИЕ ОКНА"
+   "candidateFontColorLabel": {
+      "message": "Цвет шрифта вариантов перевода"
    },
-   "719896791478226289": {
-      "message": "Настройки расширения \"Google Переводчик\""
+   "clear": {
+      "message": "Очистить"
    },
-   "7432447050681380507": {
-      "message": "ПОДРОБНЕЕ"
+   "clickedPointLabel": {
+      "message": "Рядом с курсором"
    },
-   "7572626056779822063": {
-      "message": "Сбросить"
+   "cmdLabel": {
+      "message": "Command"
    },
-   "7720080731342973504": {
-      "message": "отображать значок для перехода к всплывающему окну"
+   "copiedLabel": {
+      "message": "Скопировано."
    },
-   "8121604685132229235": {
-      "message": "Конфиденциальность"
+   "copyLabel": {
+      "message": "Копировать"
    },
-   "8310989585281680561": {
-      "message": "Отображать значок даже в текстах на моем языке"
+   "ctrlLabel": {
+      "message": "Ctrl"
    },
-   "8639639632686471366": {
-      "message": "Сохранить"
+   "currentTabLabel": {
+      "message": "Текущая вкладка"
    },
-   "8969005060131950570": {
-      "message": "Google Переводчик"
+   "darkLabel": {
+      "message": "Тёмная"
    },
-   "MSG_BROWSER_ACTION_TITLE": {
-      "message": "2509634311667449183"
+   "deeplApiCaptionLabel": {
+      "message": "Использовать DeepL API. Для получения ключа аутентификации необходимо зарегистрироваться в DeepL API Free или DeepL API Pro."
    },
-   "MSG_DESCRIPTION": {
-      "message": "5636646071825253269"
+   "deeplApiLabel": {
+      "message": "DeepL API"
    },
-   "MSG_FOOTER_OPTIONS": {
-      "message": "3955566821402057"
+   "deeplAuthError": {
+      "message": "Ошибка: аутентификация DeepL API не удалась. Пожалуйста, установите правильный ключ аутентификации и тарифный план на странице настроек."
    },
-   "MSG_FOOTER_TRANSLATE": {
-      "message": "8969005060131950570"
+   "deeplAuthKeyCaptionLabel": {
+      "message": "Введите ключ аутентификации для DeepL API."
    },
-   "MSG_LEARN_MORE": {
-      "message": "7432447050681380507"
+   "deeplAuthKeyLabel": {
+      "message": "Ключ аутентификации"
    },
-   "MSG_MORE": {
-      "message": "3715106636322454053"
+   "deeplFreeLabel": {
+      "message": "DeepL API Free"
    },
-   "MSG_OFF": {
-      "message": "6997490218739615323"
+   "deeplPlanCaptionLabel": {
+      "message": "Выберите тарифный план DeepL API, на который вы зарегистрированы."
    },
-   "MSG_OPEN_IN_TRANSLATE": {
-      "message": "5265851802920685748"
+   "deeplPlanLabel": {
+      "message": "Тарифный план DeepL API"
    },
-   "MSG_OPTIONS_ALWAYS_SHOW_ICON": {
-      "message": "8310989585281680561"
+   "deeplProLabel": {
+      "message": "DeepL API Pro"
    },
-   "MSG_OPTIONS_FOOTER_HOMEPAGE": {
-      "message": "3798355593581482387"
+   "disableOnThisPage": {
+      "message": "Отключить перевод на этой странице"
    },
-   "MSG_OPTIONS_FOOTER_PRIVACY": {
-      "message": "8121604685132229235"
+   "disableTranslationLabel": {
+      "message": "Отключить перевод"
    },
-   "MSG_OPTIONS_ICON_DESC": {
-      "message": "7720080731342973504"
+   "disableUrlListCaptionLabel": {
+      "message": "Если URL страницы внесен в список, то перевод будет отключен. Список позволяет использовать подстановку \"*\"."
    },
-   "MSG_OPTIONS_LANG": {
-      "message": "1442994382865027284"
+   "disableUrlListLabel": {
+      "message": "Список URL для которых перевод будет отключен"
    },
-   "MSG_OPTIONS_NONE_DESC": {
-      "message": "4115247474741222238"
+   "displayDirectionLabel": {
+      "message": "Положение - Направление"
    },
-   "MSG_OPTIONS_NONE_TIP": {
-      "message": "4799572612327798818"
+   "donateLabel": {
+      "message": "Пожертвовать"
    },
-   "MSG_OPTIONS_PAGE_TITLE": {
-      "message": "719896791478226289"
+   "donateWithPaypalLabel": {
+      "message": "Пожертвование через PayPal"
    },
-   "MSG_OPTIONS_POPUP": {
-      "message": "564411404725368794"
+   "donationCaptionLabel": {
+      "message": "Спасибо за использование Simple Translate.\u003Cbr>Ваша поддержка это большая помощь в дальнейшем развитии расширения.\u003Cbr>Если вам нравится Simple Translate, пожалуйста, подумайте о внесении небольшого пожертвования."
    },
-   "MSG_OPTIONS_POPUP_DESC": {
-      "message": "214421942080869713"
+   "donationLabel": {
+      "message": "Пожалуйста, поблагодарите автора"
    },
-   "MSG_OPTIONS_POPUP_TIP": {
-      "message": "1258862881920637537"
+   "dontshowbuttonCaptionlabel": {
+      "message": "Не показывать ни кнопку перевода, ни панель с переводом."
    },
-   "MSG_OPTIONS_POPUP_TITLE": {
-      "message": "5029249418176901843"
+   "dontshowbuttonlabel": {
+      "message": "Не отображать кнопку или панель"
    },
-   "MSG_OPTIONS_RESET": {
-      "message": "7572626056779822063"
+   "enableLabel": {
+      "message": "Включить"
    },
-   "MSG_OPTIONS_SAVE": {
-      "message": "8639639632686471366"
+   "enableOnThisPage": {
+      "message": "Включить перевод на этой странице"
    },
-   "MSG_OPTIONS_SAVED_STATUS": {
-      "message": "2188433896094691489"
+   "exportButtonLabel": {
+      "message": "Экспорт"
    },
-   "MSG_OPTIONS_TITLE": {
-      "message": "6522250354200336197"
+   "exportSettingsCaptionLabel": {
+      "message": "Сохраните настройки в виде json-файла на своём компьютере."
    },
-   "MSG_TRANSLATE": {
-      "message": "2823656161254750288"
+   "exportSettingsLabel": {
+      "message": "Экспорт настроек"
    },
-   "MSG_TRANSLATE_PAGE_INFO": {
-      "message": "240104395545014795"
+   "extDescription": {
+      "message": "Быстро переводите выделенный или набранный текст на веб-страницах. Поддерживается Google Переводчик и DeepL API."
    },
-   "MSG_TRANSLATION_ERROR": {
-      "message": "6131124164729815942"
+   "extName": {
+      "message": "Simple Translate"
+   },
+   "extensionPageLabel": {
+      "message": "Страница расширения"
+   },
+   "fontSizeLabel": {
+      "message": "Размер шрифта"
+   },
+   "generalLabel": {
+      "message": "Общие"
+   },
+   "googleApiCaptionLabel": {
+      "message": "Использовать Google Translate API. Регистрация не требуется."
+   },
+   "googleApiLabel": {
+      "message": "Google Переводчик API"
+   },
+   "heightLabel": {
+      "message": "Высота"
+   },
+   "howToUseDeeplLabel": {
+      "message": "Как зарегистрироваться в DeepL API"
+   },
+   "ifAutoTranslateCaptionLabel": {
+      "message": "Сразу показать панель с переводом, не показывая кнопку."
+   },
+   "ifAutoTranslateLabel": {
+      "message": "Показать панель с переводом"
+   },
+   "ifChangeSecondLangCaptionLabel": {
+      "message": "Переключаться на дополнительный язык перевода в окне на панели инструментов, если язык исходного текста совпадает с языком перевода по умолчанию."
+   },
+   "ifChangeSecondLangLabel": {
+      "message": "Автоматически переключаться на дополнительный язык перевода"
+   },
+   "ifChangeSecondLangOnPageCaptionLabel": {
+      "message": "Переключаться на дополнительный язык перевода, если язык выделенного текста совпадает с языком перевода по умолчанию."
+   },
+   "ifCheckLangCaptionLabel": {
+      "message": "Если язык выделенного текста совпадает с языком перевода, то кнопка не показывается."
+   },
+   "ifCheckLangLabel": {
+      "message": "Не показывать кнопку, если перевод не требуется"
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedCaptionLabel": {
+      "message": "Переводить только c модификатором"
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedLabel": {
+      "message": "Переводить при нажатии клавиши модификатора"
+   },
+   "ifShowButtonCaptionLabel": {
+      "message": "Показать кнопку для открытия панели с переводом."
+   },
+   "ifShowButtonLabel": {
+      "message": "Показать кнопку перевода"
+   },
+   "ifShowCandidateCaptionLabel": {
+      "message": "Показывать несколько вариантов перевода одиночного слова."
+   },
+   "ifShowCandidateLabel": {
+      "message": "Показывать варианты перевода"
+   },
+   "ifShowMenuCaptionLabel": {
+      "message": "Добавить команды перевода в контекстное меню веб-страницы и контекстное меню вкладки."
+   },
+   "ifShowMenuLabel": {
+      "message": "Добавить пункты в контекстное меню"
+   },
+   "ignoredDocumentLangCaptionLabel": {
+      "message": "Отключить перевод если язык страницы совпадает с языком в списке. Введите список языков через запятую."
+   },
+   "ignoredDocumentLangLabel": {
+      "message": "Отключить перевод по аттрибуту lang"
+   },
+   "importButtonLabel": {
+      "message": "Импорт"
+   },
+   "importSettingsCaptionLabel": {
+      "message": "Загрузите файл настроек, сохраненный на компьютере."
+   },
+   "importSettingsLabel": {
+      "message": "Импорт настроек"
+   },
+   "includeMacModifierKeysMessage": {
+      "message": "Нажмите клавишу Command, Ctrl или Alt"
+   },
+   "includeModifierKeysMessage": {
+      "message": "Нажмите клавишу Ctrl или Alt"
+   },
+   "informationLabel": {
+      "message": "Информация"
+   },
+   "initialTextArea": {
+      "message": "Введите текст"
+   },
+   "invalidLetterMessage": {
+      "message": "Эта буква не может быть использована"
+   },
+   "invalidShortcutMessage": {
+      "message": "Это сочетание клавиш не может быть использовано"
+   },
+   "isDebugModeCaptionLabel": {
+      "message": "Если включен режим отладки, то журнал работы будет выводиться в отладчик."
+   },
+   "isDebugModeLabel": {
+      "message": "Включить режим отладки"
+   },
+   "isDisabledInCodeElementCaptionLabel": {
+      "message": "Не показывать кнопку перевода или панель при выделении текста в коде."
+   },
+   "isDisabledInCodeElementLabel": {
+      "message": "Отключить перевод в коде"
+   },
+   "isDisabledInTextFieldsCaptionLabel": {
+      "message": "Не показывать ни кнопку перевода, ни панель с переводом при выделении текста в текстовом поле."
+   },
+   "isDisabledInTextFieldsLabel": {
+      "message": "Отключить перевод в текстовых полях"
+   },
+   "isOverrideColorsLabel": {
+      "message": "Переопределить цвета по умолчанию цветами ниже"
+   },
+   "isShowOptionsPageWhenUpdatedCaptionLabel": {
+      "message": "Показать настройки после обновления расширения. Позволяет быстро узнать что нового."
+   },
+   "isShowOptionsPageWhenUpdatedLabel": {
+      "message": "Показать настройки при обновлении"
+   },
+   "keyboardShortcutsLabel": {
+      "message": "Сочетания клавиш"
+   },
+   "lang_af": {
+      "message": "Африкаанс"
+   },
+   "lang_am": {
+      "message": "Амхарский"
+   },
+   "lang_ar": {
+      "message": "Арабский"
+   },
+   "lang_az": {
+      "message": "Азербайджанский"
+   },
+   "lang_be": {
+      "message": "Белорусский"
+   },
+   "lang_bg": {
+      "message": "Болгарский"
+   },
+   "lang_bn": {
+      "message": "Бенгальский"
+   },
+   "lang_bs": {
+      "message": "Боснийский"
+   },
+   "lang_ca": {
+      "message": "Каталанский"
+   },
+   "lang_ceb": {
+      "message": "Себуано"
+   },
+   "lang_co": {
+      "message": "Корсиканский"
+   },
+   "lang_cs": {
+      "message": "Чешский"
+   },
+   "lang_cy": {
+      "message": "Валлийский"
+   },
+   "lang_da": {
+      "message": "Датский"
+   },
+   "lang_de": {
+      "message": "Немецкий"
+   },
+   "lang_el": {
+      "message": "Греческий"
+   },
+   "lang_en": {
+      "message": "Английский"
+   },
+   "lang_en_GB": {
+      "message": "Английский (британский)"
+   },
+   "lang_en_US": {
+      "message": "Английский (американский)"
+   },
+   "lang_eo": {
+      "message": "Эсперанто"
+   },
+   "lang_es": {
+      "message": "Испанский"
+   },
+   "lang_et": {
+      "message": "Эстонский"
+   },
+   "lang_eu": {
+      "message": "Баскский"
+   },
+   "lang_fa": {
+      "message": "Фарси"
+   },
+   "lang_fi": {
+      "message": "Финский"
+   },
+   "lang_fr": {
+      "message": "Французский"
+   },
+   "lang_fy": {
+      "message": "Фризский"
+   },
+   "lang_ga": {
+      "message": "Ирландский"
+   },
+   "lang_gd": {
+      "message": "Шотландский Гэльский"
+   },
+   "lang_gl": {
+      "message": "Галисийский"
+   },
+   "lang_gu": {
+      "message": "Гуджарати"
+   },
+   "lang_ha": {
+      "message": "Хауса"
+   },
+   "lang_haw": {
+      "message": "Гавайский"
+   },
+   "lang_he": {
+      "message": "Иврит"
+   },
+   "lang_hi": {
+      "message": "Хинди"
+   },
+   "lang_hmn": {
+      "message": "Хмонг"
+   },
+   "lang_hr": {
+      "message": "Хорватский"
+   },
+   "lang_ht": {
+      "message": "Гаитянский"
+   },
+   "lang_hu": {
+      "message": "Венгерский"
+   },
+   "lang_hy": {
+      "message": "Армянский"
+   },
+   "lang_id": {
+      "message": "Индонезийский"
+   },
+   "lang_ig": {
+      "message": "Игбо"
+   },
+   "lang_is": {
+      "message": "Исландский"
+   },
+   "lang_it": {
+      "message": "Итальянский"
+   },
+   "lang_ja": {
+      "message": "Японский"
+   },
+   "lang_jv": {
+      "message": "Яванский"
+   },
+   "lang_ka": {
+      "message": "Грузинский"
+   },
+   "lang_kk": {
+      "message": "Казахский"
+   },
+   "lang_km": {
+      "message": "Кхмерский"
+   },
+   "lang_kn": {
+      "message": "Каннада"
+   },
+   "lang_ko": {
+      "message": "Корейский"
+   },
+   "lang_ku": {
+      "message": "Курдский"
+   },
+   "lang_ky": {
+      "message": "Киргизский"
+   },
+   "lang_la": {
+      "message": "Латынь"
+   },
+   "lang_lb": {
+      "message": "Люксембургский"
+   },
+   "lang_lo": {
+      "message": "Лаосский"
+   },
+   "lang_lt": {
+      "message": "Литовский"
+   },
+   "lang_lv": {
+      "message": "Латышский"
+   },
+   "lang_mg": {
+      "message": "Малагасийский"
+   },
+   "lang_mi": {
+      "message": "Маори"
+   },
+   "lang_mk": {
+      "message": "Македонский"
+   },
+   "lang_ml": {
+      "message": "Малаялам"
+   },
+   "lang_mn": {
+      "message": "Монгольский"
+   },
+   "lang_mr": {
+      "message": "Маратхи"
+   },
+   "lang_ms": {
+      "message": "Малайский"
+   },
+   "lang_mt": {
+      "message": "Мальтийский"
+   },
+   "lang_my": {
+      "message": "Мьянманский"
+   },
+   "lang_nb": {
+      "message": "Норвежский (bokmål)"
+   },
+   "lang_ne": {
+      "message": "Непальский"
+   },
+   "lang_nl": {
+      "message": "Нидерландский"
+   },
+   "lang_no": {
+      "message": "Норвежский"
+   },
+   "lang_ny": {
+      "message": "Чева"
+   },
+   "lang_or": {
+      "message": "Одия (Ория)"
+   },
+   "lang_pa": {
+      "message": "Панджаби"
+   },
+   "lang_pl": {
+      "message": "Польский"
+   },
+   "lang_ps": {
+      "message": "Пушту"
+   },
+   "lang_pt": {
+      "message": "Португальский"
+   },
+   "lang_pt_BR": {
+      "message": "Португальский (бразильский)"
+   },
+   "lang_pt_PT": {
+      "message": "Португальский"
+   },
+   "lang_ro": {
+      "message": "Румынский"
+   },
+   "lang_ru": {
+      "message": "Русский"
+   },
+   "lang_rw": {
+      "message": "Киньяруанда"
+   },
+   "lang_sd": {
+      "message": "Синдхи"
+   },
+   "lang_si": {
+      "message": "Сингальский"
+   },
+   "lang_sk": {
+      "message": "Словацкий"
+   },
+   "lang_sl": {
+      "message": "Словенский"
+   },
+   "lang_sm": {
+      "message": "Самоанский"
+   },
+   "lang_sn": {
+      "message": "Шона"
+   },
+   "lang_so": {
+      "message": "Сомалийский"
+   },
+   "lang_sq": {
+      "message": "Албанский"
+   },
+   "lang_sr": {
+      "message": "Сербский"
+   },
+   "lang_st": {
+      "message": "Сесото"
+   },
+   "lang_su": {
+      "message": "Суданский"
+   },
+   "lang_sv": {
+      "message": "Шведский"
+   },
+   "lang_sw": {
+      "message": "Суахили"
+   },
+   "lang_ta": {
+      "message": "Тамильский"
+   },
+   "lang_te": {
+      "message": "Телугу"
+   },
+   "lang_tg": {
+      "message": "Таджикский"
+   },
+   "lang_th": {
+      "message": "Тайский"
+   },
+   "lang_tk": {
+      "message": "Туркменский"
+   },
+   "lang_tl": {
+      "message": "Тагальский"
+   },
+   "lang_tr": {
+      "message": "Турецкий"
+   },
+   "lang_tt": {
+      "message": "Татарский"
+   },
+   "lang_ug": {
+      "message": "Уйгурский"
+   },
+   "lang_uk": {
+      "message": "Украинский"
+   },
+   "lang_ur": {
+      "message": "Урду"
+   },
+   "lang_uz": {
+      "message": "Узбекский"
+   },
+   "lang_vi": {
+      "message": "Вьетнамский"
+   },
+   "lang_xh": {
+      "message": "Коса"
+   },
+   "lang_yi": {
+      "message": "Идиш"
+   },
+   "lang_yo": {
+      "message": "Йоруба"
+   },
+   "lang_zh": {
+      "message": "Китайский"
+   },
+   "lang_zh_CN": {
+      "message": "Китайский (упрощенный)"
+   },
+   "lang_zh_TW": {
+      "message": "Китайский (традиционный)"
+   },
+   "lang_zu": {
+      "message": "Зулу"
+   },
+   "leftLabel": {
+      "message": "Слева"
+   },
+   "licenseLabel": {
+      "message": "Лицензия"
+   },
+   "lightLabel": {
+      "message": "Светлая"
+   },
+   "listenLabel": {
+      "message": "Слушать"
+   },
+   "menuLabel": {
+      "message": "Контекстное меню"
+   },
+   "modifierKeyLabel": {
+      "message": "Клавиша модификатор"
+   },
+   "networkError": {
+      "message": "Ошибка: проверьте состояние сетевого подключения."
+   },
+   "newTabLabel": {
+      "message": "Новая вкладка"
+   },
+   "openInDeeplLabel": {
+      "message": "Открыть в DeepL Translator"
+   },
+   "openInGoogleLabel": {
+      "message": "Открыть в Переводчике Google"
+   },
+   "openPopupDescription": {
+      "message": "Показать всплывающее окно на панели инструментов"
+   },
+   "otherLabel": {
+      "message": "Другое"
+   },
+   "pageTranslationLabel": {
+      "message": "Перевод страницы"
+   },
+   "pageTranslationOpenToCaptionLabel": {
+      "message": "Укажите вкладку для отображения результатов перевода страницы."
+   },
+   "pageTranslationOpenToLabel": {
+      "message": "Вкладка для отображения результатов перевода"
+   },
+   "panelStyleCaptionLabel": {
+      "message": "Настройте стиль панели с переводом, показываемой на веб-странице."
+   },
+   "panelStyleLabel": {
+      "message": "Панель с переводом"
+   },
+   "positionOffsetLabel": {
+      "message": "Положение - Сдвиг"
+   },
+   "privacyPolicyLabel": {
+      "message": "Политика конфиденциальности"
+   },
+   "recentLangLabel": {
+      "message": "Недавние языки"
+   },
+   "referencePointLabel": {
+      "message": "Положение"
+   },
+   "reset": {
+      "message": "Сброс"
+   },
+   "resetSettingsButtonLabel": {
+      "message": "Сброс"
+   },
+   "resetSettingsCaptionLabel": {
+      "message": "Восстановить все настройки по умолчанию."
+   },
+   "resetSettingsLabel": {
+      "message": "Сброс настроек"
+   },
+   "resultFontColorLabel": {
+      "message": "Цвет шрифта перевода"
+   },
+   "rightLabel": {
+      "message": "Справа"
+   },
+   "secondTargetLangCaptionLabel": {
+      "message": "Выберите дополнительный язык перевода."
+   },
+   "secondTargetLangLabel": {
+      "message": "Дополнительный язык перевода"
+   },
+   "setKeyboardShortCutsMessage": {
+      "message": "Настройка сочетаний клавиш."
+   },
+   "settingsLabel": {
+      "message": "Настройки"
+   },
+   "shiftLabel": {
+      "message": "Shift"
+   },
+   "shortcutsLabel": {
+      "message": "Горячие клавиши"
+   },
+   "showLink": {
+      "message": "Перевести страницу"
+   },
+   "sponsorsLabel": {
+      "message": "Спонсоры"
+   },
+   "styleLabel": {
+      "message": "Стиль"
+   },
+   "systemLabel": {
+      "message": "Системные"
+   },
+   "targetLangCaptionLabel": {
+      "message": "Выберите язык перевода по умолчанию."
+   },
+   "targetLangLabel": {
+      "message": "Язык перевода"
+   },
+   "themeCaptionLabel": {
+      "message": "Выберите тему оформления."
+   },
+   "themeLabel": {
+      "message": "Тема"
+   },
+   "toolbarLabel": {
+      "message": "Всплывающее окно на панели инструментов"
+   },
+   "topLabel": {
+      "message": "Вверху"
+   },
+   "topLeftLabel": {
+      "message": "Вверху слева"
+   },
+   "topRightLabel": {
+      "message": "Вверху справа"
+   },
+   "topSelectedTextLabel": {
+      "message": "Сверху от выделенного текста"
+   },
+   "translateLinkMenu": {
+      "message": "Перевести страницу по ссылке"
+   },
+   "translatePageMenu": {
+      "message": "Перевести всю страницу"
+   },
+   "translateTextMenu": {
+      "message": "Перевести выделенный текст"
+   },
+   "translationApiLabel": {
+      "message": "Система перевода"
+   },
+   "typeLetterMessage": {
+      "message": "Введите букву"
+   },
+   "typeShortcutMessage": {
+      "message": "Введите сочетание клавиш"
+   },
+   "unavailableError": {
+      "message": "Ошибка: достигнут предел использования сервиса. Подождите некоторое время и повторите попытку."
+   },
+   "unknownError": {
+      "message": "Ошибка: неизвестная ошибка"
+   },
+   "waitTime2CaptionLabel": {
+      "message": "Если запускать перевод слишком часто, сервис может стать временно недоступным."
+   },
+   "waitTimeCaptionLabel": {
+      "message": "Настройте задержку между вводом символа и началом процесса перевода (миллисекунды)."
+   },
+   "waitTimeLabel": {
+      "message": "Задержка перед переводом"
+   },
+   "webPageLabel": {
+      "message": "Веб-страница"
+   },
+   "whenSelectTextLabel": {
+      "message": "Поведение при выделении текста"
+   },
+   "widthLabel": {
+      "message": "Ширина"
    }
 }

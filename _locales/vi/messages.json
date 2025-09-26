@@ -1,164 +1,818 @@
 {
-   "1258862881920637537": {
-      "message": "Mọi văn bản đã chọn trong trình duyệt Chrome của bạn sẽ được gửi đến máy chủ của Google để xác định xem có nên hiển thị bản dịch hay không."
+   "additionalPermissionCaptionLabel": {
+      "message": "Additional permissions are required to use Simple Translate on web pages."
    },
-   "1442994382865027284": {
-      "message": "Ngôn ngữ chính của tôi:"
+   "additionalPermissionLabel": {
+      "message": "Enable translation on web pages"
    },
-   "214421942080869713": {
-      "message": "Hiển thị cửa sổ bật lên ngay lập tức."
+   "addonPageLabel": {
+      "message": "Trang tiện ích"
    },
-   "2188433896094691489": {
-      "message": "Tùy chọn đã được lưu."
+   "addonUrl": {
+      "message": "https://addons.mozilla.org/firefox/addon/simple-translate/?src=optionpage"
    },
-   "240104395545014795": {
-      "message": "Tính năng dịch trang được tích hợp sẵn trong Chrome."
+   "allLangLabel": {
+      "message": "Tất cả các ngôn ngữ"
    },
-   "2509634311667449183": {
-      "message": "Google Dịch\n\nNhấp chuột trái để dịch!\nNhấp chuột phải cho các tùy chọn."
+   "altLabel": {
+      "message": "Alt"
    },
-   "2823656161254750288": {
-      "message": "Dịch"
+   "amazonTitleLabel": {
+      "message": "Thẻ eGift của amazon.co.jp"
    },
-   "3715106636322454053": {
-      "message": "Thêm nữa »"
+   "amazonUrl": {
+      "message": "https://www.amazon.co.jp/dp/B004N3APGO?language=en_US"
    },
-   "3798355593581482387": {
-      "message": "Trang chủ Google Dịch"
+   "backersLabel": {
+      "message": "Người ủng hộ"
    },
-   "3955566821402057": {
-      "message": "Tùy chọn tiện ích mở rộng"
+   "bgColorLabel": {
+      "message": "Màu nền"
    },
-   "4115247474741222238": {
-      "message": "Không hiển thị biểu tượng hoặc cửa sổ bật lên."
+   "bottomLabel": {
+      "message": "Dưới"
    },
-   "4799572612327798818": {
-      "message": "Bạn vẫn có thể dịch văn bản đã chọn bằng cách nhấp vào biểu tượng tiện ích Google Dịch."
+   "bottomLeftLabel": {
+      "message": "Phía dưới bên trái"
    },
-   "5029249418176901843": {
-      "message": "Khi tôi chọn một từ hoặc cụm từ:"
+   "bottomRightLabel": {
+      "message": "Phía dưới bên phải"
    },
-   "5265851802920685748": {
-      "message": "MỞ TRONG GOOGLE DỊCH"
+   "bottomSelectedTextLabel": {
+      "message": "Phía dưới văn bản được chọn"
    },
-   "5636646071825253269": {
-      "message": "Xem bản dịch dễ dàng trong khi bạn duyệt web. Bởi Nhóm Google Dịch."
+   "buttonPositionLabel": {
+      "message": "Vị trí hiển thị"
    },
-   "564411404725368794": {
-      "message": "Dịch với cửa sổ bật lên:"
+   "buttonSizeLabel": {
+      "message": "Kích cỡ"
    },
-   "6131124164729815942": {
-      "message": "Lỗi tìm nạp bản dịch. Hãy kiểm tra kết nối mạng của bạn."
+   "buttonStyleCaptionLabel": {
+      "message": "Chỉ định kiểu của nút dịch được hiển thị trên trang web."
    },
-   "6522250354200336197": {
-      "message": "Tùy chọn Tiện ích mở rộng của Chrome"
+   "buttonStyleLabel": {
+      "message": "Nút dịch"
    },
-   "6997490218739615323": {
-      "message": "TẮT CỬA SỔ BẬT LÊN"
+   "candidateFontColorLabel": {
+      "message": "Màu chữ của đề cử dịch thuật"
    },
-   "719896791478226289": {
-      "message": "Tùy chọn Tiện ích mở rộng của Google Dịch"
+   "clear": {
+      "message": "Xóa"
    },
-   "7432447050681380507": {
-      "message": "TÌM HIỂU THÊM"
+   "clickedPointLabel": {
+      "message": "Điểm nhấp"
    },
-   "7572626056779822063": {
-      "message": "Thiết lập lại"
+   "cmdLabel": {
+      "message": "Command"
    },
-   "7720080731342973504": {
-      "message": "Hiển thị biểu tượng mà tôi có thể nhấp vào để hiển thị cửa sổ bật lên."
+   "copiedLabel": {
+      "message": "Đã sao chép."
    },
-   "8121604685132229235": {
-      "message": "Bảo mật"
+   "copyLabel": {
+      "message": "Sao chép"
    },
-   "8310989585281680561": {
-      "message": "Hiển thị biểu tượng ngay cả khi trang ở ngôn ngữ của tôi."
+   "ctrlLabel": {
+      "message": "Ctrl"
    },
-   "8639639632686471366": {
-      "message": "Lưu"
+   "currentTabLabel": {
+      "message": "Tab hiện tại"
    },
-   "8969005060131950570": {
-      "message": "Google Dịch"
+   "darkLabel": {
+      "message": "Tối"
    },
-   "MSG_BROWSER_ACTION_TITLE": {
-      "message": "2509634311667449183"
+   "deeplApiCaptionLabel": {
+      "message": "Sử dụng API DeepL. Bạn phải đăng ký với DeepL API Free hoặc DeepL API Pro để lấy khóa xác thực."
    },
-   "MSG_DESCRIPTION": {
-      "message": "5636646071825253269"
+   "deeplApiLabel": {
+      "message": "DeepL API"
    },
-   "MSG_FOOTER_OPTIONS": {
-      "message": "3955566821402057"
+   "deeplAuthError": {
+      "message": "Lỗi: Xác thực DeepL API thất bại. Vui lòng đặt khóa xác thực và lập kế hoạch chính xác trên trang cài đặt."
    },
-   "MSG_FOOTER_TRANSLATE": {
-      "message": "8969005060131950570"
+   "deeplAuthKeyCaptionLabel": {
+      "message": "Nhập khóa xác thực cho DeepL API."
    },
-   "MSG_LEARN_MORE": {
-      "message": "7432447050681380507"
+   "deeplAuthKeyLabel": {
+      "message": "Khóa xác thực"
    },
-   "MSG_MORE": {
-      "message": "3715106636322454053"
+   "deeplFreeLabel": {
+      "message": "API DeepL Miễn phí"
    },
-   "MSG_OFF": {
-      "message": "6997490218739615323"
+   "deeplPlanCaptionLabel": {
+      "message": "Chọn gói DeepL API mà bạn đã đăng ký."
    },
-   "MSG_OPEN_IN_TRANSLATE": {
-      "message": "5265851802920685748"
+   "deeplPlanLabel": {
+      "message": "Gói API DeepL"
    },
-   "MSG_OPTIONS_ALWAYS_SHOW_ICON": {
-      "message": "8310989585281680561"
+   "deeplProLabel": {
+      "message": "DeepL API Pro"
    },
-   "MSG_OPTIONS_FOOTER_HOMEPAGE": {
-      "message": "3798355593581482387"
+   "disableOnThisPage": {
+      "message": "Vô hiệu hóa dịch trên trang này"
    },
-   "MSG_OPTIONS_FOOTER_PRIVACY": {
-      "message": "8121604685132229235"
+   "disableTranslationLabel": {
+      "message": "Tắt dịch thuật"
    },
-   "MSG_OPTIONS_ICON_DESC": {
-      "message": "7720080731342973504"
+   "disableUrlListCaptionLabel": {
+      "message": "Nếu URL trang khớp với danh sách, trang web đó sẽ không dịch. Danh sách cho phép ký tự đại diện \"*\"."
    },
-   "MSG_OPTIONS_LANG": {
-      "message": "1442994382865027284"
+   "disableUrlListLabel": {
+      "message": "Danh sách URL cần tắt tính năng dịch"
    },
-   "MSG_OPTIONS_NONE_DESC": {
-      "message": "4115247474741222238"
+   "displayDirectionLabel": {
+      "message": "Vị trí hiển thị - Hướng"
    },
-   "MSG_OPTIONS_NONE_TIP": {
-      "message": "4799572612327798818"
+   "donateLabel": {
+      "message": "Quyên góp"
    },
-   "MSG_OPTIONS_PAGE_TITLE": {
-      "message": "719896791478226289"
+   "donateWithPaypalLabel": {
+      "message": "Đóng góp bằng PayPal"
    },
-   "MSG_OPTIONS_POPUP": {
-      "message": "564411404725368794"
+   "donationCaptionLabel": {
+      "message": "Cảm ơn bạn đã sử dụng Simple Translate.\u003Cbr>Sự hỗ trợ của bạn sẽ là một sự khích lệ lớn, khi tôi tiếp tục phát triển tiện ích mở rộng.\u003Cbr>Nếu bạn thích Simple Translate, tôi sẽ rất vui nếu bạn có thể xem xét quyên góp."
    },
-   "MSG_OPTIONS_POPUP_DESC": {
-      "message": "214421942080869713"
+   "donationLabel": {
+      "message": "Hãy đóng góp"
    },
-   "MSG_OPTIONS_POPUP_TIP": {
-      "message": "1258862881920637537"
+   "dontshowbuttonCaptionlabel": {
+      "message": "Không hiển thị nút để dịch hoặc bảng dịch."
    },
-   "MSG_OPTIONS_POPUP_TITLE": {
-      "message": "5029249418176901843"
+   "dontshowbuttonlabel": {
+      "message": "Không hiển thị nút hoặc bảng điều khiển"
    },
-   "MSG_OPTIONS_RESET": {
-      "message": "7572626056779822063"
+   "enableLabel": {
+      "message": "Enable"
    },
-   "MSG_OPTIONS_SAVE": {
-      "message": "8639639632686471366"
+   "enableOnThisPage": {
+      "message": "Cho phép dịch trên trang này"
    },
-   "MSG_OPTIONS_SAVED_STATUS": {
-      "message": "2188433896094691489"
+   "exportButtonLabel": {
+      "message": "Xuất ra"
    },
-   "MSG_OPTIONS_TITLE": {
-      "message": "6522250354200336197"
+   "exportSettingsCaptionLabel": {
+      "message": "Lưu cài đặt dưới dạng tệp json trên máy tính."
    },
-   "MSG_TRANSLATE": {
-      "message": "2823656161254750288"
+   "exportSettingsLabel": {
+      "message": "Xuất cài đặt"
    },
-   "MSG_TRANSLATE_PAGE_INFO": {
-      "message": "240104395545014795"
+   "extDescription": {
+      "message": "Dịch nhanh văn bản đã chọn hoặc đã nhập trên các trang web. Hỗ trợ Google Dịch và API DeepL."
    },
-   "MSG_TRANSLATION_ERROR": {
-      "message": "6131124164729815942"
+   "extName": {
+      "message": "Simple Translate"
+   },
+   "extensionPageLabel": {
+      "message": "Trang tiện ích"
+   },
+   "fontSizeLabel": {
+      "message": "Cỡ chữ"
+   },
+   "generalLabel": {
+      "message": "Tổng quát"
+   },
+   "googleApiCaptionLabel": {
+      "message": "Sử dụng API Google Dịch. Không cần đăng ký."
+   },
+   "googleApiLabel": {
+      "message": "API của Google Dịch"
+   },
+   "heightLabel": {
+      "message": "Chiều rộng"
+   },
+   "howToUseDeeplLabel": {
+      "message": "Cách đăng ký DeepL API"
+   },
+   "ifAutoTranslateCaptionLabel": {
+      "message": "Hiển thị trực tiếp bảng dịch mà không hiển thị nút."
+   },
+   "ifAutoTranslateLabel": {
+      "message": "Hiển thị bảng dịch"
+   },
+   "ifChangeSecondLangCaptionLabel": {
+      "message": "Phát hiện ngôn ngữ của văn bản đầu vào và nếu nó giống với ngôn ngữ đích mặc định, hãy dịch nó sang ngôn ngữ thứ hai."
+   },
+   "ifChangeSecondLangLabel": {
+      "message": "Tự động chuyển sang ngôn ngữ thứ hai"
+   },
+   "ifChangeSecondLangOnPageCaptionLabel": {
+      "message": "Phát hiện ngôn ngữ của văn bản đã chọn và nếu nó giống với ngôn ngữ đích mặc định, hãy dịch nó sang ngôn ngữ thứ hai."
+   },
+   "ifCheckLangCaptionLabel": {
+      "message": "Phát hiện ngôn ngữ của văn bản đã chọn và nếu nó giống với ngôn ngữ đích, nút sẽ không hiển thị."
+   },
+   "ifCheckLangLabel": {
+      "message": "Không hiển thị nút nếu không cần dịch"
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedCaptionLabel": {
+      "message": "Chỉ hiển thị bản dịch trên phím bổ trợ được chỉ định được nhấn."
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedLabel": {
+      "message": "Dịch trên phím bổ trợ được nhấn"
+   },
+   "ifShowButtonCaptionLabel": {
+      "message": "Hiển thị nút dịch để mở bảng điều khiển khi nhấp vào."
+   },
+   "ifShowButtonLabel": {
+      "message": "Hiển thị nút dịch"
+   },
+   "ifShowCandidateCaptionLabel": {
+      "message": "Hiển thị nhiều đề cử dịch khi một từ duy nhất được dịch."
+   },
+   "ifShowCandidateLabel": {
+      "message": "Hiển thị đề cử dịch thuật"
+   },
+   "ifShowMenuCaptionLabel": {
+      "message": "Thêm các mục vào menu ngữ cảnh được hiển thị khi nhấp chuột phải vào trang web hoặc thẻ."
+   },
+   "ifShowMenuLabel": {
+      "message": "Hiển thị menu ngữ cảnh"
+   },
+   "ignoredDocumentLangCaptionLabel": {
+      "message": "Tắt tính năng dịch nếu thuộc tính lang trong phần tử html của trang khớp với danh sách. Nhập các thẻ ngôn ngữ được phân tách bằng dấu phẩy."
+   },
+   "ignoredDocumentLangLabel": {
+      "message": "Tắt tính năng dịch theo thuộc tính lang"
+   },
+   "importButtonLabel": {
+      "message": "Nhập vào"
+   },
+   "importSettingsCaptionLabel": {
+      "message": "Tải tệp cài đặt được lưu trên máy tính."
+   },
+   "importSettingsLabel": {
+      "message": "Nhập cài đặt"
+   },
+   "includeMacModifierKeysMessage": {
+      "message": "Bao gồm phím Command, Ctrl hoặc Alt"
+   },
+   "includeModifierKeysMessage": {
+      "message": "Bao gồm phím Ctrl hoặc Alt"
+   },
+   "informationLabel": {
+      "message": "Thông tin"
+   },
+   "initialTextArea": {
+      "message": "Nhập văn bản"
+   },
+   "invalidLetterMessage": {
+      "message": "Không thể sử dụng kí tự này"
+   },
+   "invalidShortcutMessage": {
+      "message": "Không thể sử dụng phím tắt này"
+   },
+   "isDebugModeCaptionLabel": {
+      "message": "Khi chế độ gỡ lỗi được bật, bản ghi sẽ được xuất ra trình gỡ lỗi."
+   },
+   "isDebugModeLabel": {
+      "message": "Bật chế độ gỡ lỗi"
+   },
+   "isDisabledInCodeElementCaptionLabel": {
+      "message": "Không hiển thị nút hoặc bảng dịch khi chọn văn bản trong thẻ mã."
+   },
+   "isDisabledInCodeElementLabel": {
+      "message": "Tắt dịch trong các thẻ mã hiệu"
+   },
+   "isDisabledInTextFieldsCaptionLabel": {
+      "message": "Không hiển thị nút hoặc bảng dịch khi chọn văn bản trong trường văn bản."
+   },
+   "isDisabledInTextFieldsLabel": {
+      "message": "Tắt tính năng dịch trong các trường văn bản"
+   },
+   "isOverrideColorsLabel": {
+      "message": "Ghi đè màu mặc định bằng các màu bên dưới"
+   },
+   "isShowOptionsPageWhenUpdatedCaptionLabel": {
+      "message": "Hiển thị trang tùy chọn khi Simple Translate được cập nhật. Bạn có thể biết nội dung cập nhật một cách nhanh chóng."
+   },
+   "isShowOptionsPageWhenUpdatedLabel": {
+      "message": "Hiển thị trang tùy chọn khi cập nhật"
+   },
+   "keyboardShortcutsLabel": {
+      "message": "Phím tắt bàn phím"
+   },
+   "lang_af": {
+      "message": "Nam Phi"
+   },
+   "lang_am": {
+      "message": "Amhara"
+   },
+   "lang_ar": {
+      "message": "Ả Rập"
+   },
+   "lang_az": {
+      "message": "Azerbaijan"
+   },
+   "lang_be": {
+      "message": "Belarus"
+   },
+   "lang_bg": {
+      "message": "Bulgaria"
+   },
+   "lang_bn": {
+      "message": "Bengal"
+   },
+   "lang_bs": {
+      "message": "Bosnia"
+   },
+   "lang_ca": {
+      "message": "Catalunya"
+   },
+   "lang_ceb": {
+      "message": "Cebu"
+   },
+   "lang_co": {
+      "message": "Corse"
+   },
+   "lang_cs": {
+      "message": "Séc"
+   },
+   "lang_cy": {
+      "message": "Wales"
+   },
+   "lang_da": {
+      "message": "Đan Mạch"
+   },
+   "lang_de": {
+      "message": "Đức"
+   },
+   "lang_el": {
+      "message": "Hy Lạp"
+   },
+   "lang_en": {
+      "message": "Anh"
+   },
+   "lang_en_GB": {
+      "message": "Anh (British)"
+   },
+   "lang_en_US": {
+      "message": "Anh (Mỹ)"
+   },
+   "lang_eo": {
+      "message": "Quốc tế ngữ"
+   },
+   "lang_es": {
+      "message": "Tây Ban Nha"
+   },
+   "lang_et": {
+      "message": "Estonia"
+   },
+   "lang_eu": {
+      "message": "Basque"
+   },
+   "lang_fa": {
+      "message": "Ba Tư"
+   },
+   "lang_fi": {
+      "message": "Phần Lan"
+   },
+   "lang_fr": {
+      "message": "Pháp"
+   },
+   "lang_fy": {
+      "message": "Frisia"
+   },
+   "lang_ga": {
+      "message": "Ireland"
+   },
+   "lang_gd": {
+      "message": "Gael Scotland"
+   },
+   "lang_gl": {
+      "message": "Galicia"
+   },
+   "lang_gu": {
+      "message": "Gujarat"
+   },
+   "lang_ha": {
+      "message": "Hausa"
+   },
+   "lang_haw": {
+      "message": "Hawaii"
+   },
+   "lang_he": {
+      "message": "Do Thái"
+   },
+   "lang_hi": {
+      "message": "Hindi"
+   },
+   "lang_hmn": {
+      "message": "Monk"
+   },
+   "lang_hr": {
+      "message": "Croatia"
+   },
+   "lang_ht": {
+      "message": "Haiti"
+   },
+   "lang_hu": {
+      "message": "Hungary"
+   },
+   "lang_hy": {
+      "message": "Armenia"
+   },
+   "lang_id": {
+      "message": "Indonesia"
+   },
+   "lang_ig": {
+      "message": "Igbo"
+   },
+   "lang_is": {
+      "message": "Iceland"
+   },
+   "lang_it": {
+      "message": "Ý"
+   },
+   "lang_ja": {
+      "message": "Nhật Bản"
+   },
+   "lang_jv": {
+      "message": "Java"
+   },
+   "lang_ka": {
+      "message": "Gruzia"
+   },
+   "lang_kk": {
+      "message": "Kazakh"
+   },
+   "lang_km": {
+      "message": "Khmer"
+   },
+   "lang_kn": {
+      "message": "Kannada"
+   },
+   "lang_ko": {
+      "message": "Hàn Quốc"
+   },
+   "lang_ku": {
+      "message": "Kurd"
+   },
+   "lang_ky": {
+      "message": "Kyrgyz"
+   },
+   "lang_la": {
+      "message": "Latinh"
+   },
+   "lang_lb": {
+      "message": "Luxembourg"
+   },
+   "lang_lo": {
+      "message": "Lào"
+   },
+   "lang_lt": {
+      "message": "Litva"
+   },
+   "lang_lv": {
+      "message": "Latvia"
+   },
+   "lang_mg": {
+      "message": "Malagasy"
+   },
+   "lang_mi": {
+      "message": "Māori"
+   },
+   "lang_mk": {
+      "message": "Macedonia"
+   },
+   "lang_ml": {
+      "message": "Malayalam"
+   },
+   "lang_mn": {
+      "message": "Mông Cổ"
+   },
+   "lang_mr": {
+      "message": "Marathi"
+   },
+   "lang_ms": {
+      "message": "Mã Lai"
+   },
+   "lang_mt": {
+      "message": "Malta"
+   },
+   "lang_my": {
+      "message": "Miến Điện"
+   },
+   "lang_nb": {
+      "message": "Norwegian (bokmål)"
+   },
+   "lang_ne": {
+      "message": "Nepal"
+   },
+   "lang_nl": {
+      "message": "Hà Lan"
+   },
+   "lang_no": {
+      "message": "Na Uy"
+   },
+   "lang_ny": {
+      "message": "Chewa"
+   },
+   "lang_or": {
+      "message": "Oriya (Odia)"
+   },
+   "lang_pa": {
+      "message": "Punjab"
+   },
+   "lang_pl": {
+      "message": "Ba Lan"
+   },
+   "lang_ps": {
+      "message": "Pashtun"
+   },
+   "lang_pt": {
+      "message": "Bồ Đào Nha"
+   },
+   "lang_pt_BR": {
+      "message": "Bồ Đào Nha Brasil"
+   },
+   "lang_pt_PT": {
+      "message": "Bồ Đào Nha"
+   },
+   "lang_ro": {
+      "message": "România"
+   },
+   "lang_ru": {
+      "message": "Nga"
+   },
+   "lang_rw": {
+      "message": "Rwanda"
+   },
+   "lang_sd": {
+      "message": "Sindh"
+   },
+   "lang_si": {
+      "message": "Sinhala"
+   },
+   "lang_sk": {
+      "message": "Slovak"
+   },
+   "lang_sl": {
+      "message": "Slovene"
+   },
+   "lang_sm": {
+      "message": "Samoa"
+   },
+   "lang_sn": {
+      "message": "Shona"
+   },
+   "lang_so": {
+      "message": "Somali"
+   },
+   "lang_sq": {
+      "message": "Albania"
+   },
+   "lang_sr": {
+      "message": "Serbia"
+   },
+   "lang_st": {
+      "message": "Sotho"
+   },
+   "lang_su": {
+      "message": "Sunda"
+   },
+   "lang_sv": {
+      "message": "Thụy Điển"
+   },
+   "lang_sw": {
+      "message": "Swahili"
+   },
+   "lang_ta": {
+      "message": "Tamil"
+   },
+   "lang_te": {
+      "message": "Telugu"
+   },
+   "lang_tg": {
+      "message": "Tajik"
+   },
+   "lang_th": {
+      "message": "Thái Lan"
+   },
+   "lang_tk": {
+      "message": "Turkmen"
+   },
+   "lang_tl": {
+      "message": "Tagalog"
+   },
+   "lang_tr": {
+      "message": "Thổ Nhĩ Kỳ"
+   },
+   "lang_tt": {
+      "message": "Tatar"
+   },
+   "lang_ug": {
+      "message": "Duy Ngô Nhĩ"
+   },
+   "lang_uk": {
+      "message": "Ukraina"
+   },
+   "lang_ur": {
+      "message": "Urdu"
+   },
+   "lang_uz": {
+      "message": "Uzbek"
+   },
+   "lang_vi": {
+      "message": "Việt Nam"
+   },
+   "lang_xh": {
+      "message": "Xhosa"
+   },
+   "lang_yi": {
+      "message": "Yiddish"
+   },
+   "lang_yo": {
+      "message": "Yoruba"
+   },
+   "lang_zh": {
+      "message": "Trung Quốc"
+   },
+   "lang_zh_CN": {
+      "message": "Trung Quốc (Giản thể)"
+   },
+   "lang_zh_TW": {
+      "message": "Trung Quốc (Phồn thể)"
+   },
+   "lang_zu": {
+      "message": "Zulu"
+   },
+   "leftLabel": {
+      "message": "Trái"
+   },
+   "licenseLabel": {
+      "message": "Giấy phép"
+   },
+   "lightLabel": {
+      "message": "Sáng"
+   },
+   "listenLabel": {
+      "message": "Nghe"
+   },
+   "menuLabel": {
+      "message": "Menu ngữ cảnh"
+   },
+   "modifierKeyLabel": {
+      "message": "Phím bổ trợ"
+   },
+   "networkError": {
+      "message": "Lỗi: Kiểm tra trạng thái kết nối mạng."
+   },
+   "newTabLabel": {
+      "message": "Tab mới"
+   },
+   "openInDeeplLabel": {
+      "message": "Mở trong Trình dịch DeepL"
+   },
+   "openInGoogleLabel": {
+      "message": "Mở trong Google Dịch"
+   },
+   "openPopupDescription": {
+      "message": "Mở thanh công cụ bật lên"
+   },
+   "otherLabel": {
+      "message": "Khác"
+   },
+   "pageTranslationLabel": {
+      "message": "Tắt dịch thuật"
+   },
+   "pageTranslationOpenToCaptionLabel": {
+      "message": "Chỉ định tab để hiển thị kết quả dịch trang."
+   },
+   "pageTranslationOpenToLabel": {
+      "message": "Tab để hiển thị kết quả dịch"
+   },
+   "panelStyleCaptionLabel": {
+      "message": "Chỉ định kiểu của bảng dịch được hiển thị trên trang web."
+   },
+   "panelStyleLabel": {
+      "message": "Bảng dịch"
+   },
+   "positionOffsetLabel": {
+      "message": "Vị trí hiển thị - Bù đắp"
+   },
+   "privacyPolicyLabel": {
+      "message": "Chính sách bảo mật"
+   },
+   "recentLangLabel": {
+      "message": "Các ngôn ngữ gần đây"
+   },
+   "referencePointLabel": {
+      "message": "Vị trí hiển thị - Điểm tham chiếu"
+   },
+   "reset": {
+      "message": "Đặt lại"
+   },
+   "resetSettingsButtonLabel": {
+      "message": "Đặt lại"
+   },
+   "resetSettingsCaptionLabel": {
+      "message": "Khôi phục các thiết lập về mặc định."
+   },
+   "resetSettingsLabel": {
+      "message": "Đặt lại cài đặt"
+   },
+   "resultFontColorLabel": {
+      "message": "Màu chữ của kết quả dịch"
+   },
+   "rightLabel": {
+      "message": "Phải"
+   },
+   "secondTargetLangCaptionLabel": {
+      "message": "Chọn ngôn ngữ đích thứ hai."
+   },
+   "secondTargetLangLabel": {
+      "message": "Ngôn ngữ thứ hai"
+   },
+   "setKeyboardShortCutsMessage": {
+      "message": "Đặt phím tắt bàn phím."
+   },
+   "settingsLabel": {
+      "message": "Cài đặt"
+   },
+   "shiftLabel": {
+      "message": "Shift"
+   },
+   "shortcutsLabel": {
+      "message": "Phím tắt"
+   },
+   "showLink": {
+      "message": "Dịch trang này"
+   },
+   "sponsorsLabel": {
+      "message": "Nhà tài trợ"
+   },
+   "styleLabel": {
+      "message": "Phong cách"
+   },
+   "systemLabel": {
+      "message": "Hệ thống"
+   },
+   "targetLangCaptionLabel": {
+      "message": "Chọn ngôn ngữ đích mặc định."
+   },
+   "targetLangLabel": {
+      "message": "Ngôn ngữ đích"
+   },
+   "themeCaptionLabel": {
+      "message": "Chỉ định bảng màu."
+   },
+   "themeLabel": {
+      "message": "Chủ Đề"
+   },
+   "toolbarLabel": {
+      "message": "Thanh công cụ bật lên"
+   },
+   "topLabel": {
+      "message": "Trên"
+   },
+   "topLeftLabel": {
+      "message": "Phía trên bên trái"
+   },
+   "topRightLabel": {
+      "message": "Phía trên bên phải"
+   },
+   "topSelectedTextLabel": {
+      "message": "Phía trên văn bản được chọn"
+   },
+   "translateLinkMenu": {
+      "message": "Dịch liên kết đã chọn"
+   },
+   "translatePageMenu": {
+      "message": "Dịch trang này"
+   },
+   "translateTextMenu": {
+      "message": "Dịch văn bản đã chọn"
+   },
+   "translationApiLabel": {
+      "message": "Công cụ dịch thuật"
+   },
+   "typeLetterMessage": {
+      "message": "Nhập một kí tự"
+   },
+   "typeShortcutMessage": {
+      "message": "Nhập một phím tắt"
+   },
+   "unavailableError": {
+      "message": "Lỗi: Đã đạt đến giới hạn sử dụng dịch vụ. Xin vui lòng chờ một lúc và thử lại."
+   },
+   "unknownError": {
+      "message": "Lỗi: Lỗi không xác định"
+   },
+   "waitTime2CaptionLabel": {
+      "message": "Nếu bạn dịch nó nhiều lần trong một thời gian ngắn, nó có thể trở nên không sử dụng được trong một thời gian."
+   },
+   "waitTimeCaptionLabel": {
+      "message": "Chỉ định thời gian chờ đợi từ đầu vào của một ký tự đến để bắt đầu dịch. (mili giây)"
+   },
+   "waitTimeLabel": {
+      "message": "Thời gian chờ để dịch"
+   },
+   "webPageLabel": {
+      "message": "Trang Web"
+   },
+   "whenSelectTextLabel": {
+      "message": "Hành động khi chọn văn bản"
+   },
+   "widthLabel": {
+      "message": "Chiều dài"
    }
 }

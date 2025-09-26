@@ -1,164 +1,818 @@
 {
-   "1258862881920637537": {
-      "message": "يتم إرسال أي نص، يتم اختياره في متصفح Chrome، إلى خادم Google لتحديد ما إذا كان ينبغي عرض الترجمة."
+   "additionalPermissionCaptionLabel": {
+      "message": "مطلوب أذونات إضافية لاستخدام ترجمة البسيطة على صفحات الويب."
    },
-   "1442994382865027284": {
-      "message": "لغتي الأساسية:"
+   "additionalPermissionLabel": {
+      "message": "تمكين الترجمة على صفحات الويب"
    },
-   "214421942080869713": {
-      "message": "عرض نافذة منبثقة فورًا."
+   "addonPageLabel": {
+      "message": "صفحة الاضافة"
    },
-   "2188433896094691489": {
-      "message": "تم حفظ الخيارات."
+   "addonUrl": {
+      "message": "https://addons.mozilla.org/ar/firefox/addon/simple-translate/?src=optionpage"
    },
-   "240104395545014795": {
-      "message": "ميزة ترجمة الصفحات مضمَّنة في متصفّح Chrome."
+   "allLangLabel": {
+      "message": "كل اللغات"
    },
-   "2509634311667449183": {
-      "message": "الترجمة من Google\n\nانقر بزر الماوس الأيسر للترجمة.\nانقر بزر الماوس الأيمن لفتح قائمة الخيارات."
+   "altLabel": {
+      "message": "Alt"
    },
-   "2823656161254750288": {
-      "message": "ترجمة"
+   "amazonTitleLabel": {
+      "message": "كروت هدية من amazon.co.jp"
    },
-   "3715106636322454053": {
-      "message": "المزيد »"
+   "amazonUrl": {
+      "message": "https://www.amazon.co.jp/dp/B004N3APGO?language=en_US"
    },
-   "3798355593581482387": {
-      "message": "الصفحة الرئيسية لترجمة Google"
+   "backersLabel": {
+      "message": "الداعمون"
    },
-   "3955566821402057": {
-      "message": "خيارات الإضافة"
+   "bgColorLabel": {
+      "message": "لون الخلفية"
    },
-   "4115247474741222238": {
-      "message": "عدم عرض أي رمز أو نافذة منبثقة."
+   "bottomLabel": {
+      "message": "أسفل"
    },
-   "4799572612327798818": {
-      "message": "لا يزال بإمكانك ترجمة النص المحدد عن طريق النقر على رمز إضافة ترجمة Google."
+   "bottomLeftLabel": {
+      "message": "اسفل على اليسار"
    },
-   "5029249418176901843": {
-      "message": "عند اختيار كلمة أو عبارة:"
+   "bottomRightLabel": {
+      "message": "أسفل اليمين"
    },
-   "5265851802920685748": {
-      "message": "فتح في ترجمة Google"
+   "bottomSelectedTextLabel": {
+      "message": "أسفل النص المحدد"
    },
-   "5636646071825253269": {
-      "message": "شاهد الترجمات بسهولة أثناء تصفح الويب. بواسطة فريق الترجمة من Google."
+   "buttonPositionLabel": {
+      "message": "مكان العرض"
    },
-   "564411404725368794": {
-      "message": "الترجمات المنبثقة:"
+   "buttonSizeLabel": {
+      "message": "الحجم"
    },
-   "6131124164729815942": {
-      "message": "حدث خطأ أثناء جلب الترجمة. يُرجى التحقق من اتصال الشبكة."
+   "buttonStyleCaptionLabel": {
+      "message": "إختيار تنسيق لوحة الترجمة التي تظهر على المواقع."
    },
-   "6522250354200336197": {
-      "message": "خيارات إضافة Chrome"
+   "buttonStyleLabel": {
+      "message": "زر الترجمة"
    },
-   "6997490218739615323": {
-      "message": "إيقاف المنبثقة"
+   "candidateFontColorLabel": {
+      "message": "لون خط الترجمة المقترحة"
    },
-   "719896791478226289": {
-      "message": "خيارات إضافة ترجمة Google"
+   "clear": {
+      "message": "مسح"
    },
-   "7432447050681380507": {
-      "message": "مزيد من المعلومات"
+   "clickedPointLabel": {
+      "message": "النقطة المنقورة"
    },
-   "7572626056779822063": {
-      "message": "إعادة التعيين"
+   "cmdLabel": {
+      "message": "Command"
    },
-   "7720080731342973504": {
-      "message": "عرض رمز يمكنني النقر عليه لإظهار نافذة منبثقة."
+   "copiedLabel": {
+      "message": "تم النسخ."
    },
-   "8121604685132229235": {
-      "message": "الخصوصية"
+   "copyLabel": {
+      "message": "نسخ"
    },
-   "8310989585281680561": {
-      "message": "إظهار الرمز حتى إذا كانت الصفحة بلغتي."
+   "ctrlLabel": {
+      "message": "Ctrl"
    },
-   "8639639632686471366": {
-      "message": "حفظ"
+   "currentTabLabel": {
+      "message": "التبويب الحالي"
    },
-   "8969005060131950570": {
-      "message": "ترجمة Google"
+   "darkLabel": {
+      "message": "داكن"
    },
-   "MSG_BROWSER_ACTION_TITLE": {
-      "message": "2509634311667449183"
+   "deeplApiCaptionLabel": {
+      "message": "استخدم DeepL API. يجب عليك التسجيل في DeepL API Free أو DeepL API Pro للحصول على مفتاح المصادقة."
    },
-   "MSG_DESCRIPTION": {
-      "message": "5636646071825253269"
+   "deeplApiLabel": {
+      "message": "DeepL API\n"
    },
-   "MSG_FOOTER_OPTIONS": {
-      "message": "3955566821402057"
+   "deeplAuthError": {
+      "message": "خطأ: فشلت مصادقة DeepL API. يرجى تعيين مفتاح المصادقة والتخطيط بشكل صحيح على صفحة الإعدادات."
    },
-   "MSG_FOOTER_TRANSLATE": {
-      "message": "8969005060131950570"
+   "deeplAuthKeyCaptionLabel": {
+      "message": "أدخل مفتاح المصادقة لواجهة برمجة تطبيقات DeepL."
    },
-   "MSG_LEARN_MORE": {
-      "message": "7432447050681380507"
+   "deeplAuthKeyLabel": {
+      "message": "مصادقة المفاتيح"
    },
-   "MSG_MORE": {
-      "message": "3715106636322454053"
+   "deeplFreeLabel": {
+      "message": "DeepL API مجاني"
    },
-   "MSG_OFF": {
-      "message": "6997490218739615323"
+   "deeplPlanCaptionLabel": {
+      "message": "حدد خطة DeepL API التي قمت بالتسجيل فيها."
    },
-   "MSG_OPEN_IN_TRANSLATE": {
-      "message": "5265851802920685748"
+   "deeplPlanLabel": {
+      "message": "خطة DeepL API"
    },
-   "MSG_OPTIONS_ALWAYS_SHOW_ICON": {
-      "message": "8310989585281680561"
+   "deeplProLabel": {
+      "message": "DeepL API Pro"
    },
-   "MSG_OPTIONS_FOOTER_HOMEPAGE": {
-      "message": "3798355593581482387"
+   "disableOnThisPage": {
+      "message": "عطل الترجمة على هذه الصفحة"
    },
-   "MSG_OPTIONS_FOOTER_PRIVACY": {
-      "message": "8121604685132229235"
+   "disableTranslationLabel": {
+      "message": "تعطيل الترجمة"
    },
-   "MSG_OPTIONS_ICON_DESC": {
-      "message": "7720080731342973504"
+   "disableUrlListCaptionLabel": {
+      "message": "إذا تطابق عنوان الصفحة مع القائمة ، فإن الترجمة على صفحة الويب تعطل. تسمح القائمة بالرمز \"*\"."
    },
-   "MSG_OPTIONS_LANG": {
-      "message": "1442994382865027284"
+   "disableUrlListLabel": {
+      "message": "قائمة عناوين لتعطيل الترجمة"
    },
-   "MSG_OPTIONS_NONE_DESC": {
-      "message": "4115247474741222238"
+   "displayDirectionLabel": {
+      "message": "عرض الموضع - الإتجاه"
    },
-   "MSG_OPTIONS_NONE_TIP": {
-      "message": "4799572612327798818"
+   "donateLabel": {
+      "message": "تبرع"
    },
-   "MSG_OPTIONS_PAGE_TITLE": {
-      "message": "719896791478226289"
+   "donateWithPaypalLabel": {
+      "message": "تبرع بواسطة PayPal"
    },
-   "MSG_OPTIONS_POPUP": {
-      "message": "564411404725368794"
+   "donationCaptionLabel": {
+      "message": "شكرا لك لاستخدامك Tab Session Manager.\u003Cbr> دعمك سوف يكون تشجيع كبير،كما أني اواصل تطوير الخصائص الإضافية.\u003Cbr>إذا أعجبك Tab Session Manager، سوف أكون مسرورا إذا قدمت تبرعات."
    },
-   "MSG_OPTIONS_POPUP_DESC": {
-      "message": "214421942080869713"
+   "donationLabel": {
+      "message": "الرجاء تقديم تبرع"
    },
-   "MSG_OPTIONS_POPUP_TIP": {
-      "message": "1258862881920637537"
+   "dontshowbuttonCaptionlabel": {
+      "message": "لا تظهر زر الترجمة أو لوحة الترجمة."
    },
-   "MSG_OPTIONS_POPUP_TITLE": {
-      "message": "5029249418176901843"
+   "dontshowbuttonlabel": {
+      "message": "لا تعرض الزر او اللوحة"
    },
-   "MSG_OPTIONS_RESET": {
-      "message": "7572626056779822063"
+   "enableLabel": {
+      "message": "تفعيل"
    },
-   "MSG_OPTIONS_SAVE": {
-      "message": "8639639632686471366"
+   "enableOnThisPage": {
+      "message": "فعل الترجمة على هذه الصفحة"
    },
-   "MSG_OPTIONS_SAVED_STATUS": {
-      "message": "2188433896094691489"
+   "exportButtonLabel": {
+      "message": "تصدير"
    },
-   "MSG_OPTIONS_TITLE": {
-      "message": "6522250354200336197"
+   "exportSettingsCaptionLabel": {
+      "message": "حفظ الإعدادات كملف json على الكمبيوتر."
    },
-   "MSG_TRANSLATE": {
-      "message": "2823656161254750288"
+   "exportSettingsLabel": {
+      "message": "تصدير الإعدادات"
    },
-   "MSG_TRANSLATE_PAGE_INFO": {
-      "message": "240104395545014795"
+   "extDescription": {
+      "message": "ترجمة النص المحدد أو المكتوب بسرعة على صفحات الويب. يدعم ترجمة جوجل و DeepL API."
    },
-   "MSG_TRANSLATION_ERROR": {
-      "message": "6131124164729815942"
+   "extName": {
+      "message": "Simple Translate"
+   },
+   "extensionPageLabel": {
+      "message": "صفحة الإضافة"
+   },
+   "fontSizeLabel": {
+      "message": "حجم الخط"
+   },
+   "generalLabel": {
+      "message": "عام"
+   },
+   "googleApiCaptionLabel": {
+      "message": "استخدم Google Translate API. لا يلزم التسجيل."
+   },
+   "googleApiLabel": {
+      "message": "ترجمة جوجل API"
+   },
+   "heightLabel": {
+      "message": "الارتفاع"
+   },
+   "howToUseDeeplLabel": {
+      "message": "كيفية تسجيل DeepL API"
+   },
+   "ifAutoTranslateCaptionLabel": {
+      "message": "عرض لوحة الترجمة مباشرة بدون عرض الزر."
+   },
+   "ifAutoTranslateLabel": {
+      "message": "عرض لوحة الترجمة"
+   },
+   "ifChangeSecondLangCaptionLabel": {
+      "message": "تحديد لغة النص المدخل، وإذا كان نفس اللغة المستهدفة الافتراضية، ترجمها إلى اللغة الثانية."
+   },
+   "ifChangeSecondLangLabel": {
+      "message": "التبديل تلقائياً إلى اللغة الثانية"
+   },
+   "ifChangeSecondLangOnPageCaptionLabel": {
+      "message": "اكتشاف لغة النص المحدد، فإن كانت نفس لغة الترجمة الإفتراضية، ترجمة النص للغة الثانية."
+   },
+   "ifCheckLangCaptionLabel": {
+      "message": "تحديد لغة النص المحدد, واذا كان نفس اللغة الهدف, لن يظهر زر الترجمة."
+   },
+   "ifCheckLangLabel": {
+      "message": "لا تظهر الزر اذا كانت الترجمة غير مطلوبة"
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedCaptionLabel": {
+      "message": "عرض الترجمة فقط عند الضغط على مفتاح التعديل المحدد."
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedLabel": {
+      "message": "ترجم عند الضغط على مفتاح التعديل"
+   },
+   "ifShowButtonCaptionLabel": {
+      "message": "عرض زر الترجمة لفتح اللوحة عند الضغط عليها."
+   },
+   "ifShowButtonLabel": {
+      "message": "عرض زر الترجمة"
+   },
+   "ifShowCandidateCaptionLabel": {
+      "message": "عرض مرشحي الترجمة عند ترجمة كلمة واحدة."
+   },
+   "ifShowCandidateLabel": {
+      "message": "عرض مرشحي للترجمة"
+   },
+   "ifShowMenuCaptionLabel": {
+      "message": "إضافة العناصر إلى القائمة التي تظهر عند الضغط زر الفأرة الأيمن على صفحات الويب أو علامة التبويب."
+   },
+   "ifShowMenuLabel": {
+      "message": "إظهار أيقونة قائمة السياق"
+   },
+   "ignoredDocumentLangCaptionLabel": {
+      "message": "تعطيل الترجمة إذا كان رمز اللغة من ضمن الرموز في القائمة. أدخل رموز اللغة مفصولة بفاصلة."
+   },
+   "ignoredDocumentLangLabel": {
+      "message": "تعطيل الترجمة بواسطة رمز اللغة"
+   },
+   "importButtonLabel": {
+      "message": "إستيراد"
+   },
+   "importSettingsCaptionLabel": {
+      "message": "تحميل ملف الإعدادات المحفوظة على الكمبيوتَر."
+   },
+   "importSettingsLabel": {
+      "message": "إستيراد الإعدادات"
+   },
+   "includeMacModifierKeysMessage": {
+      "message": "أدرج Command, Ctrl أو Alt"
+   },
+   "includeModifierKeysMessage": {
+      "message": "أدرج Ctrl أو Alt"
+   },
+   "informationLabel": {
+      "message": "معلومات"
+   },
+   "initialTextArea": {
+      "message": "أدخل النص"
+   },
+   "invalidLetterMessage": {
+      "message": "هذا الحرف لا يمكن إستخدامه"
+   },
+   "invalidShortcutMessage": {
+      "message": "هذا الإختصار لا يمكن إستخدامه"
+   },
+   "isDebugModeCaptionLabel": {
+      "message": "عندما يكون وضع التنقيح مفعل، يخرج السجل إلى المصحح."
+   },
+   "isDebugModeLabel": {
+      "message": "فعل نمط التنقيح"
+   },
+   "isDisabledInCodeElementCaptionLabel": {
+      "message": "لا تعرض زر أو لوحة الترجمة عندما يكون النص المحدد عنصر شفرة برمجية."
+   },
+   "isDisabledInCodeElementLabel": {
+      "message": "تعطيل الترجمة لعناصر الشفرة البرمجية"
+   },
+   "isDisabledInTextFieldsCaptionLabel": {
+      "message": "لا تعرض زر أو لوحة الترجمة عند اختيار النص في حقل نص."
+   },
+   "isDisabledInTextFieldsLabel": {
+      "message": "تعطيل الترجمة في حقول النص"
+   },
+   "isOverrideColorsLabel": {
+      "message": "تجاوز الألوان الافتراضية مع الألوان أدناه"
+   },
+   "isShowOptionsPageWhenUpdatedCaptionLabel": {
+      "message": "اعرض صفحة الخيارات عندما يتم تحديث الترجمة البسيطة. ليمكنك معرفة محتويات التحديث بسرعة."
+   },
+   "isShowOptionsPageWhenUpdatedLabel": {
+      "message": "عرض صفحة الإعدادات عند التحديث"
+   },
+   "keyboardShortcutsLabel": {
+      "message": "اختصارات لوحة المفاتيح"
+   },
+   "lang_af": {
+      "message": "الأفريكانية"
+   },
+   "lang_am": {
+      "message": "الأمهرية"
+   },
+   "lang_ar": {
+      "message": "عربى"
+   },
+   "lang_az": {
+      "message": "أذربيجان"
+   },
+   "lang_be": {
+      "message": "البيلاروسية"
+   },
+   "lang_bg": {
+      "message": "البلغارية"
+   },
+   "lang_bn": {
+      "message": "بنغالي"
+   },
+   "lang_bs": {
+      "message": "البوسنية"
+   },
+   "lang_ca": {
+      "message": "الكاتالونية"
+   },
+   "lang_ceb": {
+      "message": "السيبيونو"
+   },
+   "lang_co": {
+      "message": "الكورسيكية"
+   },
+   "lang_cs": {
+      "message": "تشيكي"
+   },
+   "lang_cy": {
+      "message": "الولزية"
+   },
+   "lang_da": {
+      "message": "دانماركي"
+   },
+   "lang_de": {
+      "message": "ألمانية"
+   },
+   "lang_el": {
+      "message": "الإغريقي"
+   },
+   "lang_en": {
+      "message": "الإنجليزية"
+   },
+   "lang_en_GB": {
+      "message": "الإنجليزية (البريطانية)"
+   },
+   "lang_en_US": {
+      "message": "الإنكليزية (أمريكية)"
+   },
+   "lang_eo": {
+      "message": "اسبرانتو"
+   },
+   "lang_es": {
+      "message": "الأسبانية"
+   },
+   "lang_et": {
+      "message": "الإستونية"
+   },
+   "lang_eu": {
+      "message": "الباسكي"
+   },
+   "lang_fa": {
+      "message": "الفارسية"
+   },
+   "lang_fi": {
+      "message": "الفنلندية"
+   },
+   "lang_fr": {
+      "message": "الفرنسية"
+   },
+   "lang_fy": {
+      "message": "الفريزية"
+   },
+   "lang_ga": {
+      "message": "الأيرلندية"
+   },
+   "lang_gd": {
+      "message": "الغيلية الأسكتلندية"
+   },
+   "lang_gl": {
+      "message": "الجاليكية"
+   },
+   "lang_gu": {
+      "message": "الغوجاراتية"
+   },
+   "lang_ha": {
+      "message": "الهوسا"
+   },
+   "lang_haw": {
+      "message": "هاواي"
+   },
+   "lang_he": {
+      "message": "العبرية"
+   },
+   "lang_hi": {
+      "message": "الهندية"
+   },
+   "lang_hmn": {
+      "message": "ﺫﻮﻌﺸﻣ"
+   },
+   "lang_hr": {
+      "message": "الكرواتية"
+   },
+   "lang_ht": {
+      "message": "الهايتية"
+   },
+   "lang_hu": {
+      "message": "الهنغارية"
+   },
+   "lang_hy": {
+      "message": "الأرميني"
+   },
+   "lang_id": {
+      "message": "الإندونيسية"
+   },
+   "lang_ig": {
+      "message": "الإيغبو"
+   },
+   "lang_is": {
+      "message": "ايسلندي"
+   },
+   "lang_it": {
+      "message": "الإيطالية"
+   },
+   "lang_ja": {
+      "message": "اليابانية"
+   },
+   "lang_jv": {
+      "message": "الجاوية"
+   },
+   "lang_ka": {
+      "message": "الجورجية"
+   },
+   "lang_kk": {
+      "message": "الكازاخستانية"
+   },
+   "lang_km": {
+      "message": "الخميرية"
+   },
+   "lang_kn": {
+      "message": "الكانادا"
+   },
+   "lang_ko": {
+      "message": "الكورية"
+   },
+   "lang_ku": {
+      "message": "الكردية"
+   },
+   "lang_ky": {
+      "message": "القيرغستانية"
+   },
+   "lang_la": {
+      "message": "اللاتينية"
+   },
+   "lang_lb": {
+      "message": "اللوكسمبرجية"
+   },
+   "lang_lo": {
+      "message": "لاوسي"
+   },
+   "lang_lt": {
+      "message": "اللتوانية"
+   },
+   "lang_lv": {
+      "message": "اللاتفية"
+   },
+   "lang_mg": {
+      "message": "الملغاشية"
+   },
+   "lang_mi": {
+      "message": "الماورية"
+   },
+   "lang_mk": {
+      "message": "المقدونية"
+   },
+   "lang_ml": {
+      "message": "المالايلامية"
+   },
+   "lang_mn": {
+      "message": "المنغولية"
+   },
+   "lang_mr": {
+      "message": "الماراثية"
+   },
+   "lang_ms": {
+      "message": "الماليزية"
+   },
+   "lang_mt": {
+      "message": "المالطية"
+   },
+   "lang_my": {
+      "message": "ميانمار"
+   },
+   "lang_nb": {
+      "message": "النرويجية (bokmål)"
+   },
+   "lang_ne": {
+      "message": "النبالية"
+   },
+   "lang_nl": {
+      "message": "هولندي"
+   },
+   "lang_no": {
+      "message": "النرويجية"
+   },
+   "lang_ny": {
+      "message": "الشيوا"
+   },
+   "lang_or": {
+      "message": "Odia (Oriya)"
+   },
+   "lang_pa": {
+      "message": "البنجابية"
+   },
+   "lang_pl": {
+      "message": "البولندية"
+   },
+   "lang_ps": {
+      "message": "البشتونية"
+   },
+   "lang_pt": {
+      "message": "البرتغالية"
+   },
+   "lang_pt_BR": {
+      "message": "البرتغالية (البرازيلة)"
+   },
+   "lang_pt_PT": {
+      "message": "البرتغالية"
+   },
+   "lang_ro": {
+      "message": "الرومانية"
+   },
+   "lang_ru": {
+      "message": "الروسية"
+   },
+   "lang_rw": {
+      "message": "الكينياراوندية"
+   },
+   "lang_sd": {
+      "message": "السندية"
+   },
+   "lang_si": {
+      "message": "السنهالية"
+   },
+   "lang_sk": {
+      "message": "السلوفاكية"
+   },
+   "lang_sl": {
+      "message": "سلوفيني"
+   },
+   "lang_sm": {
+      "message": "الساموائية"
+   },
+   "lang_sn": {
+      "message": "الشونا"
+   },
+   "lang_so": {
+      "message": "الصومالية"
+   },
+   "lang_sq": {
+      "message": "الألبانية"
+   },
+   "lang_sr": {
+      "message": "الصربية"
+   },
+   "lang_st": {
+      "message": "السوثوية"
+   },
+   "lang_su": {
+      "message": "السودانية"
+   },
+   "lang_sv": {
+      "message": "السويدية"
+   },
+   "lang_sw": {
+      "message": "السواحلية"
+   },
+   "lang_ta": {
+      "message": "التاميل"
+   },
+   "lang_te": {
+      "message": "التيلجو"
+   },
+   "lang_tg": {
+      "message": "طاجيكي"
+   },
+   "lang_th": {
+      "message": "التايلاندية"
+   },
+   "lang_tk": {
+      "message": "التركمانية"
+   },
+   "lang_tl": {
+      "message": "التغالوغ"
+   },
+   "lang_tr": {
+      "message": "التركية"
+   },
+   "lang_tt": {
+      "message": "التتارية"
+   },
+   "lang_ug": {
+      "message": "الأويغورية"
+   },
+   "lang_uk": {
+      "message": "الأوكراني"
+   },
+   "lang_ur": {
+      "message": "الأردية"
+   },
+   "lang_uz": {
+      "message": "الأوزبكي"
+   },
+   "lang_vi": {
+      "message": "الفيتنامية"
+   },
+   "lang_xh": {
+      "message": "كوسا"
+   },
+   "lang_yi": {
+      "message": "اليديشية"
+   },
+   "lang_yo": {
+      "message": "اليوروبا"
+   },
+   "lang_zh": {
+      "message": "الصينية"
+   },
+   "lang_zh_CN": {
+      "message": "الصينية (المبسطة)"
+   },
+   "lang_zh_TW": {
+      "message": "الصينية التقليدية"
+   },
+   "lang_zu": {
+      "message": "الزولو"
+   },
+   "leftLabel": {
+      "message": "يسار"
+   },
+   "licenseLabel": {
+      "message": "الرخصة"
+   },
+   "lightLabel": {
+      "message": "فاتح"
+   },
+   "listenLabel": {
+      "message": "استماع"
+   },
+   "menuLabel": {
+      "message": "قائمة السياق"
+   },
+   "modifierKeyLabel": {
+      "message": "مفتاح التعديل"
+   },
+   "networkError": {
+      "message": "خطأ: تحقق من حالة اتصال الشبكة."
+   },
+   "newTabLabel": {
+      "message": "علامة تبويب جديدة"
+   },
+   "openInDeeplLabel": {
+      "message": "فتح في مترجم DeepL"
+   },
+   "openInGoogleLabel": {
+      "message": "فتح في ترجمة جوجل"
+   },
+   "openPopupDescription": {
+      "message": "فتح شريط الأدوات المنبثق"
+   },
+   "otherLabel": {
+      "message": "غير ذلك"
+   },
+   "pageTranslationLabel": {
+      "message": "ترجمة الصفحة"
+   },
+   "pageTranslationOpenToCaptionLabel": {
+      "message": "حدد علامة التبويب لعرض نتائج ترجمة الصفحة."
+   },
+   "pageTranslationOpenToLabel": {
+      "message": "اضغط لعرض نتائج الترجمة"
+   },
+   "panelStyleCaptionLabel": {
+      "message": "إختيار تنسيق لوحة الترجمة التي تظهر على المواقع."
+   },
+   "panelStyleLabel": {
+      "message": "لوحة الترجمة"
+   },
+   "positionOffsetLabel": {
+      "message": "عرض الموضع - الإزاحة"
+   },
+   "privacyPolicyLabel": {
+      "message": "سياسة الخصوصية"
+   },
+   "recentLangLabel": {
+      "message": "اللغات المستخدمة مؤخرًا"
+   },
+   "referencePointLabel": {
+      "message": "عرض الموضع - النقطة المرجعية"
+   },
+   "reset": {
+      "message": "إعادة"
+   },
+   "resetSettingsButtonLabel": {
+      "message": "إعادة"
+   },
+   "resetSettingsCaptionLabel": {
+      "message": "إستعادة جميع الإعدادات الأولية."
+   },
+   "resetSettingsLabel": {
+      "message": "إستعادة الإعدادات"
+   },
+   "resultFontColorLabel": {
+      "message": "لون خط نتيجة الترجمة"
+   },
+   "rightLabel": {
+      "message": "يمين"
+   },
+   "secondTargetLangCaptionLabel": {
+      "message": "أخر لغة الهدف الثانية."
+   },
+   "secondTargetLangLabel": {
+      "message": "اللغة الثانية"
+   },
+   "setKeyboardShortCutsMessage": {
+      "message": "حدد اختصارات لوحة المفاتيح."
+   },
+   "settingsLabel": {
+      "message": "الإعدادات"
+   },
+   "shiftLabel": {
+      "message": "Shift"
+   },
+   "shortcutsLabel": {
+      "message": "اختصارات"
+   },
+   "showLink": {
+      "message": "ترجم هذه الصفحة"
+   },
+   "sponsorsLabel": {
+      "message": "الداعمون للمشروع"
+   },
+   "styleLabel": {
+      "message": "نمط"
+   },
+   "systemLabel": {
+      "message": "النظام"
+   },
+   "targetLangCaptionLabel": {
+      "message": "حدد اللغة الافتراضية."
+   },
+   "targetLangLabel": {
+      "message": "اللغة المراد الترجمة إليها"
+   },
+   "themeCaptionLabel": {
+      "message": "حدد نظام الألوان."
+   },
+   "themeLabel": {
+      "message": "السِمة"
+   },
+   "toolbarLabel": {
+      "message": "شريط أدوات منبثق"
+   },
+   "topLabel": {
+      "message": "أعلى"
+   },
+   "topLeftLabel": {
+      "message": "فوق على اليسار"
+   },
+   "topRightLabel": {
+      "message": "أعلى اليمين"
+   },
+   "topSelectedTextLabel": {
+      "message": "أعلى النص المحدد"
+   },
+   "translateLinkMenu": {
+      "message": "ترجم الرابط المحدد"
+   },
+   "translatePageMenu": {
+      "message": "ترجم هذه الصفحة"
+   },
+   "translateTextMenu": {
+      "message": "ترجم النص المحدد"
+   },
+   "translationApiLabel": {
+      "message": "محرك الترجمة"
+   },
+   "typeLetterMessage": {
+      "message": "اكتب حرف"
+   },
+   "typeShortcutMessage": {
+      "message": "اختر اختصار"
+   },
+   "unavailableError": {
+      "message": "خطأ: وصل الحد الأقصى لاستخدام الخدمة. الرجاء الانتظار بعض الوقت وحاول مرة أخرى."
+   },
+   "unknownError": {
+      "message": "خطأ: غير معروف"
+   },
+   "waitTime2CaptionLabel": {
+      "message": "إذا ترجمتها مرات عديدة في وقت قصير ، قد تصبح غير صالحة للاستخدام لفترة من الوقت."
+   },
+   "waitTimeCaptionLabel": {
+      "message": "تحديد وقت الانتظار لادخال الاحرف حتي البدء بالترجمة"
+   },
+   "waitTimeLabel": {
+      "message": "انتظر قليلا لترجمة"
+   },
+   "webPageLabel": {
+      "message": "صفحة الويب"
+   },
+   "whenSelectTextLabel": {
+      "message": "السلوك عند اختيار النص"
+   },
+   "widthLabel": {
+      "message": "عرض"
    }
 }

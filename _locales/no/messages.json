@@ -1,164 +1,818 @@
 {
-   "1258862881920637537": {
-      "message": "All tekst som merkes i Chrome-nettleseren din, blir sendt til Google-serveren for å finne ut om en oversettelse skal vises."
+   "additionalPermissionCaptionLabel": {
+      "message": "Additional permissions are required to use Simple Translate on web pages."
    },
-   "1442994382865027284": {
-      "message": "Primærspråket mitt:"
+   "additionalPermissionLabel": {
+      "message": "Enable translation on web pages"
    },
-   "214421942080869713": {
-      "message": "Vis et forgrunnsvindu umiddelbart."
+   "addonPageLabel": {
+      "message": "Tilleggsside"
    },
-   "2188433896094691489": {
-      "message": "Alternativene er lagret."
+   "addonUrl": {
+      "message": "https://addons.mozilla.org/nn-NO/firefox/addon/simple-translate/?src=optionpage"
    },
-   "240104395545014795": {
-      "message": "Sideoversettelse er innebygd i Chrome."
+   "allLangLabel": {
+      "message": "Alle språk"
    },
-   "2509634311667449183": {
-      "message": "Google Oversetter\n\nVenstreklikk for å oversette.\nHøyreklikk for å se alternativer."
+   "altLabel": {
+      "message": "Alt"
    },
-   "2823656161254750288": {
-      "message": "Oversett"
+   "amazonTitleLabel": {
+      "message": "Elektronisk gåvekort frå «amazon.co.jp»"
    },
-   "3715106636322454053": {
-      "message": "MER »"
+   "amazonUrl": {
+      "message": "https://www.amazon.co.jp/dp/B004N3APGO?language=en_US"
    },
-   "3798355593581482387": {
-      "message": "Startsiden til Google Oversetter"
+   "backersLabel": {
+      "message": "Støttespelarar"
    },
-   "3955566821402057": {
-      "message": "Alternativer for utvidelsen"
+   "bgColorLabel": {
+      "message": "Bakgrunnsfarge"
    },
-   "4115247474741222238": {
-      "message": "Ikke vis et ikon eller forgrunnsvindu."
+   "bottomLabel": {
+      "message": "Nedst"
    },
-   "4799572612327798818": {
-      "message": "Du kan fortsatt oversette merket tekst ved å klikke på ikonet for Google Oversetter-utvidelsen."
+   "bottomLeftLabel": {
+      "message": "Nedst til venstre"
    },
-   "5029249418176901843": {
-      "message": "Når jeg velger et ord eller en frase:"
+   "bottomRightLabel": {
+      "message": "Nedst til høgre"
    },
-   "5265851802920685748": {
-      "message": "ÅPNE I GOOGLE OVERSETTER"
+   "bottomSelectedTextLabel": {
+      "message": "Botn av merka tekst"
    },
-   "5636646071825253269": {
-      "message": "Se oversettelser på enkelt vis mens du surfer på nettet. Av Google Oversetter-teamet."
+   "buttonPositionLabel": {
+      "message": "Posisjon"
    },
-   "564411404725368794": {
-      "message": "Oversettelser i forgrunnsvinduer:"
+   "buttonSizeLabel": {
+      "message": "Storleik"
    },
-   "6131124164729815942": {
-      "message": "Det oppsto en feil ved henting av oversettelsen. Sjekk nettverkstilkoblingen din."
+   "buttonStyleCaptionLabel": {
+      "message": "Angi stilen til omsetjingsknappen som visas på nettsida."
    },
-   "6522250354200336197": {
-      "message": "Alternativer for Chrome-utvidelsen"
+   "buttonStyleLabel": {
+      "message": "Omsetjingsknapp"
    },
-   "6997490218739615323": {
-      "message": "SLÅ AV FORGRUNNSVINDUET"
+   "candidateFontColorLabel": {
+      "message": "Skriftfarge til omsetjingskandidat"
    },
-   "719896791478226289": {
-      "message": "Utvidelsesalternativer for Google Oversetter"
+   "clear": {
+      "message": "Tøm"
    },
-   "7432447050681380507": {
-      "message": "FINN UT MER"
+   "clickedPointLabel": {
+      "message": "Trykkja punkt"
    },
-   "7572626056779822063": {
+   "cmdLabel": {
+      "message": "Kommando"
+   },
+   "copiedLabel": {
+      "message": "Kopiert."
+   },
+   "copyLabel": {
+      "message": "Kopier"
+   },
+   "ctrlLabel": {
+      "message": "Ctrl"
+   },
+   "currentTabLabel": {
+      "message": "Gjeldande fane"
+   },
+   "darkLabel": {
+      "message": "Mørkt"
+   },
+   "deeplApiCaptionLabel": {
+      "message": "Bruk DeepL. Du må registrera deg med DeepL Free eller DeepL Pro for å få ein autentiseringsnøkkel."
+   },
+   "deeplApiLabel": {
+      "message": "DeepL"
+   },
+   "deeplAuthError": {
+      "message": "Feil: Klarte ikkje autentisera DeepL. Sjekk om autentiseringsnøkkelen og planen er riktige i instillingane."
+   },
+   "deeplAuthKeyCaptionLabel": {
+      "message": "Skriv inn autentiseringsnøkkelen for DeepL API-en."
+   },
+   "deeplAuthKeyLabel": {
+      "message": "Autentiseringsnøkkel"
+   },
+   "deeplFreeLabel": {
+      "message": "DeepL Free"
+   },
+   "deeplPlanCaptionLabel": {
+      "message": "Vel DeepL-planen som du er registrert med."
+   },
+   "deeplPlanLabel": {
+      "message": "DeepL-plan"
+   },
+   "deeplProLabel": {
+      "message": "DeepL Pro"
+   },
+   "disableOnThisPage": {
+      "message": "Slå av omsetjing på denne sida"
+   },
+   "disableTranslationLabel": {
+      "message": "Slå av omsetjing"
+   },
+   "disableUrlListCaptionLabel": {
+      "message": "Viss URL-en til sida samsvarer med lista, så vil omsetjing på sida slås av. Lista tillét «*» jokerteikn."
+   },
+   "disableUrlListLabel": {
+      "message": "Liste med URL-ar utan omsetjing"
+   },
+   "displayDirectionLabel": {
+      "message": "Posisjon - Retning"
+   },
+   "donateLabel": {
+      "message": "Doner"
+   },
+   "donateWithPaypalLabel": {
+      "message": "Doner med PayPal"
+   },
+   "donationCaptionLabel": {
+      "message": "Takk for at du bruker Simple Translate.\u003Cbr>Støtta din er ei stor oppmuntring for meg, mens eg fortsett å utvikla utvidinga.\u003Cbr>Viss du likar Tab Session Manager, vil eg verkeleg settja pris på ein donasjon."
+   },
+   "donationLabel": {
+      "message": "Doner gjerne ein slant"
+   },
+   "dontshowbuttonCaptionlabel": {
+      "message": "Korkje vis fram omsetjingsknappen eller omsetjingsruta."
+   },
+   "dontshowbuttonlabel": {
+      "message": "Ikkje vis knapp eller rute"
+   },
+   "enableLabel": {
+      "message": "Enable"
+   },
+   "enableOnThisPage": {
+      "message": "Slå på omsetjing på denne sida"
+   },
+   "exportButtonLabel": {
+      "message": "Eksporter"
+   },
+   "exportSettingsCaptionLabel": {
+      "message": "Lagra innstillingane som ei JSON-fil på datamaskinen."
+   },
+   "exportSettingsLabel": {
+      "message": "Eksporter innstillingane"
+   },
+   "extDescription": {
+      "message": "Omset merka eller innskrevet tekst på nettsider, kjapt og enkelt. Støttar Google Omsetjar og DeepL API."
+   },
+   "extName": {
+      "message": "Simple Translate"
+   },
+   "extensionPageLabel": {
+      "message": "Utvidingsside"
+   },
+   "fontSizeLabel": {
+      "message": "Skriftstorleik"
+   },
+   "generalLabel": {
+      "message": "Generelt"
+   },
+   "googleApiCaptionLabel": {
+      "message": "Bruk Google Omsetjar. Du treng ikkje å registrera deg."
+   },
+   "googleApiLabel": {
+      "message": "Google Omsetjar"
+   },
+   "heightLabel": {
+      "message": "Høgd"
+   },
+   "howToUseDeeplLabel": {
+      "message": "Korleis registrere seg med DeepL"
+   },
+   "ifAutoTranslateCaptionLabel": {
+      "message": "Vis fram omsetjingsruta umiddelbart, utan å visa knappen først."
+   },
+   "ifAutoTranslateLabel": {
+      "message": "Vis omsetjingsruta"
+   },
+   "ifChangeSecondLangCaptionLabel": {
+      "message": "Omset teksten til andrespråket viss den er skrive på målspråket."
+   },
+   "ifChangeSecondLangLabel": {
+      "message": "Byt til det andre språket automatisk"
+   },
+   "ifChangeSecondLangOnPageCaptionLabel": {
+      "message": "Omset den valde teksten til andrespråket viss den er skrive på målspråket."
+   },
+   "ifCheckLangCaptionLabel": {
+      "message": "Viser ikkje knappen viss den valde teksten er skrive på målspråket."
+   },
+   "ifCheckLangLabel": {
+      "message": "Ikkje vis fram knappen viss det ikkje trengs ei omsetjing"
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedCaptionLabel": {
+      "message": "Kun vis ei omsetjing når den valde valgtasten er trykkja."
+   },
+   "ifOnlyTranslateWhenModifierKeyPressedLabel": {
+      "message": "Omset når valgtast er trykkja"
+   },
+   "ifShowButtonCaptionLabel": {
+      "message": "Vis fram omsetjingsknappen, som vil opna ruta når du trykkjar på den."
+   },
+   "ifShowButtonLabel": {
+      "message": "Vis omsetjingsknappen"
+   },
+   "ifShowCandidateCaptionLabel": {
+      "message": "Vis fleire omsetjingskandidater når eit enkelt ord er omsat."
+   },
+   "ifShowCandidateLabel": {
+      "message": "Vis omsetjingskandidatar"
+   },
+   "ifShowMenuCaptionLabel": {
+      "message": "Legg til elementer i kontekstmenyen som visas når du høgreklikker på nettsida eller fana."
+   },
+   "ifShowMenuLabel": {
+      "message": "Vis kontekstmenyen"
+   },
+   "ignoredDocumentLangCaptionLabel": {
+      "message": "Slå av omsetjing viss «lang»-attributten i «html»-taggen til sida samsvarer med lista.\nSkriv inn ei kommadelt liste med språkkodar."
+   },
+   "ignoredDocumentLangLabel": {
+      "message": "Slå av omsetjing med «lang»-attributten"
+   },
+   "importButtonLabel": {
+      "message": "Importer"
+   },
+   "importSettingsCaptionLabel": {
+      "message": "Last inn innstillingsfila frå datamaskinen."
+   },
+   "importSettingsLabel": {
+      "message": "Importer innstillingar"
+   },
+   "includeMacModifierKeysMessage": {
+      "message": "Ta med «Kommando», «Ctrl» eller «Alt»"
+   },
+   "includeModifierKeysMessage": {
+      "message": "Ta med «Ctrl» eller «Alt»"
+   },
+   "informationLabel": {
+      "message": "Om"
+   },
+   "initialTextArea": {
+      "message": "Skriv inn tekst"
+   },
+   "invalidLetterMessage": {
+      "message": "Bokstaven kan ikkje brukast"
+   },
+   "invalidShortcutMessage": {
+      "message": "Hurtigtasten kan ikkje brukast"
+   },
+   "isDebugModeCaptionLabel": {
+      "message": "Når feilsøkingsmodus er slått på vil feilsøkaren skrive til loggen."
+   },
+   "isDebugModeLabel": {
+      "message": "Slå på feilsøkingsmodus"
+   },
+   "isDisabledInCodeElementCaptionLabel": {
+      "message": "Ikkje vis omsetjingsknappen eller -ruta når du merkar tekst inni kodetaggar."
+   },
+   "isDisabledInCodeElementLabel": {
+      "message": "Slå av omsetjing inni kodetaggar"
+   },
+   "isDisabledInTextFieldsCaptionLabel": {
+      "message": "Ikkje vis omsetjingsknappen eller -ruta når du merkar tekst i eit tekstfelt."
+   },
+   "isDisabledInTextFieldsLabel": {
+      "message": "Slå av omsetjing i tekstfelt"
+   },
+   "isOverrideColorsLabel": {
+      "message": "Overstyr standardfargane med fargane nedanfor"
+   },
+   "isShowOptionsPageWhenUpdatedCaptionLabel": {
+      "message": "Opna innstillingssida når Simple Translate vart oppdatert, så du kan finna ut av kva som er nytt så fort som mogleg."
+   },
+   "isShowOptionsPageWhenUpdatedLabel": {
+      "message": "Opna innstillingssida etter ei oppdatering"
+   },
+   "keyboardShortcutsLabel": {
+      "message": "Hurtigtastar"
+   },
+   "lang_af": {
+      "message": "Afrikaans"
+   },
+   "lang_am": {
+      "message": "Amharisk"
+   },
+   "lang_ar": {
+      "message": "Arabisk"
+   },
+   "lang_az": {
+      "message": "Aserbajdsjansk"
+   },
+   "lang_be": {
+      "message": "Kviterussisk"
+   },
+   "lang_bg": {
+      "message": "Bulgarsk"
+   },
+   "lang_bn": {
+      "message": "Bengalsk"
+   },
+   "lang_bs": {
+      "message": "Bosnisk"
+   },
+   "lang_ca": {
+      "message": "Katalansk"
+   },
+   "lang_ceb": {
+      "message": "Cebuano"
+   },
+   "lang_co": {
+      "message": "Korsikansk"
+   },
+   "lang_cs": {
+      "message": "Tjekkisk"
+   },
+   "lang_cy": {
+      "message": "Walisisk"
+   },
+   "lang_da": {
+      "message": "Dansk"
+   },
+   "lang_de": {
+      "message": "Tysk"
+   },
+   "lang_el": {
+      "message": "Gresk"
+   },
+   "lang_en": {
+      "message": "Engelsk"
+   },
+   "lang_en_GB": {
+      "message": "Engelsk (britisk)"
+   },
+   "lang_en_US": {
+      "message": "Engelsk (amerikansk)"
+   },
+   "lang_eo": {
+      "message": "Esperanto"
+   },
+   "lang_es": {
+      "message": "Spansk"
+   },
+   "lang_et": {
+      "message": "Estisk"
+   },
+   "lang_eu": {
+      "message": "Baskisk"
+   },
+   "lang_fa": {
+      "message": "Persisk"
+   },
+   "lang_fi": {
+      "message": "Finsk"
+   },
+   "lang_fr": {
+      "message": "Fransk"
+   },
+   "lang_fy": {
+      "message": "Frisisk"
+   },
+   "lang_ga": {
+      "message": "Irsk"
+   },
+   "lang_gd": {
+      "message": "Skotsk-gælisk"
+   },
+   "lang_gl": {
+      "message": "Galisisk"
+   },
+   "lang_gu": {
+      "message": "Gudsjarati"
+   },
+   "lang_ha": {
+      "message": "Hausa"
+   },
+   "lang_haw": {
+      "message": "Hawaiisk"
+   },
+   "lang_he": {
+      "message": "Hebraisk"
+   },
+   "lang_hi": {
+      "message": "Hindi"
+   },
+   "lang_hmn": {
+      "message": "Hmong"
+   },
+   "lang_hr": {
+      "message": "Kroatisk"
+   },
+   "lang_ht": {
+      "message": "Haitisk"
+   },
+   "lang_hu": {
+      "message": "Ungarsk"
+   },
+   "lang_hy": {
+      "message": "Armensk"
+   },
+   "lang_id": {
+      "message": "Indonesisk"
+   },
+   "lang_ig": {
+      "message": "Igbo"
+   },
+   "lang_is": {
+      "message": "Islandsk"
+   },
+   "lang_it": {
+      "message": "Italiensk"
+   },
+   "lang_ja": {
+      "message": "Japansk"
+   },
+   "lang_jv": {
+      "message": "Javanesisk"
+   },
+   "lang_ka": {
+      "message": "Georgisk"
+   },
+   "lang_kk": {
+      "message": "Kasakhisk"
+   },
+   "lang_km": {
+      "message": "Khmer"
+   },
+   "lang_kn": {
+      "message": "Kannada"
+   },
+   "lang_ko": {
+      "message": "Koreansk"
+   },
+   "lang_ku": {
+      "message": "Kurdisk"
+   },
+   "lang_ky": {
+      "message": "Kirgisisk"
+   },
+   "lang_la": {
+      "message": "Latinsk"
+   },
+   "lang_lb": {
+      "message": "Luxembourgsk"
+   },
+   "lang_lo": {
+      "message": "Laotisk"
+   },
+   "lang_lt": {
+      "message": "Litauisk"
+   },
+   "lang_lv": {
+      "message": "Latvisk"
+   },
+   "lang_mg": {
+      "message": "Gassisk"
+   },
+   "lang_mi": {
+      "message": "Maori"
+   },
+   "lang_mk": {
+      "message": "Makedonsk"
+   },
+   "lang_ml": {
+      "message": "Malayalam"
+   },
+   "lang_mn": {
+      "message": "Mongolsk"
+   },
+   "lang_mr": {
+      "message": "Marathi"
+   },
+   "lang_ms": {
+      "message": "Malayisk"
+   },
+   "lang_mt": {
+      "message": "Maltesisk"
+   },
+   "lang_my": {
+      "message": "Burmesisk"
+   },
+   "lang_nb": {
+      "message": "Norsk (bokmål)"
+   },
+   "lang_ne": {
+      "message": "Nepalsk"
+   },
+   "lang_nl": {
+      "message": "Nederlandsk"
+   },
+   "lang_no": {
+      "message": "Norsk"
+   },
+   "lang_ny": {
+      "message": "Chichewa"
+   },
+   "lang_or": {
+      "message": "Odia"
+   },
+   "lang_pa": {
+      "message": "Pandsjabi"
+   },
+   "lang_pl": {
+      "message": "Polsk"
+   },
+   "lang_ps": {
+      "message": "Pasjto"
+   },
+   "lang_pt": {
+      "message": "Portugisisk"
+   },
+   "lang_pt_BR": {
+      "message": "Portugisisk (brasiliansk)"
+   },
+   "lang_pt_PT": {
+      "message": "Portugisisk"
+   },
+   "lang_ro": {
+      "message": "Rumensk"
+   },
+   "lang_ru": {
+      "message": "Russisk"
+   },
+   "lang_rw": {
+      "message": "Kinyarwanda"
+   },
+   "lang_sd": {
+      "message": "Sindhi"
+   },
+   "lang_si": {
+      "message": "Singalesisk"
+   },
+   "lang_sk": {
+      "message": "Slovakisk"
+   },
+   "lang_sl": {
+      "message": "Slovensk"
+   },
+   "lang_sm": {
+      "message": "Samoisk"
+   },
+   "lang_sn": {
+      "message": "Sjona"
+   },
+   "lang_so": {
+      "message": "Somalisk"
+   },
+   "lang_sq": {
+      "message": "Albansk"
+   },
+   "lang_sr": {
+      "message": "Serbisk"
+   },
+   "lang_st": {
+      "message": "Sotho"
+   },
+   "lang_su": {
+      "message": "Sundanesisk"
+   },
+   "lang_sv": {
+      "message": "Svensk"
+   },
+   "lang_sw": {
+      "message": "Swahili"
+   },
+   "lang_ta": {
+      "message": "Tamil"
+   },
+   "lang_te": {
+      "message": "Telugu"
+   },
+   "lang_tg": {
+      "message": "Tadsjikisk"
+   },
+   "lang_th": {
+      "message": "Thai"
+   },
+   "lang_tk": {
+      "message": "Turkmensk"
+   },
+   "lang_tl": {
+      "message": "Tagalog"
+   },
+   "lang_tr": {
+      "message": "Tyrkisk"
+   },
+   "lang_tt": {
+      "message": "Tatarisk"
+   },
+   "lang_ug": {
+      "message": "Uigurisk"
+   },
+   "lang_uk": {
+      "message": "Ukrainsk"
+   },
+   "lang_ur": {
+      "message": "Urdu"
+   },
+   "lang_uz": {
+      "message": "Usbekisk"
+   },
+   "lang_vi": {
+      "message": "Vietnamesisk"
+   },
+   "lang_xh": {
+      "message": "Xhosa"
+   },
+   "lang_yi": {
+      "message": "Jiddisch"
+   },
+   "lang_yo": {
+      "message": "Joruba"
+   },
+   "lang_zh": {
+      "message": "Kinesisk"
+   },
+   "lang_zh_CN": {
+      "message": "Kinesisk (forenkla)"
+   },
+   "lang_zh_TW": {
+      "message": "Kinesisk (tradisjonelt)"
+   },
+   "lang_zu": {
+      "message": "Zulu"
+   },
+   "leftLabel": {
+      "message": "Til venstre"
+   },
+   "licenseLabel": {
+      "message": "Lisens"
+   },
+   "lightLabel": {
+      "message": "Lyst"
+   },
+   "listenLabel": {
+      "message": "Lytt til"
+   },
+   "menuLabel": {
+      "message": "Kontekstmeny"
+   },
+   "modifierKeyLabel": {
+      "message": "Valgtast"
+   },
+   "networkError": {
+      "message": "Feil: Sjekk nettverkstilkoplinga."
+   },
+   "newTabLabel": {
+      "message": "Ny fane"
+   },
+   "openInDeeplLabel": {
+      "message": "Opna i DeepL Omsetjar"
+   },
+   "openInGoogleLabel": {
+      "message": "Opna i Google Omsetjar"
+   },
+   "openPopupDescription": {
+      "message": "Opna sprettoppvindauget"
+   },
+   "otherLabel": {
+      "message": "Anna"
+   },
+   "pageTranslationLabel": {
+      "message": "Sideomsetjing"
+   },
+   "pageTranslationOpenToCaptionLabel": {
+      "message": "Specify the tab to display the results of the page translation."
+   },
+   "pageTranslationOpenToLabel": {
+      "message": "Tab to display translation results"
+   },
+   "panelStyleCaptionLabel": {
+      "message": "Angje stilen til omsetjingsruta som visast på nettsida."
+   },
+   "panelStyleLabel": {
+      "message": "Omsetjingsrute"
+   },
+   "positionOffsetLabel": {
+      "message": "Posisjon - Forskyvning"
+   },
+   "privacyPolicyLabel": {
+      "message": "Persovernerklæring"
+   },
+   "recentLangLabel": {
+      "message": "Nylege språk"
+   },
+   "referencePointLabel": {
+      "message": "Posisjon - Referansepunkt"
+   },
+   "reset": {
       "message": "Tilbakestill"
    },
-   "7720080731342973504": {
-      "message": "Vis et ikon som jeg kan klikke på for å se forgrunnsvinduet."
+   "resetSettingsButtonLabel": {
+      "message": "Tilbakestill"
    },
-   "8121604685132229235": {
-      "message": "Personvern"
+   "resetSettingsCaptionLabel": {
+      "message": "Tilbakestill alle innstillingane."
    },
-   "8310989585281680561": {
-      "message": "Vis et ikon selv om siden er på mitt eget språk."
+   "resetSettingsLabel": {
+      "message": "Tilbakestill innstillingane"
    },
-   "8639639632686471366": {
-      "message": "Lagre"
+   "resultFontColorLabel": {
+      "message": "Skriftfarge til omsetjingsresultat"
    },
-   "8969005060131950570": {
-      "message": "Google Oversetter"
+   "rightLabel": {
+      "message": "Til høgre"
    },
-   "MSG_BROWSER_ACTION_TITLE": {
-      "message": "2509634311667449183"
+   "secondTargetLangCaptionLabel": {
+      "message": "Vel alternativt målspråk."
    },
-   "MSG_DESCRIPTION": {
-      "message": "5636646071825253269"
+   "secondTargetLangLabel": {
+      "message": "Andrespråk"
    },
-   "MSG_FOOTER_OPTIONS": {
-      "message": "3955566821402057"
+   "setKeyboardShortCutsMessage": {
+      "message": "Vel hurtigtastar."
    },
-   "MSG_FOOTER_TRANSLATE": {
-      "message": "8969005060131950570"
+   "settingsLabel": {
+      "message": "Innstillingar"
    },
-   "MSG_LEARN_MORE": {
-      "message": "7432447050681380507"
+   "shiftLabel": {
+      "message": "Shift"
    },
-   "MSG_MORE": {
-      "message": "3715106636322454053"
+   "shortcutsLabel": {
+      "message": "Hurtigtastar"
    },
-   "MSG_OFF": {
-      "message": "6997490218739615323"
+   "showLink": {
+      "message": "Omset denne sida"
    },
-   "MSG_OPEN_IN_TRANSLATE": {
-      "message": "5265851802920685748"
+   "sponsorsLabel": {
+      "message": "Sponsorar"
    },
-   "MSG_OPTIONS_ALWAYS_SHOW_ICON": {
-      "message": "8310989585281680561"
+   "styleLabel": {
+      "message": "Stil"
    },
-   "MSG_OPTIONS_FOOTER_HOMEPAGE": {
-      "message": "3798355593581482387"
+   "systemLabel": {
+      "message": "System"
    },
-   "MSG_OPTIONS_FOOTER_PRIVACY": {
-      "message": "8121604685132229235"
+   "targetLangCaptionLabel": {
+      "message": "Vel standard målspråk."
    },
-   "MSG_OPTIONS_ICON_DESC": {
-      "message": "7720080731342973504"
+   "targetLangLabel": {
+      "message": "Målspråk"
    },
-   "MSG_OPTIONS_LANG": {
-      "message": "1442994382865027284"
+   "themeCaptionLabel": {
+      "message": "Angje fargetema."
    },
-   "MSG_OPTIONS_NONE_DESC": {
-      "message": "4115247474741222238"
+   "themeLabel": {
+      "message": "Tema"
    },
-   "MSG_OPTIONS_NONE_TIP": {
-      "message": "4799572612327798818"
+   "toolbarLabel": {
+      "message": "Sprettoppvindauge"
    },
-   "MSG_OPTIONS_PAGE_TITLE": {
-      "message": "719896791478226289"
+   "topLabel": {
+      "message": "Øvst"
    },
-   "MSG_OPTIONS_POPUP": {
-      "message": "564411404725368794"
+   "topLeftLabel": {
+      "message": "Øvst til venstre"
    },
-   "MSG_OPTIONS_POPUP_DESC": {
-      "message": "214421942080869713"
+   "topRightLabel": {
+      "message": "Øvst til høgre"
    },
-   "MSG_OPTIONS_POPUP_TIP": {
-      "message": "1258862881920637537"
+   "topSelectedTextLabel": {
+      "message": "Topp av merka tekst"
    },
-   "MSG_OPTIONS_POPUP_TITLE": {
-      "message": "5029249418176901843"
+   "translateLinkMenu": {
+      "message": "Omset merka lenke"
    },
-   "MSG_OPTIONS_RESET": {
-      "message": "7572626056779822063"
+   "translatePageMenu": {
+      "message": "Omset denne sida"
    },
-   "MSG_OPTIONS_SAVE": {
-      "message": "8639639632686471366"
+   "translateTextMenu": {
+      "message": "Omset merka tekst"
    },
-   "MSG_OPTIONS_SAVED_STATUS": {
-      "message": "2188433896094691489"
+   "translationApiLabel": {
+      "message": "Omsetjingsmotor"
    },
-   "MSG_OPTIONS_TITLE": {
-      "message": "6522250354200336197"
+   "typeLetterMessage": {
+      "message": "Skriv inn ein bokstav"
    },
-   "MSG_TRANSLATE": {
-      "message": "2823656161254750288"
+   "typeShortcutMessage": {
+      "message": "Skriv inn ein hurtigtast"
    },
-   "MSG_TRANSLATE_PAGE_INFO": {
-      "message": "240104395545014795"
+   "unavailableError": {
+      "message": "Feil: Du har nådd bruksgrensa. Vent en stund, og prøv igjen."
    },
-   "MSG_TRANSLATION_ERROR": {
-      "message": "6131124164729815942"
+   "unknownError": {
+      "message": "Feil: Ukjend feil"
+   },
+   "waitTime2CaptionLabel": {
+      "message": "Viss du omset det mange gongar innan ein kort tidsperiode, kan det varta ubrukeleg i ei stund."
+   },
+   "waitTimeCaptionLabel": {
+      "message": "Angje ventetida frå du skriver inn eit teikn til omsetjinga startar. (millisekund)"
+   },
+   "waitTimeLabel": {
+      "message": "Ventetid før omsetjing"
+   },
+   "webPageLabel": {
+      "message": "Nettside"
+   },
+   "whenSelectTextLabel": {
+      "message": "Åtferd når du merkar tekst"
+   },
+   "widthLabel": {
+      "message": "Breidd"
    }
 }
